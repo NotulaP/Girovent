@@ -2,6 +2,8 @@
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Girovent</title>
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" sizes="180x180" href="icone-180.png"><link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#050b18"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Girovent"><meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="claude:search" content="Girovent, jeu mobile de toupies de combat en français. On réussit trois timings et on tire un cordon pour lancer sa toupie, puis on attaque, on esquive, on déclenche son ulti et on gagne des duels de tapotage dans une arène 3D en paysage jusqu'à vider la barre de vie adverse. Invocations avec raretés, 442 toupies en 3D à collectionner et à personnaliser pièce par pièce, histoire en 155 duels, combats libres, tour sans fin, coupes, missions, succès et récompenses, duel à deux sur le même écran ou par code. Style futuriste sombre, traits fins bleu néon et orange, dix arènes néon, dix-sept ultis, lanceur 3D en gros plan.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600&display=swap">
 <style>
@@ -64,6 +66,7 @@ select{font:400 16px "Chakra Petch",system-ui,sans-serif;width:100%;min-height:4
 .ret{width:46px;min-height:42px;padding:0;display:grid;place-items:center;flex:none}.ret svg{width:22px;height:22px;fill:none;stroke:var(--cy);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}#bar .ret{margin:-2px 0}#bar .t{margin-right:auto}#dret{position:fixed;left:16px;top:8px;z-index:2}#dlg{padding-top:62px}
 #over,#over *{touch-action:none;-webkit-touch-callout:none}
 .tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:13px;color:var(--dim)}.tri select{margin-top:3px;font-size:16px;padding:8px 6px;min-height:44px}.tabs button[data-do=frar]{padding:2px 0}
+.svt{width:100%;height:90px;font:13px monospace;color:var(--ink);background:#071a36;border:1px solid var(--ln);user-select:text;-webkit-user-select:text}
 #alerte{position:fixed;left:12px;right:12px;top:60px;z-index:9;background:#3a0d12;border-color:#ff5a2e;font-size:14px;text-align:left}
 </style></head><body>
 <div id="app"><header id="bar"><button id="ret" class="ret" aria-label="Retour" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button><span class="t">Girovent</span><span id="gems">0</span></header><main id="view"></main>
@@ -77,7 +80,7 @@ select{font:400 16px "Chakra Petch",system-ui,sans-serif;width:100%;min-height:4
 // Prévient à l'écran s'il manque un fichier du jeu ou si une erreur survient, au lieu d'un bouton muet.
 { const vus = new Set(); addEventListener('error', e => { const f = e.target && e.target.src ? 'Fichier manquant : ' + e.target.src.split('/').pop().split('?')[0] : e.message ? 'Erreur : ' + e.message : ''; if (!f || vus.has(f)) return; vus.add(f); const d = document.getElementById('alerte'); d.hidden = false; d.textContent = [...vus].join(' · ') + '. Touche pour fermer.'; }, true); }
 </script>
-<script>const VERSION = "22.12-1300"; // à changer à chaque mise à jour, comme le ?v= des fichiers : force le téléphone à les recharger
+<script>const VERSION = "22.12-1315"; // à changer à chaque mise à jour, comme le ?v= des fichiers : force le téléphone à les recharger
 </script>
-<script src="sons.js?v=22.12-1300"></script><script src="data.js?v=22.12-1300"></script><script src="catalogue.js?v=22.12-1300"></script><script src="histoire2.js?v=22.12-1300"></script><script src="lab.js?v=22.12-1300"></script><script src="gl3.js?v=22.12-1300"></script><script src="arenes.js?v=22.12-1300"></script><script src="lanceur.js?v=22.12-1300"></script><script src="game.js?v=22.12-1300"></script><script src="ultis.js?v=22.12-1300"></script><script src="progres.js?v=22.12-1300"></script><script src="catalogue3d.js?v=22.12-1300"></script>
+<script src="sons.js?v=22.12-1315"></script><script src="data.js?v=22.12-1315"></script><script src="catalogue.js?v=22.12-1315"></script><script src="histoire2.js?v=22.12-1315"></script><script src="lab.js?v=22.12-1315"></script><script src="gl3.js?v=22.12-1315"></script><script src="arenes.js?v=22.12-1315"></script><script src="lanceur.js?v=22.12-1315"></script><script src="game.js?v=22.12-1315"></script><script src="ultis.js?v=22.12-1315"></script><script src="progres.js?v=22.12-1315"></script><script src="catalogue3d.js?v=22.12-1315"></script>
 </body></html>
