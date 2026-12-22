@@ -106,8 +106,8 @@ function arena3(c, b, drop) {
   // b.yaw : direction visée par la caméra, de ma toupie vers l'adversaire (fixe à deux joueurs).
   const dx = q.x - p.x, dy = q.y - p.y; b.yaw = b.yaw ?? -Math.PI / 2;
   if (live && !b.duel && !(p.air > 0) && !(q.air > 0) && Math.hypot(dx, dy) > 100 && !matchMedia('(prefers-reduced-motion:reduce)').matches) { const e = Math.atan2(dy, dx) - b.yaw; b.yaw += Math.atan2(Math.sin(e), Math.cos(e)) * .03; }
-  const fx = Math.cos(b.yaw), fy = Math.sin(b.yaw), sx = Math.abs(dy * fx - dx * fy) / 2, sy = Math.abs(dx * fx + dy * fy) / 2, low = LAND ? .47 : .66;
-  const near = b.duel ? (LAND ? 300 : 330) : Math.max(LAND ? 400 : 430, (sx + 125) / (tn * asp), (sy * .75 + 125) / tn), T = live ? [(p.x + q.x) / 2, (p.y + q.y) / 2, Math.min(near, 1100), b.duel ? .42 : low] : [0, 0, fit(b.two ? 1.45 : .95), b.two ? 1.45 : .95];
+  const fx = Math.cos(b.yaw), fy = Math.sin(b.yaw), sx = Math.abs(dy * fx - dx * fy) / 2, sy = Math.abs(dx * fx + dy * fy) / 2, low = LAND ? .86 : .98;
+  const near = b.duel ? (LAND ? 300 : 330) : Math.max(LAND ? 690 : 640, (sx + 125) / (tn * asp), (sy * .85 + 150) / tn), T = live ? [(p.x + q.x) * (b.duel ? .5 : .32), (p.y + q.y) * (b.duel ? .5 : .32), Math.min(near, 1100), b.duel ? .62 : low] : [0, 0, fit(b.two ? 1.45 : .95), b.two ? 1.45 : .95];
   const cam = b.cam = b.cam || T.slice(); T.forEach((v, i) => cam[i] += (v - cam[i]) * (b.duel ? .12 : .1));
   const [tx, ty, D, el] = cam, s = b.shake * .8, back = Math.cos(el) * D, eye = [tx - fx * back + (Math.random() - .5) * s, Math.sin(el) * D + 25, ty - fy * back + (Math.random() - .5) * s], vp = M4.mul(M4.persp(f, asp, 40, D + 2400), M4.look(eye, [tx, 25, ty])), I = M4.put([0, 0, 0], [0, 1, 0], 0, 1);
   begin(w, h, vp, eye); put(b.mesh.fl, I, b.mesh.tf, 1, 1, 1 / 700); put(b.mesh.rim, I); if (live) put(b.mesh.deco, I);
