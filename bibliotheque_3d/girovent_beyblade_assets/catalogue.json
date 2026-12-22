@@ -1,0 +1,1653 @@
+{
+  "title": "Girovent — bibliothèque 3D de toupies",
+  "count": 82,
+  "coordinate_system": "Z up; centered at origin; diameter approximately 2 units; height approximately 0.82 units",
+  "render_targets": {
+    "collection_card_px": 78,
+    "detail_preview_px": 190,
+    "battle_view": "scale model relative to arena radius"
+  },
+  "notice": "Modèles 3D originaux stylisés pour prototypage. Ils ne sont pas extraits des jeux commerciaux et ne reproduisent pas exactement les designs officiels.",
+  "tops": [
+    {
+      "id": "dragoon-storm",
+      "name": "Dragoon Storm",
+      "generation": "Original",
+      "blader": "Tyson",
+      "type": "attack",
+      "file": "models/dragoon-storm.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "dragoon-v2",
+      "name": "Dragoon V2",
+      "generation": "Original",
+      "blader": "Tyson",
+      "type": "attack",
+      "file": "models/dragoon-v2.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "dragoon-g",
+      "name": "Dragoon G",
+      "generation": "Original",
+      "blader": "Tyson",
+      "type": "attack",
+      "file": "models/dragoon-g.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "dranzer-s",
+      "name": "Dranzer S",
+      "generation": "Original",
+      "blader": "Kai",
+      "type": "balance",
+      "file": "models/dranzer-s.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "dranzer-v2",
+      "name": "Dranzer V2",
+      "generation": "Original",
+      "blader": "Kai",
+      "type": "balance",
+      "file": "models/dranzer-v2.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "black-dranzer",
+      "name": "Black Dranzer",
+      "generation": "Original",
+      "blader": "Kai",
+      "type": "attack",
+      "file": "models/black-dranzer.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "draciel-f",
+      "name": "Draciel F",
+      "generation": "Original",
+      "blader": "Max",
+      "type": "defense",
+      "file": "models/draciel-f.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "draciel-v2",
+      "name": "Draciel V2",
+      "generation": "Original",
+      "blader": "Max",
+      "type": "defense",
+      "file": "models/draciel-v2.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "driger-f",
+      "name": "Driger F",
+      "generation": "Original",
+      "blader": "Ray",
+      "type": "balance",
+      "file": "models/driger-f.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "driger-v2",
+      "name": "Driger V2",
+      "generation": "Original",
+      "blader": "Ray",
+      "type": "attack",
+      "file": "models/driger-v2.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "wolborg-2",
+      "name": "Wolborg 2",
+      "generation": "Original",
+      "blader": "Tala",
+      "type": "defense",
+      "file": "models/wolborg-2.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "zeus",
+      "name": "Zeus",
+      "generation": "Original",
+      "blader": "Brooklyn",
+      "type": "stamina",
+      "file": "models/zeus.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "gaia-dragoon",
+      "name": "Gaia Dragoon",
+      "generation": "Original",
+      "blader": "Daichi",
+      "type": "attack",
+      "file": "models/gaia-dragoon.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "burning-cerberus",
+      "name": "Burning Cerberus",
+      "generation": "Original",
+      "blader": "Zeo",
+      "type": "balance",
+      "file": "models/burning-cerberus.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "trygle",
+      "name": "Trygle",
+      "generation": "Original",
+      "blader": "Michael",
+      "type": "attack",
+      "file": "models/trygle.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "storm-pegasus-105rf",
+      "name": "Storm Pegasus 105RF",
+      "generation": "Metal",
+      "blader": "Gingka",
+      "type": "attack",
+      "file": "models/storm-pegasus-105rf.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "rock-leone-145wb",
+      "name": "Rock Leone 145WB",
+      "generation": "Metal",
+      "blader": "Kyoya",
+      "type": "defense",
+      "file": "models/rock-leone-145wb.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "flame-sagittario-c145s",
+      "name": "Flame Sagittario C145S",
+      "generation": "Metal",
+      "blader": "Kenta",
+      "type": "stamina",
+      "file": "models/flame-sagittario-c145s.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "dark-bull-h145sd",
+      "name": "Dark Bull H145SD",
+      "generation": "Metal",
+      "blader": "Benkei",
+      "type": "defense",
+      "file": "models/dark-bull-h145sd.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "earth-eagle-145wd",
+      "name": "Earth Eagle 145WD",
+      "generation": "Metal",
+      "blader": "Tsubasa",
+      "type": "stamina",
+      "file": "models/earth-eagle-145wd.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "lightning-l-drago-100hf",
+      "name": "Lightning L-Drago 100HF",
+      "generation": "Metal",
+      "blader": "Ryuga",
+      "type": "attack",
+      "file": "models/lightning-l-drago-100hf.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "meteo-l-drago-lw105lf",
+      "name": "Meteo L-Drago LW105LF",
+      "generation": "Metal",
+      "blader": "Ryuga",
+      "type": "attack",
+      "file": "models/meteo-l-drago-lw105lf.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "galaxy-pegasus-w105r2f",
+      "name": "Galaxy Pegasus W105R2F",
+      "generation": "Metal",
+      "blader": "Gingka",
+      "type": "attack",
+      "file": "models/galaxy-pegasus-w105r2f.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "ray-striker-d125cs",
+      "name": "Ray Striker D125CS",
+      "generation": "Metal",
+      "blader": "Masamune",
+      "type": "balance",
+      "file": "models/ray-striker-d125cs.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "hades-kerbecs-bd145ds",
+      "name": "Hades Kerbecs BD145DS",
+      "generation": "Metal",
+      "blader": "Damian",
+      "type": "defense",
+      "file": "models/hades-kerbecs-bd145ds.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "basalt-horogium-145wd",
+      "name": "Basalt Horogium 145WD",
+      "generation": "Metal",
+      "blader": "Toby",
+      "type": "defense",
+      "file": "models/basalt-horogium-145wd.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "gravity-perseus-ad145wd",
+      "name": "Gravity Perseus AD145WD",
+      "generation": "Metal",
+      "blader": "Julian",
+      "type": "balance",
+      "file": "models/gravity-perseus-ad145wd.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "phantom-orion-b-d",
+      "name": "Phantom Orion B:D",
+      "generation": "Metal",
+      "blader": "Chris",
+      "type": "stamina",
+      "file": "models/phantom-orion-b-d.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "cosmic-pegasus-f-d",
+      "name": "Cosmic Pegasus F:D",
+      "generation": "Metal",
+      "blader": "Gingka",
+      "type": "attack",
+      "file": "models/cosmic-pegasus-f-d.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "fang-leone-130w2d",
+      "name": "Fang Leone 130W2D",
+      "generation": "Metal",
+      "blader": "Kyoya",
+      "type": "defense",
+      "file": "models/fang-leone-130w2d.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "flash-sagittario-230wd",
+      "name": "Flash Sagittario 230WD",
+      "generation": "Metal",
+      "blader": "Kenta",
+      "type": "stamina",
+      "file": "models/flash-sagittario-230wd.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "diablo-nemesis-x-d",
+      "name": "Diablo Nemesis X:D",
+      "generation": "Metal",
+      "blader": "Rago",
+      "type": "balance",
+      "file": "models/diablo-nemesis-x-d.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "samurai-ifrit",
+      "name": "Samurai Ifrit",
+      "generation": "Metal",
+      "blader": "Zyro",
+      "type": "attack",
+      "file": "models/samurai-ifrit.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "ronin-dragoon",
+      "name": "Ronin Dragoon",
+      "generation": "Metal",
+      "blader": "Sakyo",
+      "type": "attack",
+      "file": "models/ronin-dragoon.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "victory-valtryek",
+      "name": "Victory Valtryek",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/victory-valtryek.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "storm-spryzen",
+      "name": "Storm Spryzen",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/storm-spryzen.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "raging-roktavor",
+      "name": "Raging Roktavor",
+      "generation": "Burst",
+      "blader": "Rantaro",
+      "type": "stamina",
+      "file": "models/raging-roktavor.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "doomscizor",
+      "name": "Doomscizor",
+      "generation": "Burst",
+      "blader": "Daigo",
+      "type": "attack",
+      "file": "models/doomscizor.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "kaiser-kerbeus",
+      "name": "Kaiser Kerbeus",
+      "generation": "Burst",
+      "blader": "Ken",
+      "type": "defense",
+      "file": "models/kaiser-kerbeus.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "xcalibur",
+      "name": "Xcalibur",
+      "generation": "Burst",
+      "blader": "Xander",
+      "type": "attack",
+      "file": "models/xcalibur.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "nightmare-luinor",
+      "name": "Nightmare Luinor",
+      "generation": "Burst",
+      "blader": "Lui",
+      "type": "attack",
+      "file": "models/nightmare-luinor.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "drain-fafnir",
+      "name": "Drain Fafnir",
+      "generation": "Burst",
+      "blader": "Free",
+      "type": "stamina",
+      "file": "models/drain-fafnir.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "spryzen-requiem",
+      "name": "Spryzen Requiem",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/spryzen-requiem.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "god-valkyrie",
+      "name": "God Valkyrie",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/god-valkyrie.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "sieg-xcalibur",
+      "name": "Sieg Xcalibur",
+      "generation": "Burst",
+      "blader": "Xander",
+      "type": "attack",
+      "file": "models/sieg-xcalibur.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "revive-phoenix",
+      "name": "Revive Phoenix",
+      "generation": "Burst",
+      "blader": "Phi",
+      "type": "defense",
+      "file": "models/revive-phoenix.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "z-achilles",
+      "name": "Z Achilles",
+      "generation": "Burst",
+      "blader": "Aiger",
+      "type": "balance",
+      "file": "models/z-achilles.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "dead-phoenix",
+      "name": "Dead Phoenix",
+      "generation": "Burst",
+      "blader": "Phi",
+      "type": "defense",
+      "file": "models/dead-phoenix.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "ace-dragon",
+      "name": "Ace Dragon",
+      "generation": "Burst",
+      "blader": "Drum",
+      "type": "balance",
+      "file": "models/ace-dragon.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "judgement-joker",
+      "name": "Judgement Joker",
+      "generation": "Burst",
+      "blader": "Joe",
+      "type": "balance",
+      "file": "models/judgement-joker.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "lord-spriggan",
+      "name": "Lord Spriggan",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/lord-spriggan.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "imperial-dragon",
+      "name": "Imperial Dragon",
+      "generation": "Burst",
+      "blader": "Drum",
+      "type": "attack",
+      "file": "models/imperial-dragon.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "brave-valkyrie",
+      "name": "Brave Valkyrie",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/brave-valkyrie.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "rage-longinus",
+      "name": "Rage Longinus",
+      "generation": "Burst",
+      "blader": "Lui",
+      "type": "attack",
+      "file": "models/rage-longinus.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "mirage-fafnir",
+      "name": "Mirage Fafnir",
+      "generation": "Burst",
+      "blader": "Free",
+      "type": "stamina",
+      "file": "models/mirage-fafnir.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "world-spriggan",
+      "name": "World Spriggan",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/world-spriggan.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "dynamite-belial",
+      "name": "Dynamite Belial",
+      "generation": "Burst",
+      "blader": "Bel",
+      "type": "attack",
+      "file": "models/dynamite-belial.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "astral-spriggan",
+      "name": "Astral Spriggan",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/astral-spriggan.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "guilty-longinus",
+      "name": "Guilty Longinus",
+      "generation": "Burst",
+      "blader": "Lui",
+      "type": "attack",
+      "file": "models/guilty-longinus.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "ultimate-valkyrie",
+      "name": "Ultimate Valkyrie",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/ultimate-valkyrie.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "dran-sword-3-60f",
+      "name": "Dran Sword 3-60F",
+      "generation": "X",
+      "blader": "Bird",
+      "type": "attack",
+      "file": "models/dran-sword-3-60f.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "dran-dagger-4-60r",
+      "name": "Dran Dagger 4-60R",
+      "generation": "X",
+      "blader": "Bird",
+      "type": "attack",
+      "file": "models/dran-dagger-4-60r.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "dran-buster-1-60a",
+      "name": "Dran Buster 1-60A",
+      "generation": "X",
+      "blader": "Bird",
+      "type": "attack",
+      "file": "models/dran-buster-1-60a.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "wizard-arrow-4-80b",
+      "name": "Wizard Arrow 4-80B",
+      "generation": "X",
+      "blader": "Multi",
+      "type": "stamina",
+      "file": "models/wizard-arrow-4-80b.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "wizard-rod-5-70db",
+      "name": "Wizard Rod 5-70DB",
+      "generation": "X",
+      "blader": "Multi",
+      "type": "stamina",
+      "file": "models/wizard-rod-5-70db.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "knight-shield-5-80t",
+      "name": "Knight Shield 5-80T",
+      "generation": "X",
+      "blader": "Robin",
+      "type": "defense",
+      "file": "models/knight-shield-5-80t.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "knight-lance-3-60lf",
+      "name": "Knight Lance 3-60LF",
+      "generation": "X",
+      "blader": "Robin",
+      "type": "defense",
+      "file": "models/knight-lance-3-60lf.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "hells-scythe-4-60t",
+      "name": "Hells Scythe 4-60T",
+      "generation": "X",
+      "blader": "Multi",
+      "type": "balance",
+      "file": "models/hells-scythe-4-60t.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "hells-chain-5-60ht",
+      "name": "Hells Chain 5-60HT",
+      "generation": "X",
+      "blader": "Multi",
+      "type": "defense",
+      "file": "models/hells-chain-5-60ht.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "hells-hammer-3-70h",
+      "name": "Hells Hammer 3-70H",
+      "generation": "X",
+      "blader": "Robin",
+      "type": "attack",
+      "file": "models/hells-hammer-3-70h.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "shark-edge-3-80f",
+      "name": "Shark Edge 3-80F",
+      "generation": "X",
+      "blader": "Kamen X",
+      "type": "attack",
+      "file": "models/shark-edge-3-80f.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "leon-claw-5-60p",
+      "name": "Leon Claw 5-60P",
+      "generation": "X",
+      "blader": "Titus",
+      "type": "attack",
+      "file": "models/leon-claw-5-60p.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "leon-crest-7-60gn",
+      "name": "Leon Crest 7-60GN",
+      "generation": "X",
+      "blader": "Titus",
+      "type": "defense",
+      "file": "models/leon-crest-7-60gn.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "phoenix-wing-9-60gf",
+      "name": "Phoenix Wing 9-60GF",
+      "generation": "X",
+      "blader": "Bird",
+      "type": "attack",
+      "file": "models/phoenix-wing-9-60gf.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "unicorn-sting-5-60gp",
+      "name": "Unicorn Sting 5-60GP",
+      "generation": "X",
+      "blader": "Kamen Y",
+      "type": "balance",
+      "file": "models/unicorn-sting-5-60gp.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "cobalt-drake-4-60f",
+      "name": "Cobalt Drake 4-60F",
+      "generation": "X",
+      "blader": "Khrome",
+      "type": "attack",
+      "file": "models/cobalt-drake-4-60f.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "cobalt-dragoon-2-60c",
+      "name": "Cobalt Dragoon 2-60C",
+      "generation": "X",
+      "blader": "Khrome",
+      "type": "attack",
+      "file": "models/cobalt-dragoon-2-60c.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "samurai-saber-2-70l",
+      "name": "Samurai Saber 2-70L",
+      "generation": "X",
+      "blader": "Tenka",
+      "type": "attack",
+      "file": "models/samurai-saber-2-70l.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "impact-drake-9-60lr",
+      "name": "Impact Drake 9-60LR",
+      "generation": "X",
+      "blader": "Jaxon",
+      "type": "attack",
+      "file": "models/impact-drake-9-60lr.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "silver-wolf-3-80fb",
+      "name": "Silver Wolf 3-80FB",
+      "generation": "X",
+      "blader": "Shiguru",
+      "type": "stamina",
+      "file": "models/silver-wolf-3-80fb.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "black-shell-4-60d",
+      "name": "Black Shell 4-60D",
+      "generation": "X",
+      "blader": "Ciel",
+      "type": "defense",
+      "file": "models/black-shell-4-60d.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    },
+    {
+      "id": "wyvern-gale-5-80gb",
+      "name": "Wyvern Gale 5-80GB",
+      "generation": "X",
+      "blader": "Warden",
+      "type": "balance",
+      "file": "models/wyvern-gale-5-80gb.glb",
+      "dimensions": {
+        "diameter": 2.0,
+        "height": 0.82
+      },
+      "meshes": [
+        "Attack_Layer",
+        "Forge_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "accuracy": "original_stylized_placeholder_not_official_replica"
+    }
+  ]
+}

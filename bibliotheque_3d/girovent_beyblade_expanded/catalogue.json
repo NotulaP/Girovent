@@ -1,0 +1,2839 @@
+{
+  "title": "Girovent Beyblade 3D — expanded library",
+  "count": 177,
+  "notice": "Modèles 3D stylisés originaux, non extraits des jeux commerciaux et non identiques aux designs officiels. Les noms et générations servent au classement.",
+  "tops": [
+    {
+      "id": "dragoon-s",
+      "name": "Dragoon S",
+      "generation": "Original",
+      "blader": "Tyson",
+      "type": "attack",
+      "file": "models/dragoon-s.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dragoon-f",
+      "name": "Dragoon F",
+      "generation": "Original",
+      "blader": "Tyson",
+      "type": "attack",
+      "file": "models/dragoon-f.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dragoon-v",
+      "name": "Dragoon V",
+      "generation": "Original",
+      "blader": "Tyson",
+      "type": "attack",
+      "file": "models/dragoon-v.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dragoon-v2",
+      "name": "Dragoon V2",
+      "generation": "Original",
+      "blader": "Tyson",
+      "type": "attack",
+      "file": "models/dragoon-v2.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dragoon-g",
+      "name": "Dragoon G",
+      "generation": "Original",
+      "blader": "Tyson",
+      "type": "attack",
+      "file": "models/dragoon-g.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dragoon-gt",
+      "name": "Dragoon GT",
+      "generation": "Original",
+      "blader": "Tyson",
+      "type": "attack",
+      "file": "models/dragoon-gt.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dranzer-s",
+      "name": "Dranzer S",
+      "generation": "Original",
+      "blader": "Kai",
+      "type": "balance",
+      "file": "models/dranzer-s.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dranzer-f",
+      "name": "Dranzer F",
+      "generation": "Original",
+      "blader": "Kai",
+      "type": "balance",
+      "file": "models/dranzer-f.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dranzer-v",
+      "name": "Dranzer V",
+      "generation": "Original",
+      "blader": "Kai",
+      "type": "balance",
+      "file": "models/dranzer-v.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dranzer-v2",
+      "name": "Dranzer V2",
+      "generation": "Original",
+      "blader": "Kai",
+      "type": "balance",
+      "file": "models/dranzer-v2.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dranzer-g",
+      "name": "Dranzer G",
+      "generation": "Original",
+      "blader": "Kai",
+      "type": "balance",
+      "file": "models/dranzer-g.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dranzer-gt",
+      "name": "Dranzer GT",
+      "generation": "Original",
+      "blader": "Kai",
+      "type": "balance",
+      "file": "models/dranzer-gt.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "draciel-s",
+      "name": "Draciel S",
+      "generation": "Original",
+      "blader": "Max",
+      "type": "defense",
+      "file": "models/draciel-s.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "draciel-f",
+      "name": "Draciel F",
+      "generation": "Original",
+      "blader": "Max",
+      "type": "defense",
+      "file": "models/draciel-f.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "draciel-v",
+      "name": "Draciel V",
+      "generation": "Original",
+      "blader": "Max",
+      "type": "defense",
+      "file": "models/draciel-v.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "draciel-v2",
+      "name": "Draciel V2",
+      "generation": "Original",
+      "blader": "Max",
+      "type": "defense",
+      "file": "models/draciel-v2.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "draciel-g",
+      "name": "Draciel G",
+      "generation": "Original",
+      "blader": "Max",
+      "type": "defense",
+      "file": "models/draciel-g.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "driger-s",
+      "name": "Driger S",
+      "generation": "Original",
+      "blader": "Ray",
+      "type": "balance",
+      "file": "models/driger-s.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "driger-f",
+      "name": "Driger F",
+      "generation": "Original",
+      "blader": "Ray",
+      "type": "balance",
+      "file": "models/driger-f.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "driger-v",
+      "name": "Driger V",
+      "generation": "Original",
+      "blader": "Ray",
+      "type": "balance",
+      "file": "models/driger-v.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "driger-v2",
+      "name": "Driger V2",
+      "generation": "Original",
+      "blader": "Ray",
+      "type": "balance",
+      "file": "models/driger-v2.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "driger-g",
+      "name": "Driger G",
+      "generation": "Original",
+      "blader": "Ray",
+      "type": "balance",
+      "file": "models/driger-g.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "driger-ms",
+      "name": "Driger MS",
+      "generation": "Original",
+      "blader": "Ray",
+      "type": "balance",
+      "file": "models/driger-ms.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "wolborg",
+      "name": "Wolborg",
+      "generation": "Original",
+      "blader": "Tala",
+      "type": "defense",
+      "file": "models/wolborg.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "wolborg-2",
+      "name": "Wolborg 2",
+      "generation": "Original",
+      "blader": "Tala",
+      "type": "defense",
+      "file": "models/wolborg-2.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "wolborg-4",
+      "name": "Wolborg 4",
+      "generation": "Original",
+      "blader": "Tala",
+      "type": "defense",
+      "file": "models/wolborg-4.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "seaborg",
+      "name": "Seaborg",
+      "generation": "Original",
+      "blader": "Kane",
+      "type": "attack",
+      "file": "models/seaborg.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "seaborg-2",
+      "name": "Seaborg 2",
+      "generation": "Original",
+      "blader": "Kane",
+      "type": "attack",
+      "file": "models/seaborg-2.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "trygle",
+      "name": "Trygle",
+      "generation": "Original",
+      "blader": "Michael",
+      "type": "attack",
+      "file": "models/trygle.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "trypio",
+      "name": "Trypio",
+      "generation": "Original",
+      "blader": "Eddy",
+      "type": "defense",
+      "file": "models/trypio.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "galman",
+      "name": "Galman",
+      "generation": "Original",
+      "blader": "Michael",
+      "type": "balance",
+      "file": "models/galman.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "gargoyle",
+      "name": "Gargoyle",
+      "generation": "Original",
+      "blader": "Miguel",
+      "type": "attack",
+      "file": "models/gargoyle.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dark-gargoyle",
+      "name": "Dark Gargoyle",
+      "generation": "Original",
+      "blader": "Miguel",
+      "type": "attack",
+      "file": "models/dark-gargoyle.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "gaia-dragoon",
+      "name": "Gaia Dragoon",
+      "generation": "Original",
+      "blader": "Daichi",
+      "type": "attack",
+      "file": "models/gaia-dragoon.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "strata-dragoon",
+      "name": "Strata Dragoon",
+      "generation": "Original",
+      "blader": "Daichi",
+      "type": "attack",
+      "file": "models/strata-dragoon.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "zeus",
+      "name": "Zeus",
+      "generation": "Original",
+      "blader": "Brooklyn",
+      "type": "stamina",
+      "file": "models/zeus.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "burning-cerberus",
+      "name": "Burning Cerberus",
+      "generation": "Original",
+      "blader": "Zeo",
+      "type": "balance",
+      "file": "models/burning-cerberus.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "flash-leopard",
+      "name": "Flash Leopard",
+      "generation": "Original",
+      "blader": "Ozuma",
+      "type": "attack",
+      "file": "models/flash-leopard.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "poseidon",
+      "name": "Poseidon",
+      "generation": "Original",
+      "blader": "Mystel",
+      "type": "stamina",
+      "file": "models/poseidon.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "apollon",
+      "name": "Apollon",
+      "generation": "Original",
+      "blader": "Mystel",
+      "type": "attack",
+      "file": "models/apollon.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "rock-bison",
+      "name": "Rock Bison",
+      "generation": "Original",
+      "blader": "Rick",
+      "type": "defense",
+      "file": "models/rock-bison.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "unicolyon",
+      "name": "Unicolyon",
+      "generation": "Original",
+      "blader": "Robert",
+      "type": "balance",
+      "file": "models/unicolyon.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "griffolyon",
+      "name": "Griffolyon",
+      "generation": "Original",
+      "blader": "Robert",
+      "type": "balance",
+      "file": "models/griffolyon.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "salamalyon",
+      "name": "Salamalyon",
+      "generation": "Original",
+      "blader": "Johnny",
+      "type": "attack",
+      "file": "models/salamalyon.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "bistool",
+      "name": "Bistool",
+      "generation": "Original",
+      "blader": "Oliver",
+      "type": "balance",
+      "file": "models/bistool.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "storm-pegasus-105rf",
+      "name": "Storm Pegasus 105RF",
+      "generation": "Metal",
+      "blader": "Gingka",
+      "type": "attack",
+      "file": "models/storm-pegasus-105rf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "cyber-pegasus-100hf",
+      "name": "Cyber Pegasus 100HF",
+      "generation": "Metal",
+      "blader": "Gingka",
+      "type": "attack",
+      "file": "models/cyber-pegasus-100hf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "galaxy-pegasus-w105r2f",
+      "name": "Galaxy Pegasus W105R2F",
+      "generation": "Metal",
+      "blader": "Gingka",
+      "type": "attack",
+      "file": "models/galaxy-pegasus-w105r2f.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "cosmic-pegasus-f-d",
+      "name": "Cosmic Pegasus F:D",
+      "generation": "Metal",
+      "blader": "Gingka",
+      "type": "attack",
+      "file": "models/cosmic-pegasus-f-d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "big-bang-pegasus-f-d",
+      "name": "Big Bang Pegasus F:D",
+      "generation": "Metal",
+      "blader": "Gingka",
+      "type": "attack",
+      "file": "models/big-bang-pegasus-f-d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "samurai-pegasus-w105r2f",
+      "name": "Samurai Pegasus W105R2F",
+      "generation": "Metal",
+      "blader": "Zyro",
+      "type": "attack",
+      "file": "models/samurai-pegasus-w105r2f.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "rock-leone-145wb",
+      "name": "Rock Leone 145WB",
+      "generation": "Metal",
+      "blader": "Kyoya",
+      "type": "defense",
+      "file": "models/rock-leone-145wb.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "fang-leone-130w2d",
+      "name": "Fang Leone 130W2D",
+      "generation": "Metal",
+      "blader": "Kyoya",
+      "type": "defense",
+      "file": "models/fang-leone-130w2d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "flash-sagittario-230wd",
+      "name": "Flash Sagittario 230WD",
+      "generation": "Metal",
+      "blader": "Kenta",
+      "type": "stamina",
+      "file": "models/flash-sagittario-230wd.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "flame-sagittario-c145s",
+      "name": "Flame Sagittario C145S",
+      "generation": "Metal",
+      "blader": "Kenta",
+      "type": "stamina",
+      "file": "models/flame-sagittario-c145s.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dark-bull-h145sd",
+      "name": "Dark Bull H145SD",
+      "generation": "Metal",
+      "blader": "Benkei",
+      "type": "defense",
+      "file": "models/dark-bull-h145sd.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "rock-aries-ed145d",
+      "name": "Rock Aries ED145D",
+      "generation": "Metal",
+      "blader": "Reiji",
+      "type": "defense",
+      "file": "models/rock-aries-ed145d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "earth-eagle-145wd",
+      "name": "Earth Eagle 145WD",
+      "generation": "Metal",
+      "blader": "Tsubasa",
+      "type": "stamina",
+      "file": "models/earth-eagle-145wd.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "flame-libra-t125es",
+      "name": "Flame Libra T125ES",
+      "generation": "Metal",
+      "blader": "Yu",
+      "type": "stamina",
+      "file": "models/flame-libra-t125es.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "lightning-l-drago-100hf",
+      "name": "Lightning L-Drago 100HF",
+      "generation": "Metal",
+      "blader": "Ryuga",
+      "type": "attack",
+      "file": "models/lightning-l-drago-100hf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "meteo-l-drago-lw105lf",
+      "name": "Meteo L-Drago LW105LF",
+      "generation": "Metal",
+      "blader": "Ryuga",
+      "type": "attack",
+      "file": "models/meteo-l-drago-lw105lf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "l-drago-destructor-f-s",
+      "name": "L-Drago Destructor F:S",
+      "generation": "Metal",
+      "blader": "Ryuga",
+      "type": "attack",
+      "file": "models/l-drago-destructor-f-s.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "l-drago-guardian-s130mb",
+      "name": "L-Drago Guardian S130MB",
+      "generation": "Metal",
+      "blader": "Ryuga",
+      "type": "defense",
+      "file": "models/l-drago-guardian-s130mb.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dark-wolf-df145fs",
+      "name": "Dark Wolf DF145FS",
+      "generation": "Metal",
+      "blader": "Doji",
+      "type": "balance",
+      "file": "models/dark-wolf-df145fs.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "burn-phoenix-135ms",
+      "name": "Burn Phoenix 135MS",
+      "generation": "Metal",
+      "blader": "Phoenix",
+      "type": "balance",
+      "file": "models/burn-phoenix-135ms.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "thermal-pisces-t125es",
+      "name": "Thermal Pisces T125ES",
+      "generation": "Metal",
+      "blader": "Hyoma",
+      "type": "stamina",
+      "file": "models/thermal-pisces-t125es.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "mad-cancer-ch120sf",
+      "name": "Mad Cancer CH120SF",
+      "generation": "Metal",
+      "blader": "Teru",
+      "type": "attack",
+      "file": "models/mad-cancer-ch120sf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "poison-serpent-sw145sd",
+      "name": "Poison Serpent SW145SD",
+      "generation": "Metal",
+      "blader": "Sora",
+      "type": "defense",
+      "file": "models/poison-serpent-sw145sd.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "evil-gemios-df145fs",
+      "name": "Evil Gemios DF145FS",
+      "generation": "Metal",
+      "blader": "Reiji",
+      "type": "balance",
+      "file": "models/evil-gemios-df145fs.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "grand-capricorn-145d",
+      "name": "Grand Capricorn 145D",
+      "generation": "Metal",
+      "blader": "Chi-yun",
+      "type": "defense",
+      "file": "models/grand-capricorn-145d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "ray-striker-d125cs",
+      "name": "Ray Striker D125CS",
+      "generation": "Metal",
+      "blader": "Masamune",
+      "type": "attack",
+      "file": "models/ray-striker-d125cs.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "thermal-lacerta-wa130hf",
+      "name": "Thermal Lacerta WA130HF",
+      "generation": "Metal",
+      "blader": "Chao Xin",
+      "type": "attack",
+      "file": "models/thermal-lacerta-wa130hf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "rock-zurafa-r145wb",
+      "name": "Rock Zurafa R145WB",
+      "generation": "Metal",
+      "blader": "Benkei",
+      "type": "defense",
+      "file": "models/rock-zurafa-r145wb.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "evil-befall-uw145ewd",
+      "name": "Evil Befall UW145EWD",
+      "generation": "Metal",
+      "blader": "Klaus",
+      "type": "stamina",
+      "file": "models/evil-befall-uw145ewd.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "hades-kerbecs-bd145ds",
+      "name": "Hades Kerbecs BD145DS",
+      "generation": "Metal",
+      "blader": "Damian",
+      "type": "defense",
+      "file": "models/hades-kerbecs-bd145ds.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "basalt-horogium-145wd",
+      "name": "Basalt Horogium 145WD",
+      "generation": "Metal",
+      "blader": "Toby",
+      "type": "defense",
+      "file": "models/basalt-horogium-145wd.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "gravity-perseus-ad145wd",
+      "name": "Gravity Perseus AD145WD",
+      "generation": "Metal",
+      "blader": "Julian",
+      "type": "balance",
+      "file": "models/gravity-perseus-ad145wd.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "ray-gil-100rsf",
+      "name": "Ray Gil 100RSF",
+      "generation": "Metal",
+      "blader": "Jack",
+      "type": "attack",
+      "file": "models/ray-gil-100rsf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "killer-beafowl-uw145ewd",
+      "name": "Killer Beafowl UW145EWD",
+      "generation": "Metal",
+      "blader": "Klaus",
+      "type": "stamina",
+      "file": "models/killer-beafowl-uw145ewd.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "jade-jupiter-s130rb",
+      "name": "Jade Jupiter S130RB",
+      "generation": "Metal",
+      "blader": "Dynamis",
+      "type": "stamina",
+      "file": "models/jade-jupiter-s130rb.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "variares-d-d",
+      "name": "VariAres D:D",
+      "generation": "Metal",
+      "blader": "King",
+      "type": "balance",
+      "file": "models/variares-d-d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "death-quetzalcoatl-125rdf",
+      "name": "Death Quetzalcoatl 125RDF",
+      "generation": "Metal",
+      "blader": "King",
+      "type": "defense",
+      "file": "models/death-quetzalcoatl-125rdf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "duo-uranus-230wd",
+      "name": "Duo Uranus 230WD",
+      "generation": "Metal",
+      "blader": "Chris",
+      "type": "stamina",
+      "file": "models/duo-uranus-230wd.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "scythe-kronos-t125eds",
+      "name": "Scythe Kronos T125EDS",
+      "generation": "Metal",
+      "blader": "Yuki",
+      "type": "stamina",
+      "file": "models/scythe-kronos-t125eds.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "blitz-striker-100rsf",
+      "name": "Blitz Striker 100RSF",
+      "generation": "Metal",
+      "blader": "Masamune",
+      "type": "attack",
+      "file": "models/blitz-striker-100rsf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "phantom-orion-b-d",
+      "name": "Phantom Orion B:D",
+      "generation": "Metal",
+      "blader": "Chris",
+      "type": "stamina",
+      "file": "models/phantom-orion-b-d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "beat-lynx-th170wd",
+      "name": "Beat Lynx TH170WD",
+      "generation": "Metal",
+      "blader": "Tsubasa",
+      "type": "balance",
+      "file": "models/beat-lynx-th170wd.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "diablo-nemesis-x-d",
+      "name": "Diablo Nemesis X:D",
+      "generation": "Metal",
+      "blader": "Rago",
+      "type": "balance",
+      "file": "models/diablo-nemesis-x-d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "ronin-dragoon-lw160bsf",
+      "name": "Ronin Dragoon LW160BSF",
+      "generation": "Metal",
+      "blader": "Sakyo",
+      "type": "attack",
+      "file": "models/ronin-dragoon-lw160bsf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "pirate-orochi-145d",
+      "name": "Pirate Orochi 145D",
+      "generation": "Metal",
+      "blader": "Eight",
+      "type": "balance",
+      "file": "models/pirate-orochi-145d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "guardian-leviathan-160sb",
+      "name": "Guardian Leviathan 160SB",
+      "generation": "Metal",
+      "blader": "Kite",
+      "type": "defense",
+      "file": "models/guardian-leviathan-160sb.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "ninja-salamander-sw145sd",
+      "name": "Ninja Salamander SW145SD",
+      "generation": "Metal",
+      "blader": "Shinobu",
+      "type": "attack",
+      "file": "models/ninja-salamander-sw145sd.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dark-knight-dragooon-lw160bsf",
+      "name": "Dark Knight Dragooon LW160BSF",
+      "generation": "Metal",
+      "blader": "Sakyo",
+      "type": "attack",
+      "file": "models/dark-knight-dragooon-lw160bsf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "rising-ragnaruk-g-r",
+      "name": "Rising Ragnaruk G.R",
+      "generation": "Burst",
+      "blader": "Rantaro",
+      "type": "stamina",
+      "file": "models/rising-ragnaruk-g-r.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "roktavor-heavy-survive",
+      "name": "Roktavor Heavy Survive",
+      "generation": "Burst",
+      "blader": "Rantaro",
+      "type": "stamina",
+      "file": "models/roktavor-heavy-survive.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "raging-roktavor-gravity-revolve",
+      "name": "Raging Roktavor Gravity Revolve",
+      "generation": "Burst",
+      "blader": "Rantaro",
+      "type": "stamina",
+      "file": "models/raging-roktavor-gravity-revolve.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "storm-spryzen-knuckle-unite",
+      "name": "Storm Spryzen Knuckle Unite",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/storm-spryzen-knuckle-unite.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "legend-spryzen-7merge-unite",
+      "name": "Legend Spryzen 7Merge Unite",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/legend-spryzen-7merge-unite.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "spryzen-requiem-0-zeta",
+      "name": "Spryzen Requiem 0 Zeta",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/spryzen-requiem-0-zeta.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "cho-z-spriggan-0wall-zeta",
+      "name": "Cho-Z Spriggan 0Wall Zeta",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/cho-z-spriggan-0wall-zeta.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "lord-spriggan-blitz-dimension",
+      "name": "Lord Spriggan Blitz Dimension",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/lord-spriggan-blitz-dimension.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "world-spriggan-unite-2b",
+      "name": "World Spriggan Unite 2B",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/world-spriggan-unite-2b.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "astral-spriggan-over-quattro-0",
+      "name": "Astral Spriggan Over Quattro-0",
+      "generation": "Burst",
+      "blader": "Shu",
+      "type": "balance",
+      "file": "models/astral-spriggan-over-quattro-0.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "victory-valtryek-boost-variable",
+      "name": "Victory Valtryek Boost Variable",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/victory-valtryek-boost-variable.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "genesis-valtryek-6vortex-reboot",
+      "name": "Genesis Valtryek 6Vortex Reboot",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/genesis-valtryek-6vortex-reboot.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "god-valkyrie-6vortex-reboot",
+      "name": "God Valkyrie 6Vortex Reboot",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/god-valkyrie-6vortex-reboot.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "winning-valkyrie-12-volcanic",
+      "name": "Winning Valkyrie 12 Volcanic",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/winning-valkyrie-12-volcanic.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "slash-valkyrie-blitz-power",
+      "name": "Slash Valkyrie Blitz Power",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/slash-valkyrie-blitz-power.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "brave-valkyrie-evolution-2a",
+      "name": "Brave Valkyrie Evolution 2A",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/brave-valkyrie-evolution-2a.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "ultimate-valkyrie-legacy-variable-9",
+      "name": "Ultimate Valkyrie Legacy Variable-9",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/ultimate-valkyrie-legacy-variable-9.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "prominence-valkyrie-over-atomic-0",
+      "name": "Prominence Valkyrie Over Atomic-0",
+      "generation": "Burst",
+      "blader": "Valt",
+      "type": "attack",
+      "file": "models/prominence-valkyrie-over-atomic-0.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "doomscizor-oval-accel",
+      "name": "Doomscizor Oval Accel",
+      "generation": "Burst",
+      "blader": "Daigo",
+      "type": "attack",
+      "file": "models/doomscizor-oval-accel.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dark-doomscizor-force-jaggy",
+      "name": "Dark Doomscizor Force Jaggy",
+      "generation": "Burst",
+      "blader": "Daigo",
+      "type": "attack",
+      "file": "models/dark-doomscizor-force-jaggy.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "kaiser-kerbeus-limited-press",
+      "name": "Kaiser Kerbeus Limited Press",
+      "generation": "Burst",
+      "blader": "Ken",
+      "type": "defense",
+      "file": "models/kaiser-kerbeus-limited-press.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "xeno-xcalius-magnum-impact",
+      "name": "Xeno Xcalius Magnum Impact",
+      "generation": "Burst",
+      "blader": "Xander",
+      "type": "attack",
+      "file": "models/xeno-xcalius-magnum-impact.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "sieg-xcalibur-1iron-xtreme",
+      "name": "Sieg Xcalibur 1Iron Xtreme",
+      "generation": "Burst",
+      "blader": "Xander",
+      "type": "attack",
+      "file": "models/sieg-xcalibur-1iron-xtreme.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "xcalibur-force-xtreme",
+      "name": "Xcalibur Force Xtreme",
+      "generation": "Burst",
+      "blader": "Xander",
+      "type": "attack",
+      "file": "models/xcalibur-force-xtreme.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "lost-luinor-nine-spiral",
+      "name": "Lost Luinor Nine Spiral",
+      "generation": "Burst",
+      "blader": "Lui",
+      "type": "attack",
+      "file": "models/lost-luinor-nine-spiral.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "nightmare-luinor-destroy",
+      "name": "Nightmare Luinor Destroy",
+      "generation": "Burst",
+      "blader": "Lui",
+      "type": "attack",
+      "file": "models/nightmare-luinor-destroy.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "zwei-longinus-drake-spiral",
+      "name": "Zwei Longinus Drake Spiral",
+      "generation": "Burst",
+      "blader": "Lui",
+      "type": "attack",
+      "file": "models/zwei-longinus-drake-spiral.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "rage-longinus-destroy-3a",
+      "name": "Rage Longinus Destroy 3A",
+      "generation": "Burst",
+      "blader": "Lui",
+      "type": "attack",
+      "file": "models/rage-longinus-destroy-3a.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "guilty-longinus-karma-metal-destroy-2",
+      "name": "Guilty Longinus Karma Metal Destroy-2",
+      "generation": "Burst",
+      "blader": "Lui",
+      "type": "attack",
+      "file": "models/guilty-longinus-karma-metal-destroy-2.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "drain-fafnir-8-nothing",
+      "name": "Drain Fafnir 8 Nothing",
+      "generation": "Burst",
+      "blader": "Free",
+      "type": "stamina",
+      "file": "models/drain-fafnir-8-nothing.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "geist-fafnir-8-absorb",
+      "name": "Geist Fafnir 8 Absorb",
+      "generation": "Burst",
+      "blader": "Free",
+      "type": "stamina",
+      "file": "models/geist-fafnir-8-absorb.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "mirage-fafnir-nothing-2s",
+      "name": "Mirage Fafnir Nothing 2S",
+      "generation": "Burst",
+      "blader": "Free",
+      "type": "stamina",
+      "file": "models/mirage-fafnir-nothing-2s.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "vanish-fafnir-tapered-kick-3",
+      "name": "Vanish Fafnir Tapered Kick-3",
+      "generation": "Burst",
+      "blader": "Free",
+      "type": "stamina",
+      "file": "models/vanish-fafnir-tapered-kick-3.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "revive-phoenix-10-friction",
+      "name": "Revive Phoenix 10 Friction",
+      "generation": "Burst",
+      "blader": "Phi",
+      "type": "defense",
+      "file": "models/revive-phoenix-10-friction.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dead-phoenix-0atomic",
+      "name": "Dead Phoenix 0Atomic",
+      "generation": "Burst",
+      "blader": "Phi",
+      "type": "defense",
+      "file": "models/dead-phoenix-0atomic.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "z-achilles-11-xtend",
+      "name": "Z Achilles 11 Xtend",
+      "generation": "Burst",
+      "blader": "Aiger",
+      "type": "balance",
+      "file": "models/z-achilles-11-xtend.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "union-achilles-convert-xtend",
+      "name": "Union Achilles Convert Xtend+",
+      "generation": "Burst",
+      "blader": "Aiger",
+      "type": "balance",
+      "file": "models/union-achilles-convert-xtend.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "ace-dragon-sting-charge",
+      "name": "Ace Dragon Sting Charge",
+      "generation": "Burst",
+      "blader": "Drum",
+      "type": "balance",
+      "file": "models/ace-dragon-sting-charge.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "rock-dragon-sting-charge",
+      "name": "Rock Dragon Sting Charge",
+      "generation": "Burst",
+      "blader": "Drum",
+      "type": "defense",
+      "file": "models/rock-dragon-sting-charge.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "grand-dragon-ignition",
+      "name": "Grand Dragon Ignition",
+      "generation": "Burst",
+      "blader": "Drum",
+      "type": "stamina",
+      "file": "models/grand-dragon-ignition.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "imperial-dragon-ignition",
+      "name": "Imperial Dragon Ignition",
+      "generation": "Burst",
+      "blader": "Drum",
+      "type": "attack",
+      "file": "models/imperial-dragon-ignition.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "judgement-joker-00turn-trick",
+      "name": "Judgement Joker 00Turn Trick",
+      "generation": "Burst",
+      "blader": "Joe",
+      "type": "balance",
+      "file": "models/judgement-joker-00turn-trick.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dread-bahamut-7wall-orbit",
+      "name": "Dread Bahamut 7Wall Orbit",
+      "generation": "Burst",
+      "blader": "Blind",
+      "type": "defense",
+      "file": "models/dread-bahamut-7wall-orbit.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "venom-diabolos-vanguard-bullet",
+      "name": "Venom Diabolos Vanguard Bullet",
+      "generation": "Burst",
+      "blader": "Delta",
+      "type": "attack",
+      "file": "models/venom-diabolos-vanguard-bullet.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "master-diabolos-generate",
+      "name": "Master Diabolos Generate",
+      "generation": "Burst",
+      "blader": "Delta",
+      "type": "balance",
+      "file": "models/master-diabolos-generate.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "erase-diabolos-sting-evolution",
+      "name": "Erase Diabolos Sting Evolution",
+      "generation": "Burst",
+      "blader": "Delta",
+      "type": "attack",
+      "file": "models/erase-diabolos-sting-evolution.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "super-hyperion-xceed-1a",
+      "name": "Super Hyperion Xceed 1A",
+      "generation": "Burst",
+      "blader": "Hyuga",
+      "type": "attack",
+      "file": "models/super-hyperion-xceed-1a.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "king-helios-zone-1b",
+      "name": "King Helios Zone 1B",
+      "generation": "Burst",
+      "blader": "Hikaru",
+      "type": "balance",
+      "file": "models/king-helios-zone-1b.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "variant-lucifer-mobius-2d",
+      "name": "Variant Lucifer Mobius 2D",
+      "generation": "Burst",
+      "blader": "Lean",
+      "type": "defense",
+      "file": "models/variant-lucifer-mobius-2d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dynamite-belial-nexus-venture-2",
+      "name": "Dynamite Belial Nexus Venture-2",
+      "generation": "Burst",
+      "blader": "Bel",
+      "type": "attack",
+      "file": "models/dynamite-belial-nexus-venture-2.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "devil-belial-nexus-evolution-3",
+      "name": "Devil Belial Nexus Evolution-3",
+      "generation": "Burst",
+      "blader": "Bel",
+      "type": "attack",
+      "file": "models/devil-belial-nexus-evolution-3.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "divine-belial-nexus-adventure-3",
+      "name": "Divine Belial Nexus Adventure-3",
+      "generation": "Burst",
+      "blader": "Bel",
+      "type": "attack",
+      "file": "models/divine-belial-nexus-adventure-3.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "roar-bahamut-giga-moment-10",
+      "name": "Roar Bahamut Giga Moment-10",
+      "generation": "Burst",
+      "blader": "Basara",
+      "type": "defense",
+      "file": "models/roar-bahamut-giga-moment-10.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "zeal-achilles-giga-high-xtend-3",
+      "name": "Zeal Achilles Giga High Xtend'-3",
+      "generation": "Burst",
+      "blader": "Pri",
+      "type": "balance",
+      "file": "models/zeal-achilles-giga-high-xtend-3.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dran-sword-3-60f",
+      "name": "Dran Sword 3-60F",
+      "generation": "X",
+      "blader": "Bird",
+      "type": "attack",
+      "file": "models/dran-sword-3-60f.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dran-dagger-4-60r",
+      "name": "Dran Dagger 4-60R",
+      "generation": "X",
+      "blader": "Bird",
+      "type": "attack",
+      "file": "models/dran-dagger-4-60r.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dran-buster-1-60a",
+      "name": "Dran Buster 1-60A",
+      "generation": "X",
+      "blader": "Bird",
+      "type": "attack",
+      "file": "models/dran-buster-1-60a.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "wizard-arrow-4-80b",
+      "name": "Wizard Arrow 4-80B",
+      "generation": "X",
+      "blader": "Multi",
+      "type": "stamina",
+      "file": "models/wizard-arrow-4-80b.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "wizard-rod-5-70db",
+      "name": "Wizard Rod 5-70DB",
+      "generation": "X",
+      "blader": "Multi",
+      "type": "stamina",
+      "file": "models/wizard-rod-5-70db.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "knight-shield-5-80t",
+      "name": "Knight Shield 5-80T",
+      "generation": "X",
+      "blader": "Robin",
+      "type": "defense",
+      "file": "models/knight-shield-5-80t.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "knight-lance-3-60lf",
+      "name": "Knight Lance 3-60LF",
+      "generation": "X",
+      "blader": "Robin",
+      "type": "defense",
+      "file": "models/knight-lance-3-60lf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "hells-scythe-4-60t",
+      "name": "Hells Scythe 4-60T",
+      "generation": "X",
+      "blader": "Multi",
+      "type": "balance",
+      "file": "models/hells-scythe-4-60t.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "hells-chain-5-60ht",
+      "name": "Hells Chain 5-60HT",
+      "generation": "X",
+      "blader": "Multi",
+      "type": "defense",
+      "file": "models/hells-chain-5-60ht.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "hells-hammer-3-70h",
+      "name": "Hells Hammer 3-70H",
+      "generation": "X",
+      "blader": "Robin",
+      "type": "attack",
+      "file": "models/hells-hammer-3-70h.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "shark-edge-3-80f",
+      "name": "Shark Edge 3-80F",
+      "generation": "X",
+      "blader": "Kamen X",
+      "type": "attack",
+      "file": "models/shark-edge-3-80f.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "leon-claw-5-60p",
+      "name": "Leon Claw 5-60P",
+      "generation": "X",
+      "blader": "Titus",
+      "type": "attack",
+      "file": "models/leon-claw-5-60p.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "leon-crest-7-60gn",
+      "name": "Leon Crest 7-60GN",
+      "generation": "X",
+      "blader": "Titus",
+      "type": "defense",
+      "file": "models/leon-crest-7-60gn.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "phoenix-wing-9-60gf",
+      "name": "Phoenix Wing 9-60GF",
+      "generation": "X",
+      "blader": "Bird",
+      "type": "attack",
+      "file": "models/phoenix-wing-9-60gf.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "unicorn-sting-5-60gp",
+      "name": "Unicorn Sting 5-60GP",
+      "generation": "X",
+      "blader": "Kamen Y",
+      "type": "balance",
+      "file": "models/unicorn-sting-5-60gp.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "cobalt-drake-4-60f",
+      "name": "Cobalt Drake 4-60F",
+      "generation": "X",
+      "blader": "Khrome",
+      "type": "attack",
+      "file": "models/cobalt-drake-4-60f.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "cobalt-dragoon-2-60c",
+      "name": "Cobalt Dragoon 2-60C",
+      "generation": "X",
+      "blader": "Khrome",
+      "type": "attack",
+      "file": "models/cobalt-dragoon-2-60c.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "samurai-saber-2-70l",
+      "name": "Samurai Saber 2-70L",
+      "generation": "X",
+      "blader": "Tenka",
+      "type": "attack",
+      "file": "models/samurai-saber-2-70l.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "impact-drake-9-60lr",
+      "name": "Impact Drake 9-60LR",
+      "generation": "X",
+      "blader": "Jaxon",
+      "type": "attack",
+      "file": "models/impact-drake-9-60lr.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "silver-wolf-3-80fb",
+      "name": "Silver Wolf 3-80FB",
+      "generation": "X",
+      "blader": "Shiguru",
+      "type": "stamina",
+      "file": "models/silver-wolf-3-80fb.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "black-shell-4-60d",
+      "name": "Black Shell 4-60D",
+      "generation": "X",
+      "blader": "Ciel",
+      "type": "defense",
+      "file": "models/black-shell-4-60d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "wyvern-gale-5-80gb",
+      "name": "Wyvern Gale 5-80GB",
+      "generation": "X",
+      "blader": "Warden",
+      "type": "balance",
+      "file": "models/wyvern-gale-5-80gb.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "phoenix-feather-3-80n",
+      "name": "Phoenix Feather 3-80N",
+      "generation": "X",
+      "blader": "Burn",
+      "type": "balance",
+      "file": "models/phoenix-feather-3-80n.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "rhino-horn-3-80s",
+      "name": "Rhino Horn 3-80S",
+      "generation": "X",
+      "blader": "Toguro",
+      "type": "defense",
+      "file": "models/rhino-horn-3-80s.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "viper-tail-5-80o",
+      "name": "Viper Tail 5-80O",
+      "generation": "X",
+      "blader": "Toguro",
+      "type": "balance",
+      "file": "models/viper-tail-5-80o.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "dranzer-spiral-3-80t",
+      "name": "Dranzer Spiral 3-80T",
+      "generation": "X",
+      "blader": "—",
+      "type": "balance",
+      "file": "models/dranzer-spiral-3-80t.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "draciel-shield-7-60d",
+      "name": "Draciel Shield 7-60D",
+      "generation": "X",
+      "blader": "—",
+      "type": "defense",
+      "file": "models/draciel-shield-7-60d.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "aero-pegasus-3-70a",
+      "name": "Aero Pegasus 3-70A",
+      "generation": "X",
+      "blader": "Omega",
+      "type": "attack",
+      "file": "models/aero-pegasus-3-70a.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "bear-scratch-5-60f",
+      "name": "Bear Scratch 5-60F",
+      "generation": "X",
+      "blader": "—",
+      "type": "attack",
+      "file": "models/bear-scratch-5-60f.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    },
+    {
+      "id": "crimson-garuda-4-70tp",
+      "name": "Crimson Garuda 4-70TP",
+      "generation": "X",
+      "blader": "Karla",
+      "type": "balance",
+      "file": "models/crimson-garuda-4-70tp.glb",
+      "parts": [
+        "Upper_Layer",
+        "Metal_Disc",
+        "Center_Bolt",
+        "Core",
+        "Performance_Tip"
+      ],
+      "geometry_note": "Original stylized procedural geometry; not an exact official replica."
+    }
+  ]
+}

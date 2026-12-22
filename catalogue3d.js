@@ -2,14 +2,18 @@
 /* Affichage des toupies du catalogue Beyblade dans Girovent. À charger après game.js. */
 {
   const recs = new Map(CATALOGUE.toupies.map(r => [r[0], r]));
+  const fixe = new Set(['Inferno Ifrit Magnum Liner', 'Legend Spryzen 7Merge Unite']); // toupies de l'animation d'invocation : apparence conservée
+  const lisC = s => { const v = [...s].map(c => .74 + .26 * parseInt(c, 36) / 35), n = v.length; return u => { const x = frac(u) * n, i = Math.floor(x), k = x - i; return v[i % n] * (1 - k) + v[(i + 1) % n] * k; }; };
+  if (typeof FORMES !== 'undefined') for (const t of TOPS) { const f = FORMES[t.nom]; if (f && t.rar !== 'UR' && !fixe.has(t.nom)) t.forme = { a: lisC(f[1] || f[0]), b: f[0] && f[1] ? lisC(f[0]) : null, n: f[2], col: f[3] }; }
   for (const t of TOPS) if (t.ri >= CAT0) { const r = recs.get(t.nom); t.cat = { lame: r[5], col: CATALOGUE.couleurs[r[6]] }; }
 
   /* Les GLB du catalogue sont des volumes provisoires, tous bâtis sur le même modèle : le jeu garde leur couleur et leur
      nombre de lames, et sculpte le reste avec le moteur, pour que chaque toupie ait sa silhouette et ses détails. */
   const SECOND = ['#f6efdd', '#ffc93c', '#1b1d26', '#35c3ff', '#ff5a36', '#8b4fd0', '#5ff0d0', '#ff4f9a'], GL = ['swirl', 'dune', 'snow', 'leaf', 'flame', 'bolt', 'drop', 'eye', 'atom'];
   const part0 = part, sprite0 = sprite, paint0 = paint;
-  part = (t, k) => { const r = part0(t, k), v = t.c && t.c[k]; if (typeof v === 'string') return r; const o = typeof v === 'number' ? TOPS[v] : t, q = o.cat; if (!q) return r; const c = t.c || {}, i = o.id, n = CATALOGUE.lames[q.lame].length / 27;
-    let s = SECOND[i * 5 % 8]; if (Math.abs(lum(s) - lum(q.col[0])) < 45) s = lum(q.col[0]) > 130 ? '#1b1d26' : '#f6efdd'; if (!(k === 'anneau' && c.ca != null)) r.A = q.col[0]; if (!(k === 'boulon' && c.cb != null)) r.B = i % 2 ? shadeHex(q.col[0], -.35) : s; r.C = k === 'boulon' && !(i % 2) ? q.col[0] : s; r.glyph = GL[i * 7 % 9]; if (k === 'anneau') r.n2 = n; if (k === 'roue') r.n1 = n; return r; };
+  part = (t, k) => { const r = part0(t, k), v = t.c && t.c[k]; if (typeof v === 'string') return r; const o = typeof v === 'number' ? TOPS[v] : t; let q = o.cat; if (!q) return r; const c = t.c || {}, i = o.id, n = o.forme ? o.forme.n : CATALOGUE.lames[q.lame].length / 27; if (o.forme) q = { ...q, col: [o.forme.col, o.forme.col] };
+    let s = SECOND[i * 5 % 8]; if (Math.abs(lum(s) - lum(q.col[0])) < 45) s = lum(q.col[0]) > 130 ? '#1b1d26' : '#f6efdd'; if (!(k === 'anneau' && c.ca != null)) r.A = q.col[0]; if (!(k === 'boulon' && c.cb != null)) r.B = i % 2 ? shadeHex(q.col[0], -.35) : s; r.C = k === 'boulon' && !(i % 2) ? q.col[0] : s; r.glyph = GL[i * 7 % 9]; if (k === 'anneau') r.n2 = n; if (k === 'roue') r.n1 = n;
+    if (o.forme && k === 'anneau') { const F = o.forme, m = n * (r.lvl > 1 ? 2 : 1); r.f2 = x => F.a(x / m); if (F.b) { const n1 = r.n1; r.f3 = x => .8 + .2 * (F.b(x / n1) - .74) / .26; } } return r; }; // silhouettes des bibliothèques 3D
   const shadeHex = (h, k) => '#' + shade(h, k).match(/\d+/g).map(v => (+v).toString(16).padStart(2, '0')).join('');
   sprite = t => sprite0(t.cat && !t.key ? { ...t, key: 'cat' + t.id } : t); // mémoire limitée : ces textures sont recyclées
 

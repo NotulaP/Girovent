@@ -1,0 +1,178 @@
+﻿name,generation,blader,type,file
+Dragoon S,Original,Tyson,attack,models/dragoon-s.glb
+Dragoon F,Original,Tyson,attack,models/dragoon-f.glb
+Dragoon V,Original,Tyson,attack,models/dragoon-v.glb
+Dragoon V2,Original,Tyson,attack,models/dragoon-v2.glb
+Dragoon G,Original,Tyson,attack,models/dragoon-g.glb
+Dragoon GT,Original,Tyson,attack,models/dragoon-gt.glb
+Dranzer S,Original,Kai,balance,models/dranzer-s.glb
+Dranzer F,Original,Kai,balance,models/dranzer-f.glb
+Dranzer V,Original,Kai,balance,models/dranzer-v.glb
+Dranzer V2,Original,Kai,balance,models/dranzer-v2.glb
+Dranzer G,Original,Kai,balance,models/dranzer-g.glb
+Dranzer GT,Original,Kai,balance,models/dranzer-gt.glb
+Draciel S,Original,Max,defense,models/draciel-s.glb
+Draciel F,Original,Max,defense,models/draciel-f.glb
+Draciel V,Original,Max,defense,models/draciel-v.glb
+Draciel V2,Original,Max,defense,models/draciel-v2.glb
+Draciel G,Original,Max,defense,models/draciel-g.glb
+Driger S,Original,Ray,balance,models/driger-s.glb
+Driger F,Original,Ray,balance,models/driger-f.glb
+Driger V,Original,Ray,balance,models/driger-v.glb
+Driger V2,Original,Ray,balance,models/driger-v2.glb
+Driger G,Original,Ray,balance,models/driger-g.glb
+Driger MS,Original,Ray,balance,models/driger-ms.glb
+Wolborg,Original,Tala,defense,models/wolborg.glb
+Wolborg 2,Original,Tala,defense,models/wolborg-2.glb
+Wolborg 4,Original,Tala,defense,models/wolborg-4.glb
+Seaborg,Original,Kane,attack,models/seaborg.glb
+Seaborg 2,Original,Kane,attack,models/seaborg-2.glb
+Trygle,Original,Michael,attack,models/trygle.glb
+Trypio,Original,Eddy,defense,models/trypio.glb
+Galman,Original,Michael,balance,models/galman.glb
+Gargoyle,Original,Miguel,attack,models/gargoyle.glb
+Dark Gargoyle,Original,Miguel,attack,models/dark-gargoyle.glb
+Gaia Dragoon,Original,Daichi,attack,models/gaia-dragoon.glb
+Strata Dragoon,Original,Daichi,attack,models/strata-dragoon.glb
+Zeus,Original,Brooklyn,stamina,models/zeus.glb
+Burning Cerberus,Original,Zeo,balance,models/burning-cerberus.glb
+Flash Leopard,Original,Ozuma,attack,models/flash-leopard.glb
+Poseidon,Original,Mystel,stamina,models/poseidon.glb
+Apollon,Original,Mystel,attack,models/apollon.glb
+Rock Bison,Original,Rick,defense,models/rock-bison.glb
+Unicolyon,Original,Robert,balance,models/unicolyon.glb
+Griffolyon,Original,Robert,balance,models/griffolyon.glb
+Salamalyon,Original,Johnny,attack,models/salamalyon.glb
+Bistool,Original,Oliver,balance,models/bistool.glb
+Storm Pegasus 105RF,Metal,Gingka,attack,models/storm-pegasus-105rf.glb
+Cyber Pegasus 100HF,Metal,Gingka,attack,models/cyber-pegasus-100hf.glb
+Galaxy Pegasus W105R2F,Metal,Gingka,attack,models/galaxy-pegasus-w105r2f.glb
+Cosmic Pegasus F:D,Metal,Gingka,attack,models/cosmic-pegasus-f-d.glb
+Big Bang Pegasus F:D,Metal,Gingka,attack,models/big-bang-pegasus-f-d.glb
+Samurai Pegasus W105R2F,Metal,Zyro,attack,models/samurai-pegasus-w105r2f.glb
+Rock Leone 145WB,Metal,Kyoya,defense,models/rock-leone-145wb.glb
+Fang Leone 130W2D,Metal,Kyoya,defense,models/fang-leone-130w2d.glb
+Flash Sagittario 230WD,Metal,Kenta,stamina,models/flash-sagittario-230wd.glb
+Flame Sagittario C145S,Metal,Kenta,stamina,models/flame-sagittario-c145s.glb
+Dark Bull H145SD,Metal,Benkei,defense,models/dark-bull-h145sd.glb
+Rock Aries ED145D,Metal,Reiji,defense,models/rock-aries-ed145d.glb
+Earth Eagle 145WD,Metal,Tsubasa,stamina,models/earth-eagle-145wd.glb
+Flame Libra T125ES,Metal,Yu,stamina,models/flame-libra-t125es.glb
+Lightning L-Drago 100HF,Metal,Ryuga,attack,models/lightning-l-drago-100hf.glb
+Meteo L-Drago LW105LF,Metal,Ryuga,attack,models/meteo-l-drago-lw105lf.glb
+L-Drago Destructor F:S,Metal,Ryuga,attack,models/l-drago-destructor-f-s.glb
+L-Drago Guardian S130MB,Metal,Ryuga,defense,models/l-drago-guardian-s130mb.glb
+Dark Wolf DF145FS,Metal,Doji,balance,models/dark-wolf-df145fs.glb
+Burn Phoenix 135MS,Metal,Phoenix,balance,models/burn-phoenix-135ms.glb
+Thermal Pisces T125ES,Metal,Hyoma,stamina,models/thermal-pisces-t125es.glb
+Mad Cancer CH120SF,Metal,Teru,attack,models/mad-cancer-ch120sf.glb
+Poison Serpent SW145SD,Metal,Sora,defense,models/poison-serpent-sw145sd.glb
+Evil Gemios DF145FS,Metal,Reiji,balance,models/evil-gemios-df145fs.glb
+Grand Capricorn 145D,Metal,Chi-yun,defense,models/grand-capricorn-145d.glb
+Ray Striker D125CS,Metal,Masamune,attack,models/ray-striker-d125cs.glb
+Thermal Lacerta WA130HF,Metal,Chao Xin,attack,models/thermal-lacerta-wa130hf.glb
+Rock Zurafa R145WB,Metal,Benkei,defense,models/rock-zurafa-r145wb.glb
+Evil Befall UW145EWD,Metal,Klaus,stamina,models/evil-befall-uw145ewd.glb
+Hades Kerbecs BD145DS,Metal,Damian,defense,models/hades-kerbecs-bd145ds.glb
+Basalt Horogium 145WD,Metal,Toby,defense,models/basalt-horogium-145wd.glb
+Gravity Perseus AD145WD,Metal,Julian,balance,models/gravity-perseus-ad145wd.glb
+Ray Gil 100RSF,Metal,Jack,attack,models/ray-gil-100rsf.glb
+Killer Beafowl UW145EWD,Metal,Klaus,stamina,models/killer-beafowl-uw145ewd.glb
+Jade Jupiter S130RB,Metal,Dynamis,stamina,models/jade-jupiter-s130rb.glb
+VariAres D:D,Metal,King,balance,models/variares-d-d.glb
+Death Quetzalcoatl 125RDF,Metal,King,defense,models/death-quetzalcoatl-125rdf.glb
+Duo Uranus 230WD,Metal,Chris,stamina,models/duo-uranus-230wd.glb
+Scythe Kronos T125EDS,Metal,Yuki,stamina,models/scythe-kronos-t125eds.glb
+Blitz Striker 100RSF,Metal,Masamune,attack,models/blitz-striker-100rsf.glb
+Phantom Orion B:D,Metal,Chris,stamina,models/phantom-orion-b-d.glb
+Beat Lynx TH170WD,Metal,Tsubasa,balance,models/beat-lynx-th170wd.glb
+Diablo Nemesis X:D,Metal,Rago,balance,models/diablo-nemesis-x-d.glb
+Ronin Dragoon LW160BSF,Metal,Sakyo,attack,models/ronin-dragoon-lw160bsf.glb
+Pirate Orochi 145D,Metal,Eight,balance,models/pirate-orochi-145d.glb
+Guardian Leviathan 160SB,Metal,Kite,defense,models/guardian-leviathan-160sb.glb
+Ninja Salamander SW145SD,Metal,Shinobu,attack,models/ninja-salamander-sw145sd.glb
+Dark Knight Dragooon LW160BSF,Metal,Sakyo,attack,models/dark-knight-dragooon-lw160bsf.glb
+Rising Ragnaruk G.R,Burst,Rantaro,stamina,models/rising-ragnaruk-g-r.glb
+Roktavor Heavy Survive,Burst,Rantaro,stamina,models/roktavor-heavy-survive.glb
+Raging Roktavor Gravity Revolve,Burst,Rantaro,stamina,models/raging-roktavor-gravity-revolve.glb
+Storm Spryzen Knuckle Unite,Burst,Shu,balance,models/storm-spryzen-knuckle-unite.glb
+Legend Spryzen 7Merge Unite,Burst,Shu,balance,models/legend-spryzen-7merge-unite.glb
+Spryzen Requiem 0 Zeta,Burst,Shu,balance,models/spryzen-requiem-0-zeta.glb
+Cho-Z Spriggan 0Wall Zeta,Burst,Shu,balance,models/cho-z-spriggan-0wall-zeta.glb
+Lord Spriggan Blitz Dimension,Burst,Shu,balance,models/lord-spriggan-blitz-dimension.glb
+World Spriggan Unite 2B,Burst,Shu,balance,models/world-spriggan-unite-2b.glb
+Astral Spriggan Over Quattro-0,Burst,Shu,balance,models/astral-spriggan-over-quattro-0.glb
+Victory Valtryek Boost Variable,Burst,Valt,attack,models/victory-valtryek-boost-variable.glb
+Genesis Valtryek 6Vortex Reboot,Burst,Valt,attack,models/genesis-valtryek-6vortex-reboot.glb
+God Valkyrie 6Vortex Reboot,Burst,Valt,attack,models/god-valkyrie-6vortex-reboot.glb
+Winning Valkyrie 12 Volcanic,Burst,Valt,attack,models/winning-valkyrie-12-volcanic.glb
+Slash Valkyrie Blitz Power,Burst,Valt,attack,models/slash-valkyrie-blitz-power.glb
+Brave Valkyrie Evolution 2A,Burst,Valt,attack,models/brave-valkyrie-evolution-2a.glb
+Ultimate Valkyrie Legacy Variable-9,Burst,Valt,attack,models/ultimate-valkyrie-legacy-variable-9.glb
+Prominence Valkyrie Over Atomic-0,Burst,Valt,attack,models/prominence-valkyrie-over-atomic-0.glb
+Doomscizor Oval Accel,Burst,Daigo,attack,models/doomscizor-oval-accel.glb
+Dark Doomscizor Force Jaggy,Burst,Daigo,attack,models/dark-doomscizor-force-jaggy.glb
+Kaiser Kerbeus Limited Press,Burst,Ken,defense,models/kaiser-kerbeus-limited-press.glb
+Xeno Xcalius Magnum Impact,Burst,Xander,attack,models/xeno-xcalius-magnum-impact.glb
+Sieg Xcalibur 1Iron Xtreme,Burst,Xander,attack,models/sieg-xcalibur-1iron-xtreme.glb
+Xcalibur Force Xtreme,Burst,Xander,attack,models/xcalibur-force-xtreme.glb
+Lost Luinor Nine Spiral,Burst,Lui,attack,models/lost-luinor-nine-spiral.glb
+Nightmare Luinor Destroy,Burst,Lui,attack,models/nightmare-luinor-destroy.glb
+Zwei Longinus Drake Spiral,Burst,Lui,attack,models/zwei-longinus-drake-spiral.glb
+Rage Longinus Destroy 3A,Burst,Lui,attack,models/rage-longinus-destroy-3a.glb
+Guilty Longinus Karma Metal Destroy-2,Burst,Lui,attack,models/guilty-longinus-karma-metal-destroy-2.glb
+Drain Fafnir 8 Nothing,Burst,Free,stamina,models/drain-fafnir-8-nothing.glb
+Geist Fafnir 8 Absorb,Burst,Free,stamina,models/geist-fafnir-8-absorb.glb
+Mirage Fafnir Nothing 2S,Burst,Free,stamina,models/mirage-fafnir-nothing-2s.glb
+Vanish Fafnir Tapered Kick-3,Burst,Free,stamina,models/vanish-fafnir-tapered-kick-3.glb
+Revive Phoenix 10 Friction,Burst,Phi,defense,models/revive-phoenix-10-friction.glb
+Dead Phoenix 0Atomic,Burst,Phi,defense,models/dead-phoenix-0atomic.glb
+Z Achilles 11 Xtend,Burst,Aiger,balance,models/z-achilles-11-xtend.glb
+Union Achilles Convert Xtend+,Burst,Aiger,balance,models/union-achilles-convert-xtend.glb
+Ace Dragon Sting Charge,Burst,Drum,balance,models/ace-dragon-sting-charge.glb
+Rock Dragon Sting Charge,Burst,Drum,defense,models/rock-dragon-sting-charge.glb
+Grand Dragon Ignition,Burst,Drum,stamina,models/grand-dragon-ignition.glb
+Imperial Dragon Ignition,Burst,Drum,attack,models/imperial-dragon-ignition.glb
+Judgement Joker 00Turn Trick,Burst,Joe,balance,models/judgement-joker-00turn-trick.glb
+Dread Bahamut 7Wall Orbit,Burst,Blind,defense,models/dread-bahamut-7wall-orbit.glb
+Venom Diabolos Vanguard Bullet,Burst,Delta,attack,models/venom-diabolos-vanguard-bullet.glb
+Master Diabolos Generate,Burst,Delta,balance,models/master-diabolos-generate.glb
+Erase Diabolos Sting Evolution,Burst,Delta,attack,models/erase-diabolos-sting-evolution.glb
+Super Hyperion Xceed 1A,Burst,Hyuga,attack,models/super-hyperion-xceed-1a.glb
+King Helios Zone 1B,Burst,Hikaru,balance,models/king-helios-zone-1b.glb
+Variant Lucifer Mobius 2D,Burst,Lean,defense,models/variant-lucifer-mobius-2d.glb
+Dynamite Belial Nexus Venture-2,Burst,Bel,attack,models/dynamite-belial-nexus-venture-2.glb
+Devil Belial Nexus Evolution-3,Burst,Bel,attack,models/devil-belial-nexus-evolution-3.glb
+Divine Belial Nexus Adventure-3,Burst,Bel,attack,models/divine-belial-nexus-adventure-3.glb
+Roar Bahamut Giga Moment-10,Burst,Basara,defense,models/roar-bahamut-giga-moment-10.glb
+Zeal Achilles Giga High Xtend'-3,Burst,Pri,balance,models/zeal-achilles-giga-high-xtend-3.glb
+Dran Sword 3-60F,X,Bird,attack,models/dran-sword-3-60f.glb
+Dran Dagger 4-60R,X,Bird,attack,models/dran-dagger-4-60r.glb
+Dran Buster 1-60A,X,Bird,attack,models/dran-buster-1-60a.glb
+Wizard Arrow 4-80B,X,Multi,stamina,models/wizard-arrow-4-80b.glb
+Wizard Rod 5-70DB,X,Multi,stamina,models/wizard-rod-5-70db.glb
+Knight Shield 5-80T,X,Robin,defense,models/knight-shield-5-80t.glb
+Knight Lance 3-60LF,X,Robin,defense,models/knight-lance-3-60lf.glb
+Hells Scythe 4-60T,X,Multi,balance,models/hells-scythe-4-60t.glb
+Hells Chain 5-60HT,X,Multi,defense,models/hells-chain-5-60ht.glb
+Hells Hammer 3-70H,X,Robin,attack,models/hells-hammer-3-70h.glb
+Shark Edge 3-80F,X,Kamen X,attack,models/shark-edge-3-80f.glb
+Leon Claw 5-60P,X,Titus,attack,models/leon-claw-5-60p.glb
+Leon Crest 7-60GN,X,Titus,defense,models/leon-crest-7-60gn.glb
+Phoenix Wing 9-60GF,X,Bird,attack,models/phoenix-wing-9-60gf.glb
+Unicorn Sting 5-60GP,X,Kamen Y,balance,models/unicorn-sting-5-60gp.glb
+Cobalt Drake 4-60F,X,Khrome,attack,models/cobalt-drake-4-60f.glb
+Cobalt Dragoon 2-60C,X,Khrome,attack,models/cobalt-dragoon-2-60c.glb
+Samurai Saber 2-70L,X,Tenka,attack,models/samurai-saber-2-70l.glb
+Impact Drake 9-60LR,X,Jaxon,attack,models/impact-drake-9-60lr.glb
+Silver Wolf 3-80FB,X,Shiguru,stamina,models/silver-wolf-3-80fb.glb
+Black Shell 4-60D,X,Ciel,defense,models/black-shell-4-60d.glb
+Wyvern Gale 5-80GB,X,Warden,balance,models/wyvern-gale-5-80gb.glb
+Phoenix Feather 3-80N,X,Burn,balance,models/phoenix-feather-3-80n.glb
+Rhino Horn 3-80S,X,Toguro,defense,models/rhino-horn-3-80s.glb
+Viper Tail 5-80O,X,Toguro,balance,models/viper-tail-5-80o.glb
+Dranzer Spiral 3-80T,X,—,balance,models/dranzer-spiral-3-80t.glb
+Draciel Shield 7-60D,X,—,defense,models/draciel-shield-7-60d.glb
+Aero Pegasus 3-70A,X,Omega,attack,models/aero-pegasus-3-70a.glb
+Bear Scratch 5-60F,X,—,attack,models/bear-scratch-5-60f.glb
+Crimson Garuda 4-70TP,X,Karla,balance,models/crimson-garuda-4-70tp.glb

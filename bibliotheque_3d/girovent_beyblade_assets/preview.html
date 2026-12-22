@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aperçu des modèles</title>
+<style>body{margin:0;background:#050b18;color:#eaf6fa;font:15px system-ui;padding:16px}select{width:100%;padding:12px;background:#10223b;color:white;border:1px solid #2a9dff}#v{height:65vh;min-height:320px;margin-top:12px;border:1px solid #2a9dff;background:#071328}</style>
+<h2>Bibliothèque 3D — aperçu</h2><select id="sel"></select><div id="v"></div><p>Modèles stylisés de prototypage, non officiels.</p>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+import {GLTFLoader} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
+const data=await fetch('./catalogue.json').then(r=>r.json()), sel=document.querySelector('#sel'), host=document.querySelector('#v');
+for(const t of data.tops){let o=document.createElement('option');o.value=t.file;o.textContent=t.name+' — '+t.generation;sel.append(o)}
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x071328);
+const camera=new THREE.PerspectiveCamera(38,1,.1,100);camera.position.set(2.8,3.2,4.2);camera.lookAt(0,0,.2);
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false});renderer.setPixelRatio(Math.min(devicePixelRatio,2));host.append(renderer.domElement);
+scene.add(new THREE.HemisphereLight(0xffffff,0x263650,2));const l=new THREE.DirectionalLight(0xffffff,2.4);l.position.set(3,5,4);scene.add(l);
+const loader=new GLTFLoader();let obj;
+async function load(){if(obj)scene.remove(obj);obj=(await loader.loadAsync('./'+sel.value)).scene;scene.add(obj)}
+sel.onchange=load;await load();
+function resize(){const w=host.clientWidth,h=host.clientHeight;renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix()}new ResizeObserver(resize).observe(host);resize();
+function tick(){requestAnimationFrame(tick);if(obj)obj.rotation.z+=.008;renderer.render(scene,camera)}tick();
+</script></html>

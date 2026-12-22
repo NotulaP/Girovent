@@ -1,0 +1,83 @@
+﻿name,generation,blader,type,file,accuracy
+Dragoon Storm,Original,Tyson,attack,models/dragoon-storm.glb,original_stylized_placeholder_not_official_replica
+Dragoon V2,Original,Tyson,attack,models/dragoon-v2.glb,original_stylized_placeholder_not_official_replica
+Dragoon G,Original,Tyson,attack,models/dragoon-g.glb,original_stylized_placeholder_not_official_replica
+Dranzer S,Original,Kai,balance,models/dranzer-s.glb,original_stylized_placeholder_not_official_replica
+Dranzer V2,Original,Kai,balance,models/dranzer-v2.glb,original_stylized_placeholder_not_official_replica
+Black Dranzer,Original,Kai,attack,models/black-dranzer.glb,original_stylized_placeholder_not_official_replica
+Draciel F,Original,Max,defense,models/draciel-f.glb,original_stylized_placeholder_not_official_replica
+Draciel V2,Original,Max,defense,models/draciel-v2.glb,original_stylized_placeholder_not_official_replica
+Driger F,Original,Ray,balance,models/driger-f.glb,original_stylized_placeholder_not_official_replica
+Driger V2,Original,Ray,attack,models/driger-v2.glb,original_stylized_placeholder_not_official_replica
+Wolborg 2,Original,Tala,defense,models/wolborg-2.glb,original_stylized_placeholder_not_official_replica
+Zeus,Original,Brooklyn,stamina,models/zeus.glb,original_stylized_placeholder_not_official_replica
+Gaia Dragoon,Original,Daichi,attack,models/gaia-dragoon.glb,original_stylized_placeholder_not_official_replica
+Burning Cerberus,Original,Zeo,balance,models/burning-cerberus.glb,original_stylized_placeholder_not_official_replica
+Trygle,Original,Michael,attack,models/trygle.glb,original_stylized_placeholder_not_official_replica
+Storm Pegasus 105RF,Metal,Gingka,attack,models/storm-pegasus-105rf.glb,original_stylized_placeholder_not_official_replica
+Rock Leone 145WB,Metal,Kyoya,defense,models/rock-leone-145wb.glb,original_stylized_placeholder_not_official_replica
+Flame Sagittario C145S,Metal,Kenta,stamina,models/flame-sagittario-c145s.glb,original_stylized_placeholder_not_official_replica
+Dark Bull H145SD,Metal,Benkei,defense,models/dark-bull-h145sd.glb,original_stylized_placeholder_not_official_replica
+Earth Eagle 145WD,Metal,Tsubasa,stamina,models/earth-eagle-145wd.glb,original_stylized_placeholder_not_official_replica
+Lightning L-Drago 100HF,Metal,Ryuga,attack,models/lightning-l-drago-100hf.glb,original_stylized_placeholder_not_official_replica
+Meteo L-Drago LW105LF,Metal,Ryuga,attack,models/meteo-l-drago-lw105lf.glb,original_stylized_placeholder_not_official_replica
+Galaxy Pegasus W105R2F,Metal,Gingka,attack,models/galaxy-pegasus-w105r2f.glb,original_stylized_placeholder_not_official_replica
+Ray Striker D125CS,Metal,Masamune,balance,models/ray-striker-d125cs.glb,original_stylized_placeholder_not_official_replica
+Hades Kerbecs BD145DS,Metal,Damian,defense,models/hades-kerbecs-bd145ds.glb,original_stylized_placeholder_not_official_replica
+Basalt Horogium 145WD,Metal,Toby,defense,models/basalt-horogium-145wd.glb,original_stylized_placeholder_not_official_replica
+Gravity Perseus AD145WD,Metal,Julian,balance,models/gravity-perseus-ad145wd.glb,original_stylized_placeholder_not_official_replica
+Phantom Orion B:D,Metal,Chris,stamina,models/phantom-orion-b-d.glb,original_stylized_placeholder_not_official_replica
+Cosmic Pegasus F:D,Metal,Gingka,attack,models/cosmic-pegasus-f-d.glb,original_stylized_placeholder_not_official_replica
+Fang Leone 130W2D,Metal,Kyoya,defense,models/fang-leone-130w2d.glb,original_stylized_placeholder_not_official_replica
+Flash Sagittario 230WD,Metal,Kenta,stamina,models/flash-sagittario-230wd.glb,original_stylized_placeholder_not_official_replica
+Diablo Nemesis X:D,Metal,Rago,balance,models/diablo-nemesis-x-d.glb,original_stylized_placeholder_not_official_replica
+Samurai Ifrit,Metal,Zyro,attack,models/samurai-ifrit.glb,original_stylized_placeholder_not_official_replica
+Ronin Dragoon,Metal,Sakyo,attack,models/ronin-dragoon.glb,original_stylized_placeholder_not_official_replica
+Victory Valtryek,Burst,Valt,attack,models/victory-valtryek.glb,original_stylized_placeholder_not_official_replica
+Storm Spryzen,Burst,Shu,balance,models/storm-spryzen.glb,original_stylized_placeholder_not_official_replica
+Raging Roktavor,Burst,Rantaro,stamina,models/raging-roktavor.glb,original_stylized_placeholder_not_official_replica
+Doomscizor,Burst,Daigo,attack,models/doomscizor.glb,original_stylized_placeholder_not_official_replica
+Kaiser Kerbeus,Burst,Ken,defense,models/kaiser-kerbeus.glb,original_stylized_placeholder_not_official_replica
+Xcalibur,Burst,Xander,attack,models/xcalibur.glb,original_stylized_placeholder_not_official_replica
+Nightmare Luinor,Burst,Lui,attack,models/nightmare-luinor.glb,original_stylized_placeholder_not_official_replica
+Drain Fafnir,Burst,Free,stamina,models/drain-fafnir.glb,original_stylized_placeholder_not_official_replica
+Spryzen Requiem,Burst,Shu,balance,models/spryzen-requiem.glb,original_stylized_placeholder_not_official_replica
+God Valkyrie,Burst,Valt,attack,models/god-valkyrie.glb,original_stylized_placeholder_not_official_replica
+Sieg Xcalibur,Burst,Xander,attack,models/sieg-xcalibur.glb,original_stylized_placeholder_not_official_replica
+Revive Phoenix,Burst,Phi,defense,models/revive-phoenix.glb,original_stylized_placeholder_not_official_replica
+Z Achilles,Burst,Aiger,balance,models/z-achilles.glb,original_stylized_placeholder_not_official_replica
+Dead Phoenix,Burst,Phi,defense,models/dead-phoenix.glb,original_stylized_placeholder_not_official_replica
+Ace Dragon,Burst,Drum,balance,models/ace-dragon.glb,original_stylized_placeholder_not_official_replica
+Judgement Joker,Burst,Joe,balance,models/judgement-joker.glb,original_stylized_placeholder_not_official_replica
+Lord Spriggan,Burst,Shu,balance,models/lord-spriggan.glb,original_stylized_placeholder_not_official_replica
+Imperial Dragon,Burst,Drum,attack,models/imperial-dragon.glb,original_stylized_placeholder_not_official_replica
+Brave Valkyrie,Burst,Valt,attack,models/brave-valkyrie.glb,original_stylized_placeholder_not_official_replica
+Rage Longinus,Burst,Lui,attack,models/rage-longinus.glb,original_stylized_placeholder_not_official_replica
+Mirage Fafnir,Burst,Free,stamina,models/mirage-fafnir.glb,original_stylized_placeholder_not_official_replica
+World Spriggan,Burst,Shu,balance,models/world-spriggan.glb,original_stylized_placeholder_not_official_replica
+Dynamite Belial,Burst,Bel,attack,models/dynamite-belial.glb,original_stylized_placeholder_not_official_replica
+Astral Spriggan,Burst,Shu,balance,models/astral-spriggan.glb,original_stylized_placeholder_not_official_replica
+Guilty Longinus,Burst,Lui,attack,models/guilty-longinus.glb,original_stylized_placeholder_not_official_replica
+Ultimate Valkyrie,Burst,Valt,attack,models/ultimate-valkyrie.glb,original_stylized_placeholder_not_official_replica
+Dran Sword 3-60F,X,Bird,attack,models/dran-sword-3-60f.glb,original_stylized_placeholder_not_official_replica
+Dran Dagger 4-60R,X,Bird,attack,models/dran-dagger-4-60r.glb,original_stylized_placeholder_not_official_replica
+Dran Buster 1-60A,X,Bird,attack,models/dran-buster-1-60a.glb,original_stylized_placeholder_not_official_replica
+Wizard Arrow 4-80B,X,Multi,stamina,models/wizard-arrow-4-80b.glb,original_stylized_placeholder_not_official_replica
+Wizard Rod 5-70DB,X,Multi,stamina,models/wizard-rod-5-70db.glb,original_stylized_placeholder_not_official_replica
+Knight Shield 5-80T,X,Robin,defense,models/knight-shield-5-80t.glb,original_stylized_placeholder_not_official_replica
+Knight Lance 3-60LF,X,Robin,defense,models/knight-lance-3-60lf.glb,original_stylized_placeholder_not_official_replica
+Hells Scythe 4-60T,X,Multi,balance,models/hells-scythe-4-60t.glb,original_stylized_placeholder_not_official_replica
+Hells Chain 5-60HT,X,Multi,defense,models/hells-chain-5-60ht.glb,original_stylized_placeholder_not_official_replica
+Hells Hammer 3-70H,X,Robin,attack,models/hells-hammer-3-70h.glb,original_stylized_placeholder_not_official_replica
+Shark Edge 3-80F,X,Kamen X,attack,models/shark-edge-3-80f.glb,original_stylized_placeholder_not_official_replica
+Leon Claw 5-60P,X,Titus,attack,models/leon-claw-5-60p.glb,original_stylized_placeholder_not_official_replica
+Leon Crest 7-60GN,X,Titus,defense,models/leon-crest-7-60gn.glb,original_stylized_placeholder_not_official_replica
+Phoenix Wing 9-60GF,X,Bird,attack,models/phoenix-wing-9-60gf.glb,original_stylized_placeholder_not_official_replica
+Unicorn Sting 5-60GP,X,Kamen Y,balance,models/unicorn-sting-5-60gp.glb,original_stylized_placeholder_not_official_replica
+Cobalt Drake 4-60F,X,Khrome,attack,models/cobalt-drake-4-60f.glb,original_stylized_placeholder_not_official_replica
+Cobalt Dragoon 2-60C,X,Khrome,attack,models/cobalt-dragoon-2-60c.glb,original_stylized_placeholder_not_official_replica
+Samurai Saber 2-70L,X,Tenka,attack,models/samurai-saber-2-70l.glb,original_stylized_placeholder_not_official_replica
+Impact Drake 9-60LR,X,Jaxon,attack,models/impact-drake-9-60lr.glb,original_stylized_placeholder_not_official_replica
+Silver Wolf 3-80FB,X,Shiguru,stamina,models/silver-wolf-3-80fb.glb,original_stylized_placeholder_not_official_replica
+Black Shell 4-60D,X,Ciel,defense,models/black-shell-4-60d.glb,original_stylized_placeholder_not_official_replica
+Wyvern Gale 5-80GB,X,Warden,balance,models/wyvern-gale-5-80gb.glb,original_stylized_placeholder_not_official_replica
