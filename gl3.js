@@ -82,22 +82,32 @@ function top3(c, t, x, y, r, ang, spin, tilt, ex = 0, only = '') {
   c.drawImage(G.cv, 0, 0, px, px, x - r * k, y - r * k, r * 2 * k, r * 2 * k);
 }
 const bowl = r => 62 * Math.min(1, r / 302) ** 2;
-function arenaMesh(ri) {
-  const g = builder(), [a, d] = REGIONS[ri].sol, rim = rgb(shade(a, .5)), low = rgb(shade(a, -.1)), out = rgb(shade(d, -.1)), gate = rgb('#0a2329'), red = rgb('#ff4b2b'), fl = builder(), rs = []; for (let i = 0; i <= 12; i++) rs.push([302 * i / 12, bowl(302 * i / 12)]); fl.rings(96, rs, [1, 1, 1], 0);
-  const N = 180, P = (r, h, t) => [Math.cos(t) * r, h, Math.sin(t) * r], isG = t => GATES.some(q => Math.abs(Math.atan2(Math.sin(t - q), Math.cos(t - q))) < GW);
-  for (let i = 0; i < N; i++) { const t = i / N * Math.PI * 2, u = (i + 1) / N * Math.PI * 2, o = isG((t + u) / 2), h = o ? 63 : 100, prof = [[302, 62], [304, h - 6], [310, h], [330, h], [338, h - 8], [346, -50]]; prof.slice(0, -1).forEach((p, j) => { const q = prof[j + 1]; g.quad(P(p[0], p[1], t), P(q[0], q[1], t), P(q[0], q[1], u), P(p[0], p[1], u), o && j < 4 ? gate : j === 4 ? out : j ? rim : low, o ? 0 : j < 4 ? .55 : .1); }); }
-  for (const q of GATES) for (const s of [-1, 1]) { const t = q + s * GW, e = .02, A = t - e, Z = t + e, R0 = 299, R1 = 342, H = 114; const b = [P(R0, 40, A), P(R1, 40, A), P(R1, 40, Z), P(R0, 40, Z)], T = [P(R0, H, A), P(R1, H, A), P(R1, H, Z), P(R0, H, Z)]; g.quad(...T, red, .2); for (let i = 0; i < 4; i++) g.quad(b[i], b[(i + 1) % 4], T[(i + 1) % 4], T[i], red, .2); }
-  // décor : quai circulaire et voiliers aux couleurs de la région, tout autour de l'arène
-  const dk = builder(), pal = REGIONS[ri].pal.map(rgb), hull = rgb('#0a2329'), sea = rgb(shade(d, -.45)), quay = rgb(shade(a, -.45));
-  dk.rings(60, [[346, -50], [700, -50], [700, -90], [1900, -90]], quay, 0); dk.rings(60, [[702, -80], [1900, -80]], sea, 0);
-  for (let k = 0; k < 18; k++) { const t = k / 18 * Math.PI * 2 + .1, R = 1080 + (k % 3) * 150, h = 330 + (k * 37 % 5) * 45, at = (u, y, o = 0) => { const c = Math.cos(t), n = Math.sin(t); return [c * (R + o) - n * u, y, n * (R + o) + c * u]; };
-    dk.quad(at(-120, -40), at(120, -40), at(85, -90), at(-85, -90), hull, 0); dk.quad(at(-5, -40), at(5, -40), at(4, h), at(-4, h), hull, 0);
-    dk.tri(at(10, -20), at(125, -10), at(8, h - 10), pal[k % 3], 0); dk.tri(at(-10, -10), at(-90, 0), at(-8, h - 70), pal[(k + 1) % 3], 0); }
-  for (let k = 0; k < 30; k++) { const t = k / 30 * Math.PI * 2, c = Math.cos(t), n = Math.sin(t), at = (u, y) => [c * 690 - n * u, y, n * 690 + c * u]; dk.quad(at(-9, -50), at(9, -50), at(9, 10), at(-9, 10), rgb('#f6efdd'), 0); dk.quad(at(-9, 10), at(9, 10), at(9, 26), at(-9, 26), red, 0); }
-  const sh = document.createElement('canvas'); sh.width = sh.height = 64; const c = sh.getContext('2d'), gr = c.createRadialGradient(32, 32, 6, 32, 32, 32); gr.addColorStop(0, 'rgba(0,0,0,.75)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = gr; c.fillRect(0, 0, 64, 64); const sd = builder(); sd.rings(20, [[.5, 0], [0, 0]], [1, 1, 1], 0);
-  return { deco: upload(dk.v), rim: upload(g.v), fl: upload(fl.v), tf: texture(floor(ri, 2)), sd: upload(sd.v), ts: texture(sh), G };
+// Teinte néon d'une région, tirée de la couleur de son sol.
+const TON = {};
+function neon(ri) {
+  if (TON[ri]) return TON[ri]; const n = parseInt(REGIONS[ri].sol[0].slice(1), 16), r = n >> 16, g = n >> 8 & 255, b = n & 255, M = Math.max(r, g, b), m = Math.min(r, g, b), d = M - m || 1; let h = M === r ? (g - b) / d : M === g ? 2 + (b - r) / d : 4 + (r - g) / d; h = (h * 60 + 360) % 360;
+  const hex = (H, s, l) => { const a = s * Math.min(l, 1 - l), f = k => { k = (k + H / 30) % 12; return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)))).toString(16).padStart(2, '0'); }; return '#' + f(0) + f(8) + f(4); }, h2 = h > 170 && h < 260 ? 318 : 205;
+  return TON[ri] = { a: hex(h, 1, .6), b: hex(h2, 1, .6), sol: hex(h, .55, .15), fond: hex(h, .6, .06), mur: hex(h, .3, .2) };
 }
-function freeArena(m) { if (m && m.G === G) { const gl = G.gl; for (const k of ['rim', 'fl', 'sd', 'deco']) gl.deleteBuffer(m[k].b); gl.deleteTexture(m.tf); gl.deleteTexture(m.ts); } }
+function arenaMesh(ri) {
+  const T = neon(ri), g = builder(), fl = builder(), ne = builder(), dk = builder(), N = 180, A = rgb(T.a), B2 = rgb(T.b), mur = rgb(T.mur), noir = rgb('#0b1118'), acier = rgb('#5d6b7c'), hot = rgb('#ff3d6e'), rs = []; for (let i = 0; i <= 12; i++) rs.push([302 * i / 12, bowl(302 * i / 12)]); fl.rings(96, rs, [1, 1, 1], 0);
+  const P = (r, h, t) => [Math.cos(t) * r, h, Math.sin(t) * r], isG = t => GATES.some(q => Math.abs(Math.atan2(Math.sin(t - q), Math.cos(t - q))) < GW);
+  const anneau = (o, i, n, prof, col, m) => { const t = i / n * TAU, u = (i + 1) / n * TAU; for (let j = 0; j < prof.length - 1; j++) { const p = prof[j], q = prof[j + 1]; o.quad(P(p[0], p[1], t), P(q[0], q[1], t), P(q[0], q[1], u), P(p[0], p[1], u), col(j), m); } };
+  // bord : panneaux sombres séparés par des joints, deux lignes de néon
+  for (let i = 0; i < N; i++) { const o = isG((i + .5) / N * TAU), h = o ? 63 : 92, joint = i % 6 === 0;
+    anneau(g, i, N, [[302, 62], [306, h - 8], [314, h], [326, h], [332, h - 3], [352, h - 22], [360, -60]], j => o ? noir : joint ? noir : j === 2 || j === 1 ? acier : j < 1 ? noir : mur, joint ? .2 : .55);
+    if (!o) { anneau(ne, i, N, [[303.5, 70], [304.5, 75]], () => A, 0); if (!joint) anneau(ne, i, N, [[318, h + .8], [322, h + .8]], () => A, 0); if (i % 6 > 1) anneau(ne, i, N, [[341, h - 9], [347, h - 15]], () => B2, 0); } else anneau(ne, i, N, [[300, 63.5], [303, 63.5]], () => hot, 0); }
+  // sorties : montants fins à arête lumineuse
+  for (const q of GATES) for (const s of [-1, 1]) { const t = q + s * GW, e = .013, R0 = 300, R1 = 350, H = 122, a = t - e, z = t + e, bas = [P(R0, 40, a), P(R1, 40, a), P(R1, 40, z), P(R0, 40, z)], ht = [P(R0 + 14, H, a), P(R1, H - 18, a), P(R1, H - 18, z), P(R0 + 14, H, z)]; g.quad(...ht, acier, .7); for (let i = 0; i < 4; i++) g.quad(bas[i], bas[(i + 1) % 4], ht[(i + 1) % 4], ht[i], noir, .6); const f = .005; ne.quad(P(R0 - 1, 62, t - f), P(R0 - 1, 62, t + f), P(R0 + 13, H + 1, t + f), P(R0 + 13, H + 1, t - f), hot, 0); ne.quad(P(R0 + 14, H + 1, t - f), P(R0 + 14, H + 1, t + f), P(R1, H - 17, t + f), P(R1, H - 17, t - f), hot, 0); }
+  // autour : plateforme, lignes au sol et tours aux arêtes de néon
+  const nuit = rgb(T.fond); dk.rings(72, [[360, -60], [1000, -60], [1010, -130], [2300, -130]], nuit, .1); ne.rings(96, [[470, -58], [474, -58]], A, 0); ne.rings(96, [[700, -58], [708, -58]], B2, 0); ne.rings(96, [[992, -58], [1000, -58]], A, 0);
+  for (let i = 0; i < 24; i++) { const t = (i + .5) / 24 * TAU, f = i % 2 ? .0022 : .004; ne.quad(P(480, -58, t - f), P(690, -58, t - f * .7), P(690, -58, t + f * .7), P(480, -58, t + f), i % 2 ? A : B2, 0); }
+  for (let i = 0; i < 26; i++) { const t = i / 26 * TAU + .06, R = 1080 + (i * 7 % 4) * 130, h = 120 + (i * 37 % 6) * 85, w = 46 + (i * 5 % 3) * 16, c = Math.cos(t), n = Math.sin(t), at = (x, y, z) => [c * (R + z) - n * x, y, n * (R + z) + c * x], bs = [at(-w, -130, -w), at(w, -130, -w), at(w, -130, w), at(-w, -130, w)], ht = [at(-w * .8, h, -w * .8), at(w * .8, h - 40, -w * .8), at(w * .8, h - 40, w * .8), at(-w * .8, h, w * .8)]; for (let k = 0; k < 4; k++) dk.quad(bs[k], bs[(k + 1) % 4], ht[(k + 1) % 4], ht[k], mur, .3); dk.quad(...ht, noir, .3);
+    const col = i % 3 ? A : B2; ne.quad(at(-w * .8, h, -w * .82), at(w * .8, h - 40, -w * .82), at(w * .8, h - 46, -w * .82), at(-w * .8, h - 6, -w * .82), col, 0); for (let k = 0; k < 3; k++) { const y = -60 + k * (h + 40) / 3.4; ne.quad(at(-w * .5, y, -w - 1), at(w * (.1 + (i + k) % 3 * .2), y, -w - 1), at(w * (.1 + (i + k) % 3 * .2), y + 6, -w - 1), at(-w * .5, y + 6, -w - 1), col, 0); } }
+  const sh = document.createElement('canvas'); sh.width = sh.height = 64; const c = sh.getContext('2d'), gr = c.createRadialGradient(32, 32, 6, 32, 32, 32); gr.addColorStop(0, 'rgba(0,0,0,.75)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = gr; c.fillRect(0, 0, 64, 64); const sd = builder(); sd.rings(20, [[.5, 0], [0, 0]], [1, 1, 1], 0);
+  return { deco: upload(dk.v), rim: upload(g.v), neon: upload(ne.v), fl: upload(fl.v), tf: texture(floor(ri, 2)), sd: upload(sd.v), ts: texture(sh), G };
+}
+function freeArena(m) { if (m && m.G === G) { const gl = G.gl; for (const k of ['rim', 'fl', 'sd', 'deco', 'neon']) gl.deleteBuffer(m[k].b); gl.deleteTexture(m.tf); gl.deleteTexture(m.ts); } }
 // Rend l'arène et les toupies ; renvoie la projection (x, y, hauteur) -> pixels de l'écran.
 function arena3(c, b, drop) {
   if (!b.mesh || b.mesh.G !== G) b.mesh = arenaMesh(b.region);
@@ -105,12 +115,12 @@ function arena3(c, b, drop) {
   const d = Math.min(2, devicePixelRatio || 1), w = Math.round(W * d), h = Math.round(H * d), f = .62, tn = Math.tan(f / 2), asp = W / H, fit = e => 1.07 * Math.max(352 / (tn * asp), 352 * Math.sin(e) / (tn * Math.max(.3, (H - (LAND ? 70 : 170)) / H))), [p, q] = b.t, live = !b.two && drop >= .6;
   // b.yaw : direction visée par la caméra, de ma toupie vers l'adversaire (fixe à deux joueurs).
   const dx = q.x - p.x, dy = q.y - p.y; b.yaw = b.yaw ?? -Math.PI / 2;
-  if (live && !b.duel && !(p.air > 0) && !(q.air > 0) && Math.hypot(dx, dy) > 100 && !matchMedia('(prefers-reduced-motion:reduce)').matches) { const e = Math.atan2(dy, dx) - b.yaw; b.yaw += Math.atan2(Math.sin(e), Math.cos(e)) * .03; }
+  if (live && !b.cine && !b.duel && !(p.air > 0) && !(q.air > 0) && Math.hypot(dx, dy) > 100 && !matchMedia('(prefers-reduced-motion:reduce)').matches) { const e = Math.atan2(dy, dx) - b.yaw; b.yaw += Math.atan2(Math.sin(e), Math.cos(e)) * .03; }
   const fx = Math.cos(b.yaw), fy = Math.sin(b.yaw), sx = Math.abs(dy * fx - dx * fy) / 2, sy = Math.abs(dx * fx + dy * fy) / 2, low = LAND ? .86 : .98;
-  const near = b.duel ? (LAND ? 300 : 330) : Math.max(LAND ? 690 : 640, (sx + 125) / (tn * asp), (sy * .85 + 150) / tn), T = live ? [(p.x + q.x) * (b.duel ? .5 : .32), (p.y + q.y) * (b.duel ? .5 : .32), Math.min(near, 1100), b.duel ? .62 : low] : [0, 0, fit(b.two ? 1.45 : .95), b.two ? 1.45 : .95];
-  const cam = b.cam = b.cam || T.slice(); T.forEach((v, i) => cam[i] += (v - cam[i]) * (b.duel ? .12 : .1));
+  const near = b.duel ? (LAND ? 300 : 330) : Math.max(LAND ? 690 : 640, (sx + 125) / (tn * asp), (sy * .85 + 150) / tn), T = b.cine ? b.cine : live ? [(p.x + q.x) * (b.duel ? .5 : .32), (p.y + q.y) * (b.duel ? .5 : .32), Math.min(near, 1100), b.duel ? .62 : low] : [0, 0, fit(b.two ? 1.45 : .95), b.two ? 1.45 : .95];
+  const cam = b.cam = b.cam || T.slice(); T.forEach((v, i) => cam[i] += (v - cam[i]) * (b.cine ? .3 : b.duel ? .12 : .1));
   const [tx, ty, D, el] = cam, s = b.shake * .8, back = Math.cos(el) * D, eye = [tx - fx * back + (Math.random() - .5) * s, Math.sin(el) * D + 25, ty - fy * back + (Math.random() - .5) * s], vp = M4.mul(M4.persp(f, asp, 40, D + 2400), M4.look(eye, [tx, 25, ty])), I = M4.put([0, 0, 0], [0, 1, 0], 0, 1);
-  begin(w, h, vp, eye); put(b.mesh.fl, I, b.mesh.tf, 1, 1, 1 / 700); put(b.mesh.rim, I); if (live) put(b.mesh.deco, I);
+  begin(w, h, vp, eye); put(b.mesh.fl, I, b.mesh.tf, 1, 1, 1 / 700); put(b.mesh.rim, I); put(b.mesh.deco, I); put(b.mesh.neon, I, null, 0, 1, 1, .9 + Math.sin(performance.now() / 500) * .12);
   const up = 1 - clamp(drop, 0, 1);
   if (drop) {
     for (const a of b.t) { const r = Math.hypot(a.x, a.y); if (r > 304) continue; const z = TR * (2.9 + up * 2); put(b.mesh.sd, M4.put([a.x + 7 + up * 60, bowl(r) + 2, a.y - 5], [-a.x * .0013, 1, -a.y * .0013], 0, z), b.mesh.ts, 2, .85 * (1 - up * .6), 1); }
@@ -119,6 +129,10 @@ function arena3(c, b, drop) {
       putTop(a.t, M4.put([a.x, y + 1, a.y], [-a.x * .0013 + a.vx * v + Math.cos(q) * L, 1, -a.y * .0013 + a.vy * v + Math.sin(q) * L], a.ang, TR + 6), a.spin, a.fx > 0 ? .35 : a.atkT > 0 ? .15 : 0);
     }
   }
+  for (const d of b.debris || []) putTop(d.t, M4.put([d.x, d.z, d.y], d.up, d.ang, TR + 6), 0, .35, 0, d.k);
   c.drawImage(G.cv, 0, 0, w, h, 0, 0, W, H);
+  // halo des néons : l'image réduite puis étirée, en addition
+  const s1 = arena3.s1 = arena3.s1 || document.createElement('canvas'), s2 = arena3.s2 = arena3.s2 || document.createElement('canvas'), a1 = Math.ceil(W / 5), b1 = Math.ceil(H / 5), a2 = Math.ceil(W / 14), b2 = Math.ceil(H / 14); if (s1.width !== a1 || s1.height !== b1) { s1.width = a1; s1.height = b1; s2.width = a2; s2.height = b2; }
+  const q1 = s1.getContext('2d'), q2 = s2.getContext('2d'); q1.globalCompositeOperation = q2.globalCompositeOperation = 'copy'; q1.drawImage(G.cv, 0, 0, w, h, 0, 0, a1, b1); q1.globalCompositeOperation = 'multiply'; q1.drawImage(s1, 0, 0); q2.drawImage(s1, 0, 0, a2, b2); c.save(); c.globalCompositeOperation = 'lighter'; c.imageSmoothingQuality = 'high'; c.globalAlpha = .32; c.drawImage(s1, 0, 0, W, H); c.globalAlpha = .5; c.drawImage(s2, 0, 0, W, H); c.restore();
   return (x, y, z = 0) => { const p = [x, bowl(Math.hypot(x, y)) + z, y, 1], o = i => vp[i] * p[0] + vp[4 + i] * p[1] + vp[8 + i] * p[2] + vp[12 + i], k = o(3); return [(o(0) / k + 1) * W / 2, (1 - o(1) / k) * H / 2]; };
 }
