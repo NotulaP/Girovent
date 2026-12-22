@@ -1,1 +1,29 @@
 # Girovent
+
+Jeu mobile de toupies de combat en 3D : lancer au timing, attaque, esquive, ulti, invocations, histoire et atelier de personnalisation. Univers, toupies et personnages originaux.
+
+## Mettre en ligne avec GitHub Pages
+
+1. Crée un dépôt et dépose tous les fichiers de ce dossier à la racine.
+2. Va dans Settings > Pages > Deploy from a branch > main / root.
+3. Ouvre l'adresse affichée par GitHub.
+
+En local, ouvre simplement `index.html` : pas de serveur ni d'installation. Internet ne sert qu'à charger les polices.
+
+## Fichiers
+
+| Fichier | Rôle |
+| --- | --- |
+| `index.html` | Page et styles |
+| `data.js` | Régions, toupies, histoire |
+| `lab.js` | Pièces du pack 3D Lab |
+| `game.js` | Combat, invocations, atelier, écrans |
+| `gl3.js` | Moteur 3D (WebGL, sans bibliothèque) |
+
+## Réglages courants
+
+- Taux d'invocation : `RAR` au début de `game.js` (`taux`, en %).
+- Équilibrage des types : `BAL` dans `game.js`.
+- Ajouter une toupie : une ligne `Nom|type|ulti` dans `data.js`, à la fin de la dernière région. Ailleurs, les numéros des toupies se décalent et les sauvegardes se mélangent.
+
+La sauvegarde reste dans le navigateur, séparément pour chaque adresse.
