@@ -11,6 +11,20 @@ const TOPS = [];
 REGIONS.forEach((r, ri) => ORDER.forEach(rar => r.tops[rar].forEach(s => {
   const [nom, type, ulti] = s.split('|'); TOPS.push({ id: TOPS.length, nom, type, ulti, rar, ri, dir: (TOPS.length * 7 % 5) < 2 ? -1 : 1 });
 })));
+/* Toupies en jeu : les vraies formes 3D et les UR à créature. Les anciennes, dessinées par le moteur, restent dans TOPS
+   pour ne pas décaler les numéros des sauvegardes, mais n'apparaissent plus nulle part. Pour tout remettre : JEU = TOPS. */
+const JEU = TOPS.filter(t => X3D.t[t.nom] || t.rar === 'UR'), enJeu = new Set(JEU.map(t => t.id)), DEPART = TOPS.find(t => t.nom === 'Dran Sword 3-60F');
+const actif = t => { if (!t || enJeu.has(t.id)) return t; const l = JEU.filter(x => x.rar === t.rar); return l[TOPS.filter(x => x.rar === t.rar && !enJeu.has(x.id)).indexOf(t) * 7 % l.length]; };
+const memeStyle = (a, b) => !X3D.t[a.nom0 || a.nom] === !X3D.t[b.nom0 || b.nom] && (a.rar === 'UR') === (b.rar === 'UR');
+// Sauvegarde d'avant le retrait : chaque ancienne toupie devient une vraie de même rareté, au même niveau. L'original est gardé dans S.anc.
+function migre(S) {
+  const vieux = Object.keys(S.own).filter(i => !enJeu.has(+i)).sort((a, b) => S.own[b].lv - S.own[a].lv);
+  for (const i of vieux) { const o = S.own[i], v = TOPS[i], libre = v && JEU.filter(t => t.rar === v.rar && !S.own[t.id]), n = +i === 0 && !S.own[DEPART.id] ? DEPART : libre && libre.length ? libre.includes(actif(v)) ? actif(v) : libre[+i % libre.length] : null;
+    (S.anc = S.anc || {})[i] = o; delete S.own[i]; if (n) S.own[n.id] = { lv: o.lv, xp: o.xp || 0 }; else if (v) S.gems += RAR[v.rar].dup; if (+S.eq === +i) S.eq = n ? n.id : -1; }
+  if (!Object.keys(S.own).length) S.own[DEPART.id] = { lv: 1, xp: 0 }; if (!S.own[S.eq]) S.eq = +Object.keys(S.own)[0];
+  for (const i in S.own) { const c = S.own[i].c; if (c) for (const k of ['boulon', 'anneau', 'roue', 'cadre', 'pointe']) if (c[k] != null && !(typeof c[k] === 'number' && enJeu.has(c[k]) && memeStyle(TOPS[i], TOPS[c[k]]))) delete c[k]; }
+  for (const i of Object.keys(S.bat || {})) if (!enJeu.has(+i)) { delete S.bat[i]; const t = actif(TOPS[i]); if (t) S.bat[t.id] = 1; }
+}
 // Pièces du Labo : LABP[id] = { k: pièce concernée, type, ...données du pack }
 const LABP = {}, fam = id => +id.split('-')[1] || 0;
 for (const x of LAB.layers) LABP[x.id] = { ...x, k: 'anneau', ty: { attaque: 'A', 'défense': 'D', defense: 'D', endurance: 'E' }[x.type] || 'Q' };
@@ -32,12 +46,13 @@ const stats = (t, lv) => {
 };
 const withC = (t, c) => c && Object.keys(c).length ? { ...t, c, key: 'c' + t.id + JSON.stringify(c) } : t;
 const built = id => withC(TOPS[id], S.own[id] && S.own[id].c);
-function cleanC(c) { const o = {}; if (c && typeof c === 'object') { for (const k of ['boulon', 'anneau', 'roue', 'pointe']) if (Number.isInteger(c[k]) && TOPS[c[k]]) o[k] = c[k]; for (const k of ['anneau', 'roue', 'pointe', 'cadre']) if (typeof c[k] === 'string' && Object.hasOwn(LABP, c[k]) && LABP[c[k]].k === k) o[k] = c[k]; if (typeof c.ca === 'string' && /^#[0-9a-f]{6}$/i.test(c.ca)) o.ca = c.ca; for (const [k, n] of [['axe', 3], ['cm', METAUX.length], ['ca', TEINTES.length], ['cb', TEINTES.length]]) if (Number.isInteger(c[k]) && c[k] >= 0 && c[k] < n) o[k] = c[k]; } return o; }
+function cleanC(c) { const o = {}; if (c && typeof c === 'object') { for (const k of ['boulon', 'anneau', 'roue', 'pointe']) if (enJeu.has(c[k])) o[k] = c[k]; if (typeof c.ca === 'string' && /^#[0-9a-f]{6}$/i.test(c.ca)) o.ca = c.ca; for (const [k, n] of [['axe', 3], ['cm', METAUX.length], ['ca', TEINTES.length], ['cb', TEINTES.length]]) if (Number.isInteger(c[k]) && c[k] >= 0 && c[k] < n) o[k] = c[k]; } return o; }
 
 /* ---------- Sauvegarde ---------- */
 const KEY = 'girovent1', today = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
 let S = { gems: 1200, own: { 0: { lv: 1, xp: 0 } }, eq: 0, prog: 0, multi: 0, day: '', daily: {}, son: true, nom: '' };
 try { const o = JSON.parse(localStorage.getItem(KEY)); if (o && o.own) S = Object.assign(S, o); } catch (e) {}
+migre(S);
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} $('#gems').textContent = S.gems.toLocaleString('fr-FR'); };
 const MISSIONS = [['duel', 3, 'Jouer 3 duels', 150], ['ulti', 2, 'Déclencher 2 ultis', 100], ['pull', 1, 'Faire 1 invocation', 100]];
 let bonus = 0;
@@ -105,7 +120,7 @@ function drawTop(c, t, x, y, r, ang, spin, tilt = 1, thick = 0) {
 const thumbs = {};
 function thumb(e) { FIN = 108; try { return thumb1(e); } finally { FIN = 216; } } // vignettes : maillage allégé
 function thumb1(e) { const lb = LABP[e.dataset.t], id = lb ? e.dataset.t : +e.dataset.t, p = e.dataset.p, t = lb ? withC(TOPS[0], { [p]: id }) : id < 0 ? BASIC : e.dataset.m ? built(id) : TOPS[id], key = p ? p + id : t.key ?? id; if (thumbs[key]) return thumbs[key]; const c = mk(200), x = c.getContext('2d');
-  if (p && glInit()) top3(x, p === 'axe' ? withC(TOPS[0], { axe: id }) : t, 100, 100, 88, .3, 0, .6, 0, p); else drawTop(x, p === 'axe' ? TOPS[0] : t, 100, 100, 88, .3, 0, .8); return thumbs[key] = c; }
+  if (p && glInit()) top3(x, p === 'axe' ? withC(DEPART, { axe: id }) : t, 100, 100, 88, .3, 0, .6, 0, p); else drawTop(x, p === 'axe' ? DEPART : t, 100, 100, 88, .3, 0, .8); return thumbs[key] = c; }
 // quelques vignettes par image pour ne pas figer l'écran
 function paint(root) { const l = [...root.querySelectorAll('canvas[data-t]')]; (function go() { const t0 = performance.now(); while (l.length && performance.now() - t0 < 14) { const e = l.shift(); if (!e.isConnected) continue; e.width = e.height = 200; e.getContext('2d').drawImage(thumb(e), 0, 0); } if (l.length) requestAnimationFrame(go); })(); }
 
@@ -327,7 +342,7 @@ function scene3(b, dt) {
 
 /* ---------- Invocations ---------- */
 const pick = a => a[Math.floor(Math.random() * a.length)];
-function roll(min = 0) { let x = Math.random() * 100, r = 'R'; for (const k of ['UR', 'SSR', 'SR']) { if (x < RAR[k].taux) { r = k; break; } x -= RAR[k].taux; } if (ORDER.indexOf(r) < min) r = min === 2 && Math.random() < .005 ? 'UR' : ORDER[min]; return pick(TOPS.filter(t => t.rar === r)); }
+function roll(min = 0) { let x = Math.random() * 100, r = 'R'; for (const k of ['UR', 'SSR', 'SR']) { if (x < RAR[k].taux) { r = k; break; } x -= RAR[k].taux; } if (ORDER.indexOf(r) < min) r = min === 2 && Math.random() < .005 ? 'UR' : ORDER[min]; return pick(JEU.filter(t => t.rar === r)); }
 // Toupie lancée pendant l'animation : toujours la même par rareté, pour ne pas dévoiler ce qu'on a tiré.
 // La meilleure rareté tirée décide : R ou SR, la toupie de bois ; SSR et UR, celles-ci.
 const SCEL = { get SSR() { return byName('Inferno Ifrit Magnum Liner'); }, get UR() { return this.u = this.u || { ...byName('Legend Spryzen 7Merge Unite'), crea: null, key: 'lancer-ur' }; } };
@@ -341,7 +356,7 @@ function summon(n) {
   /* La toupie tombe dans une arène où une rivale tourne déjà, fait le tour, puis la charge :
      R et SR la battent simplement, une SSR l'éjecte, une UR la fait exploser. */
   let T = -1, done = false, touche = false, pose = false, th2 = 0, boum = 0; const calme = matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const ri = poseArene(hasardA()), riv = pick(TOPS.filter(t => t.ri < 9 && t.rar === (big ? 'SR' : 'R'))), couleur = { R: '#a9cbc8', SR: '#4cc3ff', SSR: '#ffc93c', UR: '#ff4f9a' };
+  const ri = poseArene(hasardA()), riv = pick(JEU.filter(t => t.rar === (big ? 'SR' : 'R'))), couleur = { R: '#a9cbc8', SR: '#4cc3ff', SSR: '#ffc93c', UR: '#ff4f9a' };
   const me = fighter(big ? front : { ...BASIC, rar: best.rar }, 1, 0, 215), foe = fighter({ ...riv, rar: 'R' }, 1, 0, 0), b = B = { ptr: {}, t: [me, foe], time: 0, parts: [], nums: [], debris: [], shake: 0, region: ri, drop: 1, on: false, yaw: -Math.PI / 2 }; if (glInit()) b.mesh = arenaMesh(ri); me.spin = 80; foe.spin = 55; me.air = 1.6;
   const finish = () => { if (done) return; done = true; close(); msg(); show(res); }; $('#skip').onclick = finish;
   puller(me.t, () => { T = 0; msg(); snd('vent'); });
@@ -383,11 +398,11 @@ const V = {
   <div class="row"><button data-do="quick">Duel rapide</button><button data-do="edit" data-n="${S.eq}">Atelier</button><button data-do="son">Son : ${S.son ? 'oui' : 'non'}</button></div>
   <section class="box stack" style="margin:0"><h3>Missions du jour</h3>${MISSIONS.map(m => `<div class="line"><span>${m[2]}</span><b class="${(S.daily[m[0]] || 0) >= m[1] ? 'dim' : 'g'}">${(S.daily[m[0]] || 0) >= m[1] ? 'Fait' : (S.daily[m[0]] || 0) + '/' + m[1] + ' · ' + m[3]}</b></div>`).join('')}</section>
   <p class="dim">Lancer : touche 3 fois dans la zone dorée, puis tire le cordon. En duel : Attaque à droite, Esquive juste à côté pour filer sur le côté, Ulti à gauche quand le cercle est plein. Si vous attaquez ensemble, tapote le plus vite possible. À zéro de vie, c’est perdu.</p></div>`,
-  story: () => { let k = 0; return `<h2 class="ti">Histoire</h2><div class="stack">${STORY.map((c, ci) => { const st = k; k += c.duels.length; const op = S.prog >= st; return `<section class="box stack" style="margin:0"><h3 class="t2">${ci + 1}. ${op ? c.titre : 'Île inconnue'}</h3>${op ? `<p>${c.intro}</p>` + c.duels.map((d, i) => { const n = st + i, t = byName(d[1]); return n > S.prog ? '' : `<button class="duel" data-do="duel" data-n="${n}"><canvas data-t="${t.id}"></canvas><span>${d[0]}<br><span class="dim">${t.nom}, niv. ${d[2]}</span></span><b>${n < S.prog ? 'Gagné' : 'Jouer'}</b></button>`; }).join('') + (S.prog >= k ? `<p class="dim">${c.fin}</p>` : '') : '<p class="dim">Termine le chapitre précédent.</p>'}</section>`; }).join('')}</div>`; },
-  summon: () => `<h2 class="ti">Invoquer</h2><div class="row" style="margin-top:14px;justify-content:center">${TOPS.filter(t => t.rar === 'UR').slice(0, 8).map(t => `<canvas data-t="${t.id}" style="flex:0 0 72px;width:72px;height:72px"></canvas>`).join('')}</div>
+  story: () => { let k = 0; return `<h2 class="ti">Histoire</h2><div class="stack">${STORY.map((c, ci) => { const st = k; k += c.duels.length; const op = S.prog >= st; return `<section class="box stack" style="margin:0"><h3 class="t2">${ci + 1}. ${op ? c.titre : 'Île inconnue'}</h3>${op ? `<p>${c.intro}</p>` + c.duels.map((d, i) => { const n = st + i, t = actif(byName(d[1])); return n > S.prog ? '' : `<button class="duel" data-do="duel" data-n="${n}"><canvas data-t="${t.id}"></canvas><span>${d[0]}<br><span class="dim">${t.nom}, niv. ${d[2]}</span></span><b>${n < S.prog ? 'Gagné' : 'Jouer'}</b></button>`; }).join('') + (S.prog >= k ? `<p class="dim">${c.fin}</p>` : '') : '<p class="dim">Termine le chapitre précédent.</p>'}</section>`; }).join('')}</div>`; },
+  summon: () => `<h2 class="ti">Invoquer</h2><div class="row" style="margin-top:14px;justify-content:center">${JEU.filter(t => t.rar === 'UR').slice(0, 8).map(t => `<canvas data-t="${t.id}" style="flex:0 0 72px;width:72px;height:72px"></canvas>`).join('')}</div>
   <div class="stack"><button class="hot" data-do="p10">Multi : 10 toupies · 1000 gemmes</button><button data-do="p1">Single : 1 toupie · 100 gemmes</button><p>Multi : au moins une SR. ${3 - S.multi % 3 === 1 ? '<b>La prochaine multi offre une 11e toupie, SSR minimum.</b>' : 'Toutes les 3 multis, une 11e toupie SSR minimum est offerte (encore ' + (3 - S.multi % 3) + ').'}</p>
   <div id="tk"></div></div>`,
-  tops: () => `<h2 class="ti">Toupies ${Object.keys(S.own).length}/${TOPS.length}</h2>${REGIONS.map((r, i) => `<h3 class="t2" style="margin-top:24px">${r.nom}</h3><div class="grid">${TOPS.filter(t => t.ri === i).map(t => card(t, S.own[t.id] ? `<br><span class="dim">niv. ${S.own[t.id].lv}</span>` : '', S.own[t.id] ? (t.id === +S.eq ? 'on' : '') : 'no')).join('')}</div>`).join('')}`,
+  tops: () => `<h2 class="ti">Toupies ${JEU.filter(t => S.own[t.id]).length}/${JEU.length}</h2>${REGIONS.map((r, i) => `<h3 class="t2" style="margin-top:24px">${r.nom}</h3><div class="grid">${JEU.filter(t => t.ri === i).map(t => card(t, S.own[t.id] ? `<br><span class="dim">niv. ${S.own[t.id].lv}</span>` : '', S.own[t.id] ? (t.id === +S.eq ? 'on' : '') : 'no')).join('')}</div>`).join('')}`,
   friends: () => `<h2 class="ti">Duel entre amis</h2><div class="stack"><section class="box stack" style="margin:0"><h3>Sur le même téléphone</h3><p>Posez-le entre vous. Chacun lance, guide et déclenche de son côté.</p><button class="hot" data-do="two">Choisir la toupie du joueur 2</button></section>
   <section class="box stack" style="margin:0"><h3>À distance, par code</h3><label>Ton pseudo<input id="nom" maxlength="14" value="${esc(S.nom)}"></label><button data-do="copy">Copier mon code</button><p id="mycode" class="dim" style="overflow-wrap:anywhere;user-select:text;-webkit-user-select:text">${code()}</p><label>Code de ton ami<input id="fcode" autocomplete="off"></label><button data-do="vs">Affronter sa toupie</button><p class="dim">Sa toupie se bat avec son niveau, pilotée par le jeu.</p></section></div>`
 };
@@ -409,23 +424,23 @@ function reward(win, gems, after) {
   dialog(`<h2>${win ? 'Victoire' : 'Défaite'}</h2>${after ? `<p>${after}</p>` : ''}<p class="g">+${gems} gemmes</p>${up ? `<p><b>${TOPS[S.eq].nom} passe niveau ${o.lv}</b></p>` : ''}<button class="hot" data-x>Continuer</button>`, () => nav(cur));
 }
 function storyDuel(n) {
-  let k = n, ci = 0; while (k >= STORY[ci].duels.length) k -= STORY[ci++].duels.length; const c = STORY[ci], d = c.duels[k], t = byName(d[1]), boss = k === c.duels.length - 1;
+  let k = n, ci = 0; while (k >= STORY[ci].duels.length) k -= STORY[ci++].duels.length; const c = STORY[ci], d = c.duels[k], t = actif(byName(d[1])), boss = k === c.duels.length - 1;
   dialog(`${k === 0 && n === S.prog ? `<p class="dim">${c.intro}</p>` : ''}<canvas class="big" data-t="${t.id}"></canvas><h2>${d[0]}</h2><p>« ${d[3]} »</p><p class="dim">${t.nom} · ${TYPES[t.type][0]} · niv. ${d[2]}</p><button class="hot" data-x="1">Lancer le duel</button><button data-x="">Plus tard</button>`, v => v && battle({ foe: t, lv: d[2], nom: d[0], region: ci, done: w => { cur = 'story'; const first = n === S.prog; if (w === 0 && first) S.prog++; reward(w === 0, w ? 20 : first ? (boss ? 500 : 120 + ci * 15) : 40, w ? 'Change de toupie ou retente : elle gagne de l’expérience même en perdant.' : `« ${d[4]} »` + (boss && first ? `</p><p>${c.fin}` : '')); } }));
 }
 /* ---------- Atelier ---------- */
 let ED = null;
 function editor(id) {
   if (!S.own[id].c) S.own[id].c = {}; ED = { id, tab: 'roue', ex: 1, sh: 1 }; const me = ED;
-  dialog(`<div class="line"><h2>${TOPS[id].nom}</h2><button data-do="ex" id="exb">Remonter</button></div><canvas id="pv"></canvas><div id="edt" class="tabs">${[...PIECES, ['coul', 'Couleurs']].map(p => `<button data-do="tab" data-k="${p[0]}">${p[1]}</button>`).join('')}</div><div id="edo"></div><div id="eds"></div><div class="row"><button data-do="raz">D’origine</button><button data-do="rnd">Surprise</button><button class="hot" data-x>Terminé</button></div>`, () => { ED = null; save(); nav(cur); });
+  dialog(`<div class="line"><h2>${TOPS[id].nom}</h2><button data-do="ex" id="exb">Remonter</button></div><canvas id="pv"></canvas><div id="edt" class="tabs">${[...PIECES.filter(p => p[0] !== 'cadre'), ['coul', 'Couleurs']].map(p => `<button data-do="tab" data-k="${p[0]}">${p[1]}</button>`).join('')}</div><div id="edo"></div><div id="eds"></div><div class="row"><button data-do="raz">D’origine</button><button data-do="rnd">Surprise</button><button class="hot" data-x>Terminé</button></div>`, () => { ED = null; save(); nav(cur); });
   edDraw(); const h = $('#pv'), d = Math.min(2, devicePixelRatio || 1), w = h.clientWidth, H = h.clientHeight, c = h.getContext('2d'); h.width = w * d; h.height = H * d; let n = 0;
   (function f() { if (ED !== me || !h.isConnected) return; requestAnimationFrame(f); n += .016; me.sh += (me.ex - me.sh) * .14; if (Math.abs(me.ex - me.sh) < .02) me.sh = me.ex; c.setTransform(d, 0, 0, d, 0, 0); c.clearRect(0, 0, w, H); const t = built(id); if (glInit()) top3(c, t, w / 2, H * (.5 + me.sh * .06), H * (.43 - me.sh * .15), n * .8, 0, .42, Math.round(me.sh * 10) / 10); else drawTop(c, t, w / 2, H / 2, H * .4, n * .8, 0); })();
 }
 function edDraw() {
-  const c = S.own[ED.id].c, k = ED.tab, own = TOPS.filter(t => S.own[t.id] && t.id !== ED.id), sw = (key, l, n) => `<p><b>${n}</b></p><div class="sw"><button data-do="pick" data-k="${key}" data-v="" aria-pressed="${c[key] == null}">Origine</button>${l.map((h, i) => `<button data-do="pick" data-k="${key}" data-v="${i}" aria-pressed="${c[key] === i}" aria-label="${n} ${i + 1}" style="background:${h}"></button>`).join('')}</div>`;
+  const c = S.own[ED.id].c, k = ED.tab, own = JEU.filter(t => S.own[t.id] && t.id !== ED.id && memeStyle(t, TOPS[ED.id])), sw = (key, l, n) => `<p><b>${n}</b></p><div class="sw"><button data-do="pick" data-k="${key}" data-v="" aria-pressed="${c[key] == null}">Origine</button>${l.map((h, i) => `<button data-do="pick" data-k="${key}" data-v="${i}" aria-pressed="${c[key] === i}" aria-label="${n} ${i + 1}" style="background:${h}"></button>`).join('')}</div>`;
   const opt = (v, id, nom, on, rar) => `<button class="card" data-do="pick" data-k="${k}" data-v="${v}" aria-pressed="${on}" style="--c:var(--${rar})"><canvas data-t="${id}" data-p="${k}"></canvas>${nom}</button>`;
-  const lab = Object.values(LABP).filter(p => p.k === k && !(p.id === 'FR-none' && !TOPS[ED.id].lab)), hex = typeof c.ca === 'string' ? c.ca : '#7d5cff';
+  const hex = typeof c.ca === 'string' ? c.ca : '#7d5cff';
   $('#edo').innerHTML = k === 'coul' ? sw('cm', METAUX, 'Métal') + sw('ca', TEINTES, 'Anneau') + `<label class="line">Couleur libre de l’anneau<input type="color" id="edc" value="${hex}" style="width:64px;padding:4px"></label>` + sw('cb', TEINTES, 'Boulon')
-    : `<div class="opts">${k === 'axe' ? AXES.map((n, i) => opt(i, i, n + ['<br><span class="dim">+ défense</span>', '', '<br><span class="dim">+ vitesse</span>'][i], (c.axe ?? 1) === i, 'R')).join('') : (k === 'cadre' && !TOPS[ED.id].lab ? `<button class="card" data-do="pick" data-k="cadre" data-v="" aria-pressed="${c[k] == null}" style="--c:var(--R)">Sans cadre</button>` : opt('', ED.id, 'D’origine', c[k] == null, TOPS[ED.id].rar)) + (k === 'cadre' ? '' : own.map(t => opt(t.id, t.id, t.nom, c[k] === t.id, t.rar)).join('')) + lab.map(p => opt(p.id, p.id, p.name, c[k] === p.id, 'R')).join('')}</div>`;
+    : `<div class="opts">${k === 'axe' ? AXES.map((n, i) => opt(i, i, n + ['<br><span class="dim">+ défense</span>', '', '<br><span class="dim">+ vitesse</span>'][i], (c.axe ?? 1) === i, 'R')).join('') : opt('', ED.id, 'D’origine', c[k] == null, TOPS[ED.id].rar) + own.map(t => opt(t.id, t.id, t.nom, c[k] === t.id, t.rar)).join('')}</div>`;
   document.querySelectorAll('#edt button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
   const lv = S.own[ED.id].lv, st = stats(built(ED.id), lv), o = stats(TOPS[ED.id], lv);
   $('#eds').innerHTML = ['Attaque', 'Défense', 'Endurance', 'Vitesse'].map((n, i) => `<div class="stat"><span>${n}</span><i style="--w:${Math.min(100, st[i] / 1.7)}%"></i><b style="color:${st[i] > o[i] ? '#5ff0a0' : st[i] < o[i] ? '#ff8a70' : 'inherit'}">${st[i]}</b></div>`).join(''); paint($('#edo'));
@@ -434,17 +449,17 @@ function act(a, b) {
   if (a === 'edit') return editor(+b.dataset.n);
   if (a === 'tab') { ED.tab = b.dataset.k; return edDraw(); }
   if (a === 'ex') { ED.ex = ED.ex ? 0 : 1; b.textContent = ED.ex ? 'Remonter' : 'Démonter'; return; }
-  if (a === 'rnd') { const c = S.own[ED.id].c = {}, l = k => pick(Object.values(LABP).filter(p => p.k === k)).id; for (const k of ['anneau', 'roue', 'cadre', 'pointe']) c[k] = l(k); c.axe = pick([0, 1, 2]); c.ca = pick(TEINTES.map((_, i) => i)); c.cb = pick(TEINTES.map((_, i) => i)); if (c.axe === 1) delete c.axe; save(); return edDraw(); }
+  if (a === 'rnd') { const c = S.own[ED.id].c = {}, l = JEU.filter(t => S.own[t.id] && memeStyle(t, TOPS[ED.id])); for (const k of ['anneau', 'roue', 'pointe']) { const t = pick(l); if (t.id !== ED.id) c[k] = t.id; } c.axe = pick([0, 1, 2]); c.ca = pick(TEINTES.map((_, i) => i)); c.cb = pick(TEINTES.map((_, i) => i)); if (c.axe === 1) delete c.axe; save(); return edDraw(); }
   if (a === 'raz') { S.own[ED.id].c = {}; save(); return edDraw(); }
   if (a === 'pick') { const c = S.own[ED.id].c, k = b.dataset.k, x = $('.opts') ? $('.opts').scrollLeft : 0; if (b.dataset.v === '' || k === 'axe' && b.dataset.v === '1') delete c[k]; else c[k] = LABP[b.dataset.v] ? b.dataset.v : +b.dataset.v; save(); snd('clic'); edDraw(); if ($('.opts')) $('.opts').scrollLeft = x; return; }
   if (a === 'next') storyDuel(S.prog < nDuels ? S.prog : 0); else if (a === 'duel') storyDuel(+b.dataset.n);
-  else if (a === 'quick') { const my = TOPS[S.eq], t = pick(TOPS.filter(t => Math.abs(ORDER.indexOf(t.rar) - ORDER.indexOf(my.rar)) < 2)); battle({ foe: t, lv: S.own[S.eq].lv, nom: 'Rival', region: t.ri, done: w => reward(w === 0, w ? 20 : 60) }); }
+  else if (a === 'quick') { const my = TOPS[S.eq], t = pick(JEU.filter(t => Math.abs(ORDER.indexOf(t.rar) - ORDER.indexOf(my.rar)) < 2)); battle({ foe: t, lv: S.own[S.eq].lv, nom: 'Rival', region: t.ri, done: w => reward(w === 0, w ? 20 : 60) }); }
   else if (a === 'son') { S.son = !S.son; ac(); if (S.son) setTimeout(snd, 120, 'parfait'); nav('home'); } else if (a === 'p1') summon(1); else if (a === 'p10') summon(10);
   else if (a === 'eq') { S.eq = +b.dataset.n; $('#dlg').hidden = true; nav(cur); }
-  else if (a === 'two') dialog(`<h2>Joueur 2, choisis</h2><div class="grid">${TOPS.filter(t => S.own[t.id]).map(t => card(t, '', '').replace('data-top', 'data-do="two2" data-n')).join('')}</div><button data-x>Annuler</button>`);
+  else if (a === 'two') dialog(`<h2>Joueur 2, choisis</h2><div class="grid">${JEU.filter(t => S.own[t.id]).map(t => card(t, '', '').replace('data-top', 'data-do="two2" data-n')).join('')}</div><button data-x>Annuler</button>`);
   else if (a === 'two2') { $('#dlg').hidden = true; const t = built(+b.dataset.n); battle({ foe: t, lv: S.own[t.id].lv, nom: 'Joueur 2', arene: hasardA(), two: true, done: w => dialog(`<h2>${w ? 'Joueur 2 gagne' : 'Joueur 1 gagne'}</h2><button class="hot" data-x>Continuer</button>`, () => nav('friends')) }); }
   else if (a === 'copy') { const ok = () => { b.textContent = 'Code copié'; }, no = () => { b.textContent = 'Copie le texte ci-dessous'; }; try { navigator.clipboard.writeText(code()).then(ok, no); } catch (e) { no(); } }
-  else if (a === 'vs') { try { const [n, id, lv, c] = JSON.parse(decodeURIComponent(escape(atob($('#fcode').value.trim().replace(/^GV-/, ''))))); if (!TOPS[id] || !(lv >= 1 && lv <= 50)) throw 0; battle({ foe: withC(TOPS[id], cleanC(c)), lv: Math.floor(lv), nom: String(n).slice(0, 14), arene: hasardA(), done: w => reward(w === 0, w ? 20 : 60) }); } catch (e) { dialog('<h2>Code illisible</h2><p>Vérifie qu’il commence par GV- et qu’il est entier.</p><button class="hot" data-x>Compris</button>'); } }
+  else if (a === 'vs') { try { const [n, id, lv, c] = JSON.parse(decodeURIComponent(escape(atob($('#fcode').value.trim().replace(/^GV-/, ''))))); if (!TOPS[id] || !(lv >= 1 && lv <= 50)) throw 0; battle({ foe: withC(actif(TOPS[id]), enJeu.has(+id) ? cleanC(c) : {}), lv: Math.floor(lv), nom: String(n).slice(0, 14), arene: hasardA(), done: w => reward(w === 0, w ? 20 : 60) }); } catch (e) { dialog('<h2>Code illisible</h2><p>Vérifie qu’il commence par GV- et qu’il est entier.</p><button class="hot" data-x>Compris</button>'); } }
 }
 $('#view').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.do) act(b.dataset.do, b); else if (b.dataset.top) sheet(TOPS[b.dataset.top]); });
 $('#view').addEventListener('input', e => { if (e.target.id === 'nom') { S.nom = e.target.value.trim(); $('#mycode').textContent = code(); save(); } });

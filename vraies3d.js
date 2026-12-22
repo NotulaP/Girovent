@@ -62,7 +62,7 @@ const V3D = { f: new Map(), dir: 'modeles_x/', H: .86 }; // H : toupies un peu t
   const imgs = new Map(), attente = new Set();
   const image = m => { let e = imgs.get(m[0]); if (e) return e; e = new Image(); e.onload = e.onerror = pret; e.src = V3D.dir + 'v/' + m[0] + '.webp'; imgs.set(m[0], e); return e; };
   const thumb0 = thumb;
-  thumb = e => { const id = +e.dataset.t, p = e.dataset.p, t = TOPS[id]; if (!t) return thumb0(e); const u = !p && e.dataset.m ? built(id) : t; if (e.classList.contains('big') || e.dataset.p) V3D.prepare(u);
+  thumb = e => { const id = +e.dataset.t, p = e.dataset.p, t = TOPS[id]; if (!t) return thumb0(e); const u = p === 'axe' ? withC(DEPART, { axe: id }) : !p && e.dataset.m ? built(id) : t; if (e.classList.contains('big') || e.dataset.p) V3D.prepare(u);
     if (!p && t.x3 && !u.key && !V3D.brut) { const i = image(t.x3); if (i.complete && i.naturalWidth) { const c = mk(200); c.getContext('2d').drawImage(i, 0, 0, 200, 200); return c; } if (!i.complete) { attente.add(e); return mk(200); } }
     if (recette(u) && !dispo(u)) attente.add(e); return thumb0(e); };
   // un fichier est arrivé : on redessine les vignettes qui l'attendaient

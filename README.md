@@ -31,6 +31,10 @@ En local, ouvre simplement `index.html` : pas de serveur ni d'installation. Inte
 
 La sauvegarde reste dans le navigateur, séparément pour chaque adresse.
 
+## Toupies retirées
+
+359 anciennes toupies (dessinées par le moteur) ne sont plus en jeu, mais restent dans les fichiers pour garder les numéros des sauvegardes. Tout passe par `JEU` dans `game.js` : `JEU = TOPS` les remet.
+
 ## Crédits
 
 Formes 3D Beyblade X : outsmartchad/beyblade-x-open-3d (321GoShoot Open 3D Initiative), sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modifications : faces cachées retirées, maillages allégés, couleurs adaptées, emblèmes du jeu ajoutés. Projet indépendant, non affilié à TAKARA TOMY / Hasbro.
