@@ -10,7 +10,7 @@ const V3D = { f: new Map(), dir: 'modeles_x/', H: .86 }; // H : toupies un peu t
 
   /* ---------- Chargement ---------- */
   const lire = b => { const d = new DataView(b); if (d.getUint32(0, true) !== 0x31545647) throw Error('modèle illisible'); const n = d.getUint32(4, true), i = d.getUint32(8, true); return { n, s: d.getFloat32(12, true) / 32767, pal: new Uint8Array(b, 16, 64), p: new Int16Array(b, 80, n * 4), q: new Int8Array(b, 80 + n * 8, n * 4), i: new Uint16Array(b, 80 + n * 12, i) }; };
-  const charge = f => { let e = V3D.f.get(f); if (e && (e.d || e.w || performance.now() < e.retry)) return e; e = { d: null, w: true, retry: 0 }; V3D.f.set(f, e); fetch(V3D.dir + f + '.bin').then(r => { if (!r.ok) throw Error(r.status); return r.arrayBuffer(); }).then(b => { e.d = lire(b); e.w = false; pret(); }).catch(() => { e.w = false; e.retry = performance.now() + 8000; }); return e; };
+  const charge = f => { let e = V3D.f.get(f); if (e && (e.d || e.w || performance.now() < e.retry)) return e; e = { d: null, w: true, retry: 0 }; V3D.f.set(f, e); fetch(V3D.dir + f + '.bin?v=2').then(r => { if (!r.ok) throw Error(r.status); return r.arrayBuffer(); }).then(b => { e.d = lire(b); e.w = false; pret(); }).catch(() => { e.w = false; e.retry = performance.now() + 8000; }); return e; };
   // Pièces de la toupie : null si une pièce personnalisée n'a pas de vrai modèle (toupie sculptée par le moteur).
   const recette = t => { const c = t.c || {}; let l = t.x3, a = t.x3, b = t.x3; if (!l && c.roue == null) return null;
     for (const k of ['roue', 'anneau', 'boulon', 'cadre', 'pointe']) { const v = c[k]; if (v == null || v === 'FR-none') continue; const o = typeof v === 'number' ? TOPS[v] : null; if (!o || !o.x3) return null; if (k === 'roue') l = o.x3; else if (k === 'anneau') a = o.x3; else if (k === 'pointe') b = o.x3; }
@@ -42,7 +42,8 @@ const V3D = { f: new Map(), dir: 'modeles_x/', H: .86 }; // H : toupies un peu t
     // hauteurs réelles : la pointe à 0, le ratchet sur l'épaulement du bit, la lame sur le ratchet
     const yb = -Bf[0], ep = yb + Bf[4], yr = Rf ? ep - Rf[0] * sy - .55 : 0, yl = Math.max((Rf ? yr + Rf[1] * sy : ep) - L[0] - .75, yb + Bf[1] - L[1] + .8);
     const o = { v: new Float32Array((dl.i.length + (dr ? dr.i.length : 0) + db.i.length) * 10), n: 0 }, cm = r.cm && rgb(r.cm), ca = r.ca && rgb(r.ca), cb = r.cb && rgb(r.cb), acc = ca || rgb(r.l[6]);
-    const lame = (c, m) => m === 0 && cm ? cm : m === 1 && ca ? ca.map(v => v * (.55 + Math.min(.6, lumi(c)))) : m === 3 && ca ? ca.map(v => v * .18) : m === 2 && cb ? cb : c;
+    let ref = .01; for (let g = 0; g < 16; g++) if (dl.pal[g * 4 + 3] > 230) ref = Math.max(ref, lumi([dl.pal[g * 4], dl.pal[g * 4 + 1], dl.pal[g * 4 + 2]]) / 255); // le métal le plus clair de la lame
+    const lame = (c, m) => m === 0 && cm ? cm.map(v => v * Math.min(1.1, lumi(c) / ref)) : m === 1 && ca ? ca.map(v => v * (.55 + Math.min(.6, lumi(c)))) : m === 3 && ca ? ca.map(v => v * .18) : m === 2 && cb ? cb : c;
     // ratchet et bit neutres, relevés de la couleur de la toupie
     const socle = (c, m) => m === 0 ? c : m === 3 ? c.map(() => .03) : acc.map(v => v * (.25 + lumi(c) * .9) + .02);
     const bas = (c, m) => m === 3 ? c.map(() => .03) : r.b !== r.l ? rgb(r.b[6]) : acc.map(v => v * .8 + .03);
@@ -62,7 +63,7 @@ const V3D = { f: new Map(), dir: 'modeles_x/', H: .86 }; // H : toupies un peu t
 
   /* ---------- Vignettes : images déjà rendues, le modèle n'est chargé que pour la grande vue et les duels ---------- */
   const imgs = new Map(), attente = new Set();
-  const image = m => { let e = imgs.get(m[0]); if (e) return e; e = new Image(); e.onload = e.onerror = pret; e.src = V3D.dir + 'v/' + m[0] + '.webp'; imgs.set(m[0], e); return e; };
+  const image = m => { let e = imgs.get(m[0]); if (e) return e; e = new Image(); e.onload = e.onerror = pret; e.src = V3D.dir + 'v/' + m[0] + '.webp?v=2'; imgs.set(m[0], e); return e; };
   const thumb0 = thumb;
   thumb = e => { const id = +e.dataset.t, p = e.dataset.p, t = TOPS[id]; if (!t) return thumb0(e); const u = p === 'axe' ? withC(DEPART, { axe: id }) : !p && e.dataset.m ? built(id) : t; if (e.classList.contains('big') || e.dataset.p) V3D.prepare(u);
     if (!p && t.x3 && !u.key && !V3D.brut) { const i = image(t.x3); if (i.complete && i.naturalWidth) { const c = mk(200); c.getContext('2d').drawImage(i, 0, 0, 200, 200); return c; } if (!i.complete) { attente.add(e); return mk(200); } }

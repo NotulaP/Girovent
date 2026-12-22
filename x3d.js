@@ -1,6 +1,6 @@
 // Toupies Beyblade X aux vraies formes 3D (dossier modeles_x/). À charger juste après bibliotheque.js.
 // Géométrie : outsmartchad/beyblade-x-open-3d (321GoShoot Open 3D Initiative), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-// Modifications : faces cachées retirées, maillages allégés, couleurs adaptées au moteur du jeu. Projet non affilié à TAKARA TOMY / Hasbro.
+// Modifications : lames redessinées à partir des silhouettes (symétrie, biseaux, gravures, vis), autres pièces allégées, lames redessinées à partir des silhouettes, couleurs adaptées au moteur du jeu. Projet non affilié à TAKARA TOMY / Hasbro.
 const X3D = {
   // nom : [lame, ratchet, bit, [bas, haut, décalage x, décalage z] en mm, rayon en mm, 1 = tourne à gauche, couleur principale, métal doré éventuel, plastique doré éventuel]
   t: {

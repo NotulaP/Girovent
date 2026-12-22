@@ -17,10 +17,11 @@ const FS = `precision highp float;varying vec3 P,N,C,O;varying float K;varying v
 vec3 env(vec3 d){float h=d.y*.5+.5;vec3 c=mix(vec3(.03,.07,.09),vec3(.62,.78,.8),smoothstep(.35,1.,h));
 c+=vec3(1.3,1.22,1.05)*smoothstep(.72,.8,dot(d,normalize(vec3(-.45,.75,.35))));c+=vec3(.5,.6,.65)*smoothstep(.1,.02,abs(d.x-.35))*step(0.,d.y);c+=vec3(.9,.35,.2)*smoothstep(.8,1.,dot(d,normalize(vec3(.8,.15,-.5))));return c;}
 void main(){vec4 t=tex>.5?texture2D(tx,U):vec4(1.);if(tex>1.5){float a=t.a*al;gl_FragColor=vec4(t.rgb*al,a);return;}
-vec3 V=normalize(eye-P),n=normalize(N);if(dot(n,V)<0.)n=-n;float pr=1.-smoothstep(12.,40.,distance(eye,P));float ra=length(O.xz);if(pr>0.&&tex<.5){vec3 rd=normalize(vec3(O.x,0.,O.z)+1e-4);n=normalize(n+rd*(sin(ra*330.)*.035+sin(ra*121.)*.03)*K*pr*abs(n.y));}
+vec3 V=normalize(eye-P),n=normalize(N);if(dot(n,V)<0.)n=-n;float pr=1.-smoothstep(12.,40.,distance(eye,P));float ra=length(O.xz);if(pr>0.&&tex<.5){vec3 rd=normalize(vec3(O.x,0.,O.z)+1e-4);n=normalize(n+rd*(sin(ra*520.)*.02+sin(ra*173.)*.012)*K*pr*abs(n.y));}
 vec3 b=C*t.rgb,L=normalize(vec3(-.45,.8,.4));
 float d=max(dot(n,L),0.),f=pow(1.-max(dot(n,V),0.),4.);vec3 r=env(reflect(-V,n));
 vec3 met=b*(r*1.15+.14+.25*d)+pow(max(dot(n,normalize(L+V)),0.),140.)*.6,pla=b*(.34+.78*d)+r*(.07+.4*f)+pow(max(dot(n,normalize(L+V)),0.),90.)*.8;
+if(pr>0.&&tex<.5){vec3 q=normalize(cross(N,vec3(P.x,0.,P.z)+1e-4));float h=dot(q,normalize(L+V)),h2=dot(q,normalize(normalize(vec3(.7,.6,-.3))+V));float fl=pr*smoothstep(.75,.95,abs(n.y));met=mix(met,b*(.34+.3*r+1.5*pow(max(0.,1.-h*h),26.)+.8*pow(max(0.,1.-h2*h2),40.)),fl*.8);}
 if(tex>.5)pla=b*(.55+.6*d)+r*.05;vec3 o=mix(pla,met,K)+b*glow;gl_FragColor=vec4(o*al,al);}`;
 function glInit() {
   if (G || glDead > 2) return G;

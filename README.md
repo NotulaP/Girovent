@@ -37,4 +37,4 @@ La sauvegarde reste dans le navigateur, séparément pour chaque adresse.
 
 ## Crédits
 
-Formes 3D Beyblade X : outsmartchad/beyblade-x-open-3d (321GoShoot Open 3D Initiative), sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modifications : faces cachées retirées, maillages allégés, couleurs adaptées, emblèmes du jeu ajoutés. Projet indépendant, non affilié à TAKARA TOMY / Hasbro.
+Formes 3D Beyblade X : outsmartchad/beyblade-x-open-3d (321GoShoot Open 3D Initiative), sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modifications : lames redessinées à partir des silhouettes (symétrie, biseaux, gravures, vis), autres pièces allégées, couleurs adaptées, emblèmes du jeu ajoutés. Projet indépendant, non affilié à TAKARA TOMY / Hasbro.
