@@ -350,7 +350,7 @@ function summon(n) {
     const c = cx; c.fillStyle = '#050d14'; c.fillRect(0, 0, W, H); if (T < 0) return drawPuller(dt);
     const lent = ur && touche && T < TH + .55 ? .35 : 1; dt *= lent; T += dt; b.time += dt; const ox = me.x, oy = me.y;
     me.ang += me.t.dir * (4 + me.spin * .34) * dt; foe.ang += foe.t.dir * (4 + foe.spin * .34) * dt; me.air = T < TL ? 1.6 * (1 - (T / TL) ** 2) : 0;
-    if (!pose && T >= TL) { pose = true; b.shake = 14; snd('clash', .9); burst(me.x, me.y, couleur[me.t.rar], 34, 1.1); b.ring = { a: me, l: 1 }; if (big) msg(best.rar, ur ? '#ff8cc0' : couleur.SSR); }
+    if (!pose && T >= TL) { pose = true; b.shake = 14; snd('clash', .9); burst(me.x, me.y, couleur[me.t.rar], 34, 1.1); b.ring = { a: me, l: 1 }; }
     const u = clamp((T - TL) / TOUR, 0, 1), an = A0 + SENS * TAU * (ur ? 2 : 1) * (u * .55 + u * u * .45), v = clamp((T - TL - TOUR) / .3, 0, 1), r = touche ? 0 : 215 + 26 * Math.max(0, u - .85) / .15 - v * v * (241 - TR * 1.9);
     if (!touche) { me.x = Math.cos(an) * r; me.y = Math.sin(an) * r; me.vx = (me.x - ox) / dt; me.vy = (me.y - oy) / dt; b.an = an; }
     if (!touche && T >= TH) { touche = true; const dx = -Math.cos(an), dy = -Math.sin(an); b.dx = dx; b.dy = dy; th2 = T; me.vx = -dx * 150; me.vy = -dy * 150; b.ring = { a: { ...me, x: 0, y: 0 }, l: 1 }; b.shake = big ? 22 : 11; snd(ur ? 'boom' : 'clash', 1); if (big) setTimeout(() => B === b && snd('win'), 350);
