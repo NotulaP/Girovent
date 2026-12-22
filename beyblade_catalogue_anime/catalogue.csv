@@ -1,0 +1,367 @@
+﻿name,generation,blader,anime_status,model_file,model_status
+Dragoon Storm,Original,Tyson,anime_associated_candidate,models/dragoon-storm.glb,generic_placeholder_not_anime_accurate
+Dragoon S,Original,Tyson,anime_associated_candidate,models/dragoon-s.glb,generic_placeholder_not_anime_accurate
+Dragoon F,Original,Tyson,anime_associated_candidate,models/dragoon-f.glb,generic_placeholder_not_anime_accurate
+Dragoon V,Original,Tyson,anime_associated_candidate,models/dragoon-v.glb,generic_placeholder_not_anime_accurate
+Dragoon V2,Original,Tyson,anime_associated_candidate,models/dragoon-v2.glb,generic_placeholder_not_anime_accurate
+Dragoon G,Original,Tyson,anime_associated_candidate,models/dragoon-g.glb,generic_placeholder_not_anime_accurate
+Dragoon GT,Original,Tyson,anime_associated_candidate,models/dragoon-gt.glb,generic_placeholder_not_anime_accurate
+Dranzer S,Original,Kai,anime_associated_candidate,models/dranzer-s.glb,generic_placeholder_not_anime_accurate
+Dranzer F,Original,Kai,anime_associated_candidate,models/dranzer-f.glb,generic_placeholder_not_anime_accurate
+Dranzer V,Original,Kai,anime_associated_candidate,models/dranzer-v.glb,generic_placeholder_not_anime_accurate
+Dranzer V2,Original,Kai,anime_associated_candidate,models/dranzer-v2.glb,generic_placeholder_not_anime_accurate
+Dranzer G,Original,Kai,anime_associated_candidate,models/dranzer-g.glb,generic_placeholder_not_anime_accurate
+Dranzer GT,Original,Kai,anime_associated_candidate,models/dranzer-gt.glb,generic_placeholder_not_anime_accurate
+Black Dranzer,Original,Kai,anime_associated_candidate,models/black-dranzer.glb,generic_placeholder_not_anime_accurate
+Draciel S,Original,Max,anime_associated_candidate,models/draciel-s.glb,generic_placeholder_not_anime_accurate
+Draciel F,Original,Max,anime_associated_candidate,models/draciel-f.glb,generic_placeholder_not_anime_accurate
+Draciel V,Original,Max,anime_associated_candidate,models/draciel-v.glb,generic_placeholder_not_anime_accurate
+Draciel V2,Original,Max,anime_associated_candidate,models/draciel-v2.glb,generic_placeholder_not_anime_accurate
+Draciel G,Original,Max,anime_associated_candidate,models/draciel-g.glb,generic_placeholder_not_anime_accurate
+Draciel MS,Original,Max,anime_associated_candidate,models/draciel-ms.glb,generic_placeholder_not_anime_accurate
+Driger S,Original,Ray,anime_associated_candidate,models/driger-s.glb,generic_placeholder_not_anime_accurate
+Driger F,Original,Ray,anime_associated_candidate,models/driger-f.glb,generic_placeholder_not_anime_accurate
+Driger V,Original,Ray,anime_associated_candidate,models/driger-v.glb,generic_placeholder_not_anime_accurate
+Driger V2,Original,Ray,anime_associated_candidate,models/driger-v2.glb,generic_placeholder_not_anime_accurate
+Driger G,Original,Ray,anime_associated_candidate,models/driger-g.glb,generic_placeholder_not_anime_accurate
+Driger MS,Original,Ray,anime_associated_candidate,models/driger-ms.glb,generic_placeholder_not_anime_accurate
+Galman,Original,Michael,anime_associated_candidate,models/galman.glb,generic_placeholder_not_anime_accurate
+Trygle,Original,Michael,anime_associated_candidate,models/trygle.glb,generic_placeholder_not_anime_accurate
+Trypio,Original,Eddy,anime_associated_candidate,models/trypio.glb,generic_placeholder_not_anime_accurate
+Wolborg,Original,Tala,anime_associated_candidate,models/wolborg.glb,generic_placeholder_not_anime_accurate
+Wolborg 2,Original,Tala,anime_associated_candidate,models/wolborg-2.glb,generic_placeholder_not_anime_accurate
+Wolborg 4,Original,Tala,anime_associated_candidate,models/wolborg-4.glb,generic_placeholder_not_anime_accurate
+Wyvern DJ,Original,Goki,anime_associated_candidate,models/wyvern-dj.glb,generic_placeholder_not_anime_accurate
+Seaborg,Original,Kane,anime_associated_candidate,models/seaborg.glb,generic_placeholder_not_anime_accurate
+Seaborg 2,Original,Kane,anime_associated_candidate,models/seaborg-2.glb,generic_placeholder_not_anime_accurate
+Cyber Dragoon,Original,Kane,anime_associated_candidate,models/cyber-dragoon.glb,generic_placeholder_not_anime_accurate
+Gaia Dragoon,Original,Daichi,anime_associated_candidate,models/gaia-dragoon.glb,generic_placeholder_not_anime_accurate
+Strata Dragoon,Original,Daichi,anime_associated_candidate,models/strata-dragoon.glb,generic_placeholder_not_anime_accurate
+Galeon,Original,Ray,anime_associated_candidate,models/galeon.glb,generic_placeholder_not_anime_accurate
+Galeon 2,Original,Ray,anime_associated_candidate,models/galeon-2.glb,generic_placeholder_not_anime_accurate
+Gargoyle,Original,Miguel,anime_associated_candidate,models/gargoyle.glb,generic_placeholder_not_anime_accurate
+Dark Gargoyle,Original,Miguel,anime_associated_candidate,models/dark-gargoyle.glb,generic_placeholder_not_anime_accurate
+Poseidon,Original,Mystel,anime_associated_candidate,models/poseidon.glb,generic_placeholder_not_anime_accurate
+Apollon,Original,Mystel,anime_associated_candidate,models/apollon.glb,generic_placeholder_not_anime_accurate
+Unicolyon,Original,Robert,anime_associated_candidate,models/unicolyon.glb,generic_placeholder_not_anime_accurate
+Griffolyon,Original,Robert,anime_associated_candidate,models/griffolyon.glb,generic_placeholder_not_anime_accurate
+Salamalyon,Original,Johnny,anime_associated_candidate,models/salamalyon.glb,generic_placeholder_not_anime_accurate
+Tryhorn,Original,Steve,anime_associated_candidate,models/tryhorn.glb,generic_placeholder_not_anime_accurate
+Trypio 2,Original,Eddy,anime_associated_candidate,models/trypio-2.glb,generic_placeholder_not_anime_accurate
+Bistool,Original,Oliver,anime_associated_candidate,models/bistool.glb,generic_placeholder_not_anime_accurate
+Einstein,Original,Boris,anime_associated_candidate,models/einstein.glb,generic_placeholder_not_anime_accurate
+Draconius,Original,Brooklyn,anime_associated_candidate,models/draconius.glb,generic_placeholder_not_anime_accurate
+Zeus,Original,Brooklyn,anime_associated_candidate,models/zeus.glb,generic_placeholder_not_anime_accurate
+Jiraiya,Original,Daichi,anime_associated_candidate,models/jiraiya.glb,generic_placeholder_not_anime_accurate
+Flash Leopard,Original,Ozuma,anime_associated_candidate,models/flash-leopard.glb,generic_placeholder_not_anime_accurate
+Flash Leopard 2,Original,Ozuma,anime_associated_candidate,models/flash-leopard-2.glb,generic_placeholder_not_anime_accurate
+Storm Pegasus 105RF,Metal Fusion,Gingka,anime_associated_candidate,models/storm-pegasus-105rf.glb,generic_placeholder_not_anime_accurate
+Rock Leone 145WB,Metal Fusion,Kyoya,anime_associated_candidate,models/rock-leone-145wb.glb,generic_placeholder_not_anime_accurate
+Flame Sagittario C145S,Metal Fusion,Kenta,anime_associated_candidate,models/flame-sagittario-c145s.glb,generic_placeholder_not_anime_accurate
+Dark Bull H145SD,Metal Fusion,Benkei,anime_associated_candidate,models/dark-bull-h145sd.glb,generic_placeholder_not_anime_accurate
+Earth Eagle 145WD,Metal Fusion,Tsubasa,anime_associated_candidate,models/earth-eagle-145wd.glb,generic_placeholder_not_anime_accurate
+Flame Libra T125ES,Metal Fusion,Yu,anime_associated_candidate,models/flame-libra-t125es.glb,generic_placeholder_not_anime_accurate
+Lightning L-Drago 100HF,Metal Fusion,Ryuga,anime_associated_candidate,models/lightning-l-drago-100hf.glb,generic_placeholder_not_anime_accurate
+Dark Wolf DF145FS,Metal Fusion,Doji,anime_associated_candidate,models/dark-wolf-df145fs.glb,generic_placeholder_not_anime_accurate
+Burn Phoenix 135MS,Metal Fusion,Phoenix,anime_associated_candidate,models/burn-phoenix-135ms.glb,generic_placeholder_not_anime_accurate
+Rock Aries ED145D,Metal Fusion,Reiji,anime_associated_candidate,models/rock-aries-ed145d.glb,generic_placeholder_not_anime_accurate
+Poison Serpent SW145SD,Metal Fusion,Sora,anime_associated_candidate,models/poison-serpent-sw145sd.glb,generic_placeholder_not_anime_accurate
+Evil Gemios DF145FS,Metal Fusion,Reiji,anime_associated_candidate,models/evil-gemios-df145fs.glb,generic_placeholder_not_anime_accurate
+Thermal Pisces T125ES,Metal Fusion,Hyoma,anime_associated_candidate,models/thermal-pisces-t125es.glb,generic_placeholder_not_anime_accurate
+Mad Cancer CH120SF,Metal Fusion,Teru,anime_associated_candidate,models/mad-cancer-ch120sf.glb,generic_placeholder_not_anime_accurate
+Aquila 145WD,Metal Fusion,Tsubasa,anime_associated_candidate,models/aquila-145wd.glb,generic_placeholder_not_anime_accurate
+Cyber Pegasus 100HF,Metal Fusion,Gingka,anime_associated_candidate,models/cyber-pegasus-100hf.glb,generic_placeholder_not_anime_accurate
+Galaxy Pegasus W105R2F,Metal Masters,Gingka,anime_associated_candidate,models/galaxy-pegasus-w105r2f.glb,generic_placeholder_not_anime_accurate
+Ray Striker D125CS,Metal Masters,Masamune,anime_associated_candidate,models/ray-striker-d125cs.glb,generic_placeholder_not_anime_accurate
+Grand Capricorn 145D,Metal Masters,Chi-yun,anime_associated_candidate,models/grand-capricorn-145d.glb,generic_placeholder_not_anime_accurate
+Thermal Lacerta WA130HF,Metal Masters,Chao Xin,anime_associated_candidate,models/thermal-lacerta-wa130hf.glb,generic_placeholder_not_anime_accurate
+Rock Zurafa R145WB,Metal Masters,Benkei,anime_associated_candidate,models/rock-zurafa-r145wb.glb,generic_placeholder_not_anime_accurate
+Evil Befall UW145EWD,Metal Masters,Klaus,anime_associated_candidate,models/evil-befall-uw145ewd.glb,generic_placeholder_not_anime_accurate
+Hades Kerbecs BD145DS,Metal Masters,Damian,anime_associated_candidate,models/hades-kerbecs-bd145ds.glb,generic_placeholder_not_anime_accurate
+Meteo L-Drago LW105LF,Metal Masters,Ryuga,anime_associated_candidate,models/meteo-l-drago-lw105lf.glb,generic_placeholder_not_anime_accurate
+Basalt Horogium 145WD,Metal Masters,Toby/Faust,anime_associated_candidate,models/basalt-horogium-145wd.glb,generic_placeholder_not_anime_accurate
+Gravity Perseus AD145WD,Metal Masters,Julian,anime_associated_candidate,models/gravity-perseus-ad145wd.glb,generic_placeholder_not_anime_accurate
+Ray Gil 100RSF,Metal Masters,Jack,anime_associated_candidate,models/ray-gil-100rsf.glb,generic_placeholder_not_anime_accurate
+Cyber Aquario 105RF,Metal Masters,Hikaru,anime_associated_candidate,models/cyber-aquario-105rf.glb,generic_placeholder_not_anime_accurate
+Screw Capricorn 90MF,Metal Masters,Julian,anime_associated_candidate,models/screw-capricorn-90mf.glb,generic_placeholder_not_anime_accurate
+Killer Beafowl UW145EWD,Metal Masters,Klaus,anime_associated_candidate,models/killer-beafowl-uw145ewd.glb,generic_placeholder_not_anime_accurate
+Jade Jupiter S130RB,Metal Masters,Dynamis,anime_associated_candidate,models/jade-jupiter-s130rb.glb,generic_placeholder_not_anime_accurate
+VariAres D:D,Metal Masters,Chris,anime_associated_candidate,models/variares-d-d.glb,generic_placeholder_not_anime_accurate
+Cosmic Pegasus F:D,Metal Fury and Shogun Steel,Gingka,anime_associated_candidate,models/cosmic-pegasus-f-d.glb,generic_placeholder_not_anime_accurate
+Fang Leone 130W2D,Metal Fury and Shogun Steel,Kyoya,anime_associated_candidate,models/fang-leone-130w2d.glb,generic_placeholder_not_anime_accurate
+Flash Sagittario 230WD,Metal Fury and Shogun Steel,Kenta,anime_associated_candidate,models/flash-sagittario-230wd.glb,generic_placeholder_not_anime_accurate
+L-Drago Destroy F:S,Metal Fury and Shogun Steel,Ryuga,anime_associated_candidate,models/l-drago-destroy-f-s.glb,generic_placeholder_not_anime_accurate
+Diablo Nemesis X:D,Metal Fury and Shogun Steel,Rago,anime_associated_candidate,models/diablo-nemesis-x-d.glb,generic_placeholder_not_anime_accurate
+Death Quetzalcoatl 125RDF,Metal Fury and Shogun Steel,King,anime_associated_candidate,models/death-quetzalcoatl-125rdf.glb,generic_placeholder_not_anime_accurate
+Duo Uranus 230WD,Metal Fury and Shogun Steel,Chris,anime_associated_candidate,models/duo-uranus-230wd.glb,generic_placeholder_not_anime_accurate
+Scythe Kronos T125EDS,Metal Fury and Shogun Steel,Yuki,anime_associated_candidate,models/scythe-kronos-t125eds.glb,generic_placeholder_not_anime_accurate
+Blitz Striker 100RSF,Metal Fury and Shogun Steel,Masamune,anime_associated_candidate,models/blitz-striker-100rsf.glb,generic_placeholder_not_anime_accurate
+Phantom Orion B:D,Metal Fury and Shogun Steel,Chris,anime_associated_candidate,models/phantom-orion-b-d.glb,generic_placeholder_not_anime_accurate
+Beat Lynx TH170WD,Metal Fury and Shogun Steel,Tsubasa,anime_associated_candidate,models/beat-lynx-th170wd.glb,generic_placeholder_not_anime_accurate
+Samurai Pegasis W105R2F,Metal Fury and Shogun Steel,Zyro,anime_associated_candidate,models/samurai-pegasis-w105r2f.glb,generic_placeholder_not_anime_accurate
+Shogun Steel Samurai Ifraid,Metal Fury and Shogun Steel,Zyro,anime_associated_candidate,models/shogun-steel-samurai-ifraid.glb,generic_placeholder_not_anime_accurate
+Ronin Dragoon LW160BSF,Metal Fury and Shogun Steel,Sakyo,anime_associated_candidate,models/ronin-dragoon-lw160bsf.glb,generic_placeholder_not_anime_accurate
+Pirate Orochi 145D,Metal Fury and Shogun Steel,Eight,anime_associated_candidate,models/pirate-orochi-145d.glb,generic_placeholder_not_anime_accurate
+Guardian Leviathan 160SB,Metal Fury and Shogun Steel,Kite,anime_associated_candidate,models/guardian-leviathan-160sb.glb,generic_placeholder_not_anime_accurate
+Ninja Salamander SW145SD,Metal Fury and Shogun Steel,Shinobu,anime_associated_candidate,models/ninja-salamander-sw145sd.glb,generic_placeholder_not_anime_accurate
+Dark Knight Dragooon LW160BSF,Metal Fury and Shogun Steel,Sakyo,anime_associated_candidate,models/dark-knight-dragooon-lw160bsf.glb,generic_placeholder_not_anime_accurate
+Berserker Begirados WA130,Metal Fury and Shogun Steel,Unnamed,anime_associated_candidate,models/berserker-begirados-wa130.glb,generic_placeholder_not_anime_accurate
+Gladiator Bahamoote SP230GF,Metal Fury and Shogun Steel,Unnamed,anime_associated_candidate,models/gladiator-bahamoote-sp230gf.glb,generic_placeholder_not_anime_accurate
+Valtryek Wing Accel,Burst,Valt,anime_associated_candidate,models/valtryek-wing-accel.glb,generic_placeholder_not_anime_accurate
+Victory Valtryek Boost Variable,Burst,Valt,anime_associated_candidate,models/victory-valtryek-boost-variable.glb,generic_placeholder_not_anime_accurate
+Genesis Valtryek 6Vortex Reboot,Burst,Valt,anime_associated_candidate,models/genesis-valtryek-6vortex-reboot.glb,generic_placeholder_not_anime_accurate
+Spryzen Spread Fusion,Burst,Shu,anime_associated_candidate,models/spryzen-spread-fusion.glb,generic_placeholder_not_anime_accurate
+Storm Spryzen Knuckle Unite,Burst,Shu,anime_associated_candidate,models/storm-spryzen-knuckle-unite.glb,generic_placeholder_not_anime_accurate
+Legend Spryzen 7Merge Unite,Burst,Shu,anime_associated_candidate,models/legend-spryzen-7merge-unite.glb,generic_placeholder_not_anime_accurate
+Roktavor Heavy Survive,Burst,Rantaro,anime_associated_candidate,models/roktavor-heavy-survive.glb,generic_placeholder_not_anime_accurate
+Raging Roktavor Gravity Revolve,Burst,Rantaro,anime_associated_candidate,models/raging-roktavor-gravity-revolve.glb,generic_placeholder_not_anime_accurate
+Doomscizor Oval Accel,Burst,Daigo,anime_associated_candidate,models/doomscizor-oval-accel.glb,generic_placeholder_not_anime_accurate
+Dark Doomscizor Force Jaggy,Burst,Daigo,anime_associated_candidate,models/dark-doomscizor-force-jaggy.glb,generic_placeholder_not_anime_accurate
+Kerbeus Central Defense,Burst,Ken,anime_associated_candidate,models/kerbeus-central-defense.glb,generic_placeholder_not_anime_accurate
+Kaiser Kerbeus Limited Press,Burst,Ken,anime_associated_candidate,models/kaiser-kerbeus-limited-press.glb,generic_placeholder_not_anime_accurate
+Xeno Xcalius Magnum Impact,Burst,Xander,anime_associated_candidate,models/xeno-xcalius-magnum-impact.glb,generic_placeholder_not_anime_accurate
+Xcalibur Force Xtreme,Burst,Xander,anime_associated_candidate,models/xcalibur-force-xtreme.glb,generic_placeholder_not_anime_accurate
+Lost Luinor Nine Spiral,Burst,Lui,anime_associated_candidate,models/lost-luinor-nine-spiral.glb,generic_placeholder_not_anime_accurate
+Nightmare Luinor Destroy,Burst,Lui,anime_associated_candidate,models/nightmare-luinor-destroy.glb,generic_placeholder_not_anime_accurate
+Drain Fafnir 8 Nothing,Burst,Free,anime_associated_candidate,models/drain-fafnir-8-nothing.glb,generic_placeholder_not_anime_accurate
+Geist Fafnir 8 Absorb,Burst,Free,anime_associated_candidate,models/geist-fafnir-8-absorb.glb,generic_placeholder_not_anime_accurate
+Kinetic Satomb 2Glaive Loop,Burst,Silas,anime_associated_candidate,models/kinetic-satomb-2glaive-loop.glb,generic_placeholder_not_anime_accurate
+Wyvron Armed Massive,Burst,Wakiya,anime_associated_candidate,models/wyvron-armed-massive.glb,generic_placeholder_not_anime_accurate
+Wild Wyvron Vertical Orbit,Burst,Wakiya,anime_associated_candidate,models/wild-wyvron-vertical-orbit.glb,generic_placeholder_not_anime_accurate
+Horusood Spread Edge,Burst,Hoji,anime_associated_candidate,models/horusood-spread-edge.glb,generic_placeholder_not_anime_accurate
+Unicorn Ring Unite,Burst,Ukio,anime_associated_candidate,models/unicorn-ring-unite.glb,generic_placeholder_not_anime_accurate
+Excalibur Force Xtreme,Burst,Xander,anime_associated_candidate,models/excalibur-force-xtreme.glb,generic_placeholder_not_anime_accurate
+Spryzen Requiem 0 Zeta,Burst Evolution and Turbo,Shu,anime_associated_candidate,models/spryzen-requiem-0-zeta.glb,generic_placeholder_not_anime_accurate
+God Valkyrie 6Vortex Reboot,Burst Evolution and Turbo,Valt,anime_associated_candidate,models/god-valkyrie-6vortex-reboot.glb,generic_placeholder_not_anime_accurate
+Shelter Regulus 5Star Tower,Burst Evolution and Turbo,Joshua,anime_associated_candidate,models/shelter-regulus-5star-tower.glb,generic_placeholder_not_anime_accurate
+Twin Nemesis 3Hit Ultimate Reboot,Burst Evolution and Turbo,Norman,anime_associated_candidate,models/twin-nemesis-3hit-ultimate-reboot.glb,generic_placeholder_not_anime_accurate
+Sieg Xcalibur 1Iron Xtreme,Burst Evolution and Turbo,Xander,anime_associated_candidate,models/sieg-xcalibur-1iron-xtreme.glb,generic_placeholder_not_anime_accurate
+Nightmare Longinus Destroy,Burst Evolution and Turbo,Lui,anime_associated_candidate,models/nightmare-longinus-destroy.glb,generic_placeholder_not_anime_accurate
+Arc Balkesh 2Bump Atomic,Burst Evolution and Turbo,Boa,anime_associated_candidate,models/arc-balkesh-2bump-atomic.glb,generic_placeholder_not_anime_accurate
+Blast Jinnius 5Glaive Guard,Burst Evolution and Turbo,Ghasem,anime_associated_candidate,models/blast-jinnius-5glaive-guard.glb,generic_placeholder_not_anime_accurate
+Z Achilles 11 Xtend,Burst Evolution and Turbo,Aiger,anime_associated_candidate,models/z-achilles-11-xtend.glb,generic_placeholder_not_anime_accurate
+Winning Valkyrie 12 Volcanic,Burst Evolution and Turbo,Valt,anime_associated_candidate,models/winning-valkyrie-12-volcanic.glb,generic_placeholder_not_anime_accurate
+Emperor Forneus 0 Yard,Burst Evolution and Turbo,Fubuki,anime_associated_candidate,models/emperor-forneus-0-yard.glb,generic_placeholder_not_anime_accurate
+Hell Salamander 12 Operate,Burst Evolution and Turbo,Suoh,anime_associated_candidate,models/hell-salamander-12-operate.glb,generic_placeholder_not_anime_accurate
+Dead Phoenix 0Atomic,Burst Evolution and Turbo,Phi,anime_associated_candidate,models/dead-phoenix-0atomic.glb,generic_placeholder_not_anime_accurate
+Revive Phoenix 10 Friction,Burst Evolution and Turbo,Phi,anime_associated_candidate,models/revive-phoenix-10-friction.glb,generic_placeholder_not_anime_accurate
+Cho-Z Spriggan 0Wall Zeta,Burst Evolution and Turbo,Shu,anime_associated_candidate,models/cho-z-spriggan-0wall-zeta.glb,generic_placeholder_not_anime_accurate
+Ace Dragon Sting Charge,Burst Rise and Surge,Drum,anime_associated_candidate,models/ace-dragon-sting-charge.glb,generic_placeholder_not_anime_accurate
+Rock Dragon Sting Charge,Burst Rise and Surge,Drum,anime_associated_candidate,models/rock-dragon-sting-charge.glb,generic_placeholder_not_anime_accurate
+Grand Dragon Ignition,Burst Rise and Surge,Drum,anime_associated_candidate,models/grand-dragon-ignition.glb,generic_placeholder_not_anime_accurate
+Slash Valkyrie Blitz Power,Burst Rise and Surge,Valt,anime_associated_candidate,models/slash-valkyrie-blitz-power.glb,generic_placeholder_not_anime_accurate
+Bushin Ashura Hurricane Keep,Burst Rise and Surge,Amane,anime_associated_candidate,models/bushin-ashura-hurricane-keep.glb,generic_placeholder_not_anime_accurate
+Wizard Fafnir Ratchet Rise Sen,Burst Rise and Surge,Fumiya,anime_associated_candidate,models/wizard-fafnir-ratchet-rise-sen.glb,generic_placeholder_not_anime_accurate
+Judgement Joker 00Turn Trick,Burst Rise and Surge,Joe,anime_associated_candidate,models/judgement-joker-00turn-trick.glb,generic_placeholder_not_anime_accurate
+Dread Bahamut 7Wall Orbit,Burst Rise and Surge,Blind,anime_associated_candidate,models/dread-bahamut-7wall-orbit.glb,generic_placeholder_not_anime_accurate
+Zwei Longinus Drake Spiral,Burst Rise and Surge,Lui,anime_associated_candidate,models/zwei-longinus-drake-spiral.glb,generic_placeholder_not_anime_accurate
+Venom Diabolos Vanguard Bullet,Burst Rise and Surge,Delta,anime_associated_candidate,models/venom-diabolos-vanguard-bullet.glb,generic_placeholder_not_anime_accurate
+Erase Diabolos Sting Evolution,Burst Rise and Surge,Delta,anime_associated_candidate,models/erase-diabolos-sting-evolution.glb,generic_placeholder_not_anime_accurate
+Heaven Pegasus 10Proof Low Sen,Burst Rise and Surge,Arman,anime_associated_candidate,models/heaven-pegasus-10proof-low-sen.glb,generic_placeholder_not_anime_accurate
+Lord Spriggan Blitz Dimension,Burst Rise and Surge,Shu,anime_associated_candidate,models/lord-spriggan-blitz-dimension.glb,generic_placeholder_not_anime_accurate
+Union Achilles Convert Xtend+,Burst Rise and Surge,Aiger,anime_associated_candidate,models/union-achilles-convert-xtend.glb,generic_placeholder_not_anime_accurate
+Imperial Dragon Ignition,Burst Rise and Surge,Drum,anime_associated_candidate,models/imperial-dragon-ignition.glb,generic_placeholder_not_anime_accurate
+Master Diabolos Generate,Burst Rise and Surge,Delta,anime_associated_candidate,models/master-diabolos-generate.glb,generic_placeholder_not_anime_accurate
+Super Hyperion Xceed 1A,Burst Rise and Surge,Hyuga,anime_associated_candidate,models/super-hyperion-xceed-1a.glb,generic_placeholder_not_anime_accurate
+King Helios Zone 1B,Burst Rise and Surge,Hikaru,anime_associated_candidate,models/king-helios-zone-1b.glb,generic_placeholder_not_anime_accurate
+Brave Valkyrie Evolution 2A,Burst Rise and Surge,Valt,anime_associated_candidate,models/brave-valkyrie-evolution-2a.glb,generic_placeholder_not_anime_accurate
+Rage Longinus Destroy 3A,Burst Rise and Surge,Lui,anime_associated_candidate,models/rage-longinus-destroy-3a.glb,generic_placeholder_not_anime_accurate
+Mirage Fafnir Nothing 2S,Burst Rise and Surge,Free,anime_associated_candidate,models/mirage-fafnir-nothing-2s.glb,generic_placeholder_not_anime_accurate
+Variant Lucifer Mobius 2D,Burst Rise and Surge,Lean,anime_associated_candidate,models/variant-lucifer-mobius-2d.glb,generic_placeholder_not_anime_accurate
+World Spriggan Unite 2B,Burst Rise and Surge,Shu,anime_associated_candidate,models/world-spriggan-unite-2b.glb,generic_placeholder_not_anime_accurate
+Dynamite Belial Nexus Venture-2,Burst QuadDrive and QuadStrike,Bel,anime_associated_candidate,models/dynamite-belial-nexus-venture-2.glb,generic_placeholder_not_anime_accurate
+Devil Belial Nexus Evolution-3,Burst QuadDrive and QuadStrike,Bel,anime_associated_candidate,models/devil-belial-nexus-evolution-3.glb,generic_placeholder_not_anime_accurate
+Vanish Fafnir Tapered Kick-3,Burst QuadDrive and QuadStrike,Free,anime_associated_candidate,models/vanish-fafnir-tapered-kick-3.glb,generic_placeholder_not_anime_accurate
+Astral Spriggan Over Quattro-0,Burst QuadDrive and QuadStrike,Shu,anime_associated_candidate,models/astral-spriggan-over-quattro-0.glb,generic_placeholder_not_anime_accurate
+Guilty Longinus Karma Metal Destroy-2,Burst QuadDrive and QuadStrike,Lui,anime_associated_candidate,models/guilty-longinus-karma-metal-destroy-2.glb,generic_placeholder_not_anime_accurate
+Ultimate Valkyrie Legacy Variable-9,Burst QuadDrive and QuadStrike,Valt,anime_associated_candidate,models/ultimate-valkyrie-legacy-variable-9.glb,generic_placeholder_not_anime_accurate
+Prominence Valkyrie Over Atomic-0,Burst QuadDrive and QuadStrike,Valt,anime_associated_candidate,models/prominence-valkyrie-over-atomic-0.glb,generic_placeholder_not_anime_accurate
+Roar Bahamut Giga Moment-10,Burst QuadDrive and QuadStrike,Basara,anime_associated_candidate,models/roar-bahamut-giga-moment-10.glb,generic_placeholder_not_anime_accurate
+Divine Belial Nexus Adventure-3,Burst QuadDrive and QuadStrike,Bel,anime_associated_candidate,models/divine-belial-nexus-adventure-3.glb,generic_placeholder_not_anime_accurate
+Xiphoid Xcalibur Sword' 1,Burst QuadDrive and QuadStrike,Xander,anime_associated_candidate,models/xiphoid-xcalibur-sword-1.glb,generic_placeholder_not_anime_accurate
+Zeal Achilles Giga High Xtend'-3,Burst QuadDrive and QuadStrike,Pri,anime_associated_candidate,models/zeal-achilles-giga-high-xtend-3.glb,generic_placeholder_not_anime_accurate
+Wind Knight 7-80 Glide,Burst QuadDrive and QuadStrike,Pri,anime_associated_candidate,models/wind-knight-7-80-glide.glb,generic_placeholder_not_anime_accurate
+Burst Spriggan Spread' Fusion',Burst QuadDrive and QuadStrike,Shu,anime_associated_candidate,models/burst-spriggan-spread-fusion.glb,generic_placeholder_not_anime_accurate
+Lightning Pandora Endless,Burst QuadDrive and QuadStrike,Pri,anime_associated_candidate,models/lightning-pandora-endless.glb,generic_placeholder_not_anime_accurate
+Stone Mont Blanc,Burst QuadDrive and QuadStrike,Pax,anime_associated_candidate,models/stone-mont-blanc.glb,generic_placeholder_not_anime_accurate
+Dran Sword 3-60F,Beyblade X,Bird,anime_associated_candidate,models/dran-sword-3-60f.glb,generic_placeholder_not_anime_accurate
+Dran Dagger 4-60R,Beyblade X,Bird,anime_associated_candidate,models/dran-dagger-4-60r.glb,generic_placeholder_not_anime_accurate
+Dran Buster 1-60A,Beyblade X,Bird,anime_associated_candidate,models/dran-buster-1-60a.glb,generic_placeholder_not_anime_accurate
+Dran Brave,Beyblade X,Bird,anime_associated_candidate,models/dran-brave.glb,generic_placeholder_not_anime_accurate
+Wizard Arrow 4-80B,Beyblade X,Multi,anime_associated_candidate,models/wizard-arrow-4-80b.glb,generic_placeholder_not_anime_accurate
+Wizard Rod 5-70DB,Beyblade X,Multi,anime_associated_candidate,models/wizard-rod-5-70db.glb,generic_placeholder_not_anime_accurate
+Wizard Arc,Beyblade X,Multi,anime_associated_candidate,models/wizard-arc.glb,generic_placeholder_not_anime_accurate
+Knight Shield 5-80T,Beyblade X,Robin,anime_associated_candidate,models/knight-shield-5-80t.glb,generic_placeholder_not_anime_accurate
+Knight Lance 3-60LF,Beyblade X,Robin,anime_associated_candidate,models/knight-lance-3-60lf.glb,generic_placeholder_not_anime_accurate
+Helm Knight 3-80N,Beyblade X,Robin,anime_associated_candidate,models/helm-knight-3-80n.glb,generic_placeholder_not_anime_accurate
+Hells Scythe 4-60T,Beyblade X,Multi,anime_associated_candidate,models/hells-scythe-4-60t.glb,generic_placeholder_not_anime_accurate
+Hells Chain 5-60HT,Beyblade X,Multi,anime_associated_candidate,models/hells-chain-5-60ht.glb,generic_placeholder_not_anime_accurate
+Hells Hammer 3-70H,Beyblade X,Multi,anime_associated_candidate,models/hells-hammer-3-70h.glb,generic_placeholder_not_anime_accurate
+Shark Edge 3-80F,Beyblade X,Kamen X,anime_associated_candidate,models/shark-edge-3-80f.glb,generic_placeholder_not_anime_accurate
+Keel Shark 3-60LF,Beyblade X,Kamen X,anime_associated_candidate,models/keel-shark-3-60lf.glb,generic_placeholder_not_anime_accurate
+Leon Claw 5-60P,Beyblade X,Titus,anime_associated_candidate,models/leon-claw-5-60p.glb,generic_placeholder_not_anime_accurate
+Leon Crest 7-60GN,Beyblade X,Titus,anime_associated_candidate,models/leon-crest-7-60gn.glb,generic_placeholder_not_anime_accurate
+Phoenix Wing 9-60GF,Beyblade X,Bird,anime_associated_candidate,models/phoenix-wing-9-60gf.glb,generic_placeholder_not_anime_accurate
+Phoenix Feather 3-80N,Beyblade X,Burn,anime_associated_candidate,models/phoenix-feather-3-80n.glb,generic_placeholder_not_anime_accurate
+Unicorn Sting 5-60GP,Beyblade X,Kamen Y,anime_associated_candidate,models/unicorn-sting-5-60gp.glb,generic_placeholder_not_anime_accurate
+Viper Tail 5-,Beyblade X,Multi,anime_associated_candidate,models/viper-tail-5.glb,generic_placeholder_not_anime_accurate
+Rhino Horn 3-80S,Beyblade X,Toguro,anime_associated_candidate,models/rhino-horn-3-80s.glb,generic_placeholder_not_anime_accurate
+Cobalt Drake 4-60F,Beyblade X,Khrome,anime_associated_candidate,models/cobalt-drake-4-60f.glb,generic_placeholder_not_anime_accurate
+Cobalt Dragoon 2-60C,Beyblade X,Khrome,anime_associated_candidate,models/cobalt-dragoon-2-60c.glb,generic_placeholder_not_anime_accurate
+Samurai Saber 2-70L,Beyblade X,Tenka,anime_associated_candidate,models/samurai-saber-2-70l.glb,generic_placeholder_not_anime_accurate
+Impact Drake 9-60LR,Beyblade X,Jaxon,anime_associated_candidate,models/impact-drake-9-60lr.glb,generic_placeholder_not_anime_accurate
+Silver Wolf 3-80FB,Beyblade X,Shiguru,anime_associated_candidate,models/silver-wolf-3-80fb.glb,generic_placeholder_not_anime_accurate
+Black Shell 4-60D,Beyblade X,Ekusu,anime_associated_candidate,models/black-shell-4-60d.glb,generic_placeholder_not_anime_accurate
+Scythe Incendio 4-60T,Beyblade X,Robin,anime_associated_candidate,models/scythe-incendio-4-60t.glb,generic_placeholder_not_anime_accurate
+Strike Hawk 4-80LF,Beyblade X,Robin,anime_associated_candidate,models/strike-hawk-4-80lf.glb,generic_placeholder_not_anime_accurate
+Frostic Dranzer,Plastics,Kai Hiwatari,catalogue_entry_anime_presence_not_episode_verified,models/frostic-dranzer.glb,generic_placeholder_geometry_not_exact
+Spin Dragoon,Plastics,Tyson Granger,catalogue_entry_anime_presence_not_episode_verified,models/spin-dragoon.glb,generic_placeholder_geometry_not_exact
+Dranzer Auto Change Balancer,Plastics,Kai Hiwatari,catalogue_entry_anime_presence_not_episode_verified,models/dranzer-auto-change-balancer.glb,generic_placeholder_geometry_not_exact
+Bakushin-ou,Plastics,Chucky,catalogue_entry_anime_presence_not_episode_verified,models/bakushin-ou.glb,generic_placeholder_geometry_not_exact
+Bearing Stinger,Plastics,Hiro Granger,catalogue_entry_anime_presence_not_episode_verified,models/bearing-stinger.glb,generic_placeholder_geometry_not_exact
+Roller Attacker,Plastics,—,catalogue_entry_anime_presence_not_episode_verified,models/roller-attacker.glb,generic_placeholder_geometry_not_exact
+Roller Defenser,Plastics,—,catalogue_entry_anime_presence_not_episode_verified,models/roller-defenser.glb,generic_placeholder_geometry_not_exact
+Dragoon Victory,Plastics,Tyson Granger,catalogue_entry_anime_presence_not_episode_verified,models/dragoon-victory.glb,generic_placeholder_geometry_not_exact
+Galzzly,Plastics,Gary,catalogue_entry_anime_presence_not_episode_verified,models/galzzly.glb,generic_placeholder_geometry_not_exact
+Guardian Driger,Plastics,Kennosuke Shishi,catalogue_entry_anime_presence_not_episode_verified,models/guardian-driger.glb,generic_placeholder_geometry_not_exact
+Master Dragoon,Plastics,Kenny,catalogue_entry_anime_presence_not_episode_verified,models/master-dragoon.glb,generic_placeholder_geometry_not_exact
+Master Driger,Plastics,Kenny,catalogue_entry_anime_presence_not_episode_verified,models/master-driger.glb,generic_placeholder_geometry_not_exact
+Metal Dranzer,Plastics,Jin of the Gale,catalogue_entry_anime_presence_not_episode_verified,models/metal-dranzer.glb,generic_placeholder_geometry_not_exact
+Wyborg,Plastics,Ian Papov,catalogue_entry_anime_presence_not_episode_verified,models/wyborg.glb,generic_placeholder_geometry_not_exact
+Blizzard Orthrus,Plastics,Gordo,catalogue_entry_anime_presence_not_episode_verified,models/blizzard-orthrus.glb,generic_placeholder_geometry_not_exact
+Burning Cerberus,Plastics,Zeo Zagart,catalogue_entry_anime_presence_not_episode_verified,models/burning-cerberus.glb,generic_placeholder_geometry_not_exact
+Vortex Ape,Plastics,Dunga,catalogue_entry_anime_presence_not_episode_verified,models/vortex-ape.glb,generic_placeholder_geometry_not_exact
+Rock Bison,Plastics,Rick Anderson,catalogue_entry_anime_presence_not_episode_verified,models/rock-bison.glb,generic_placeholder_geometry_not_exact
+Wolborg 3,Plastics,—,catalogue_entry_anime_presence_not_episode_verified,models/wolborg-3.glb,generic_placeholder_geometry_not_exact
+Aquario 105F,Metal,Blader 3,catalogue_entry_anime_presence_not_episode_verified,models/aquario-105f.glb,generic_placeholder_geometry_not_exact
+Aries 125D,Metal,Blader 2,catalogue_entry_anime_presence_not_episode_verified,models/aries-125d.glb,generic_placeholder_geometry_not_exact
+Black Pegasis 100HF,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/black-pegasis-100hf.glb,generic_placeholder_geometry_not_exact
+Bull 125SF,Metal,Benkei Hanawa,catalogue_entry_anime_presence_not_episode_verified,models/bull-125sf.glb,generic_placeholder_geometry_not_exact
+L-Drago 105F,Metal,Ryuga,catalogue_entry_anime_presence_not_episode_verified,models/l-drago-105f.glb,generic_placeholder_geometry_not_exact
+Leone 145D,Metal,Kyoya Tategami,catalogue_entry_anime_presence_not_episode_verified,models/leone-145d.glb,generic_placeholder_geometry_not_exact
+Libra DF145BS,Metal,Hokuto,catalogue_entry_anime_presence_not_episode_verified,models/libra-df145bs.glb,generic_placeholder_geometry_not_exact
+Pegasis 105F,Metal,Gingka Hagane,catalogue_entry_anime_presence_not_episode_verified,models/pegasis-105f.glb,generic_placeholder_geometry_not_exact
+Pegasis 145D,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/pegasis-145d.glb,generic_placeholder_geometry_not_exact
+Pisces D125BS,Metal,Ryutaro Fukami,catalogue_entry_anime_presence_not_episode_verified,models/pisces-d125bs.glb,generic_placeholder_geometry_not_exact
+Quetzalcoatl 90WF,Metal,Catl,catalogue_entry_anime_presence_not_episode_verified,models/quetzalcoatl-90wf.glb,generic_placeholder_geometry_not_exact
+Sagittario 145S,Metal,Kenta Yumiya,catalogue_entry_anime_presence_not_episode_verified,models/sagittario-145s.glb,generic_placeholder_geometry_not_exact
+Virgo DF145BS,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/virgo-df145bs.glb,generic_placeholder_geometry_not_exact
+Wolf 105F,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/wolf-105f.glb,generic_placeholder_geometry_not_exact
+Wolf D125B,Metal,Doji,catalogue_entry_anime_presence_not_episode_verified,models/wolf-d125b.glb,generic_placeholder_geometry_not_exact
+Burn Fireblaze 135MS,Metal,Phoenix,catalogue_entry_anime_presence_not_episode_verified,models/burn-fireblaze-135ms.glb,generic_placeholder_geometry_not_exact
+Capricorne 100HF,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/capricorne-100hf.glb,generic_placeholder_geometry_not_exact
+Clay Aries ED145B,Metal,Hyoma,catalogue_entry_anime_presence_not_episode_verified,models/clay-aries-ed145b.glb,generic_placeholder_geometry_not_exact
+Counter Leone D125B,Metal,Gingka Hagane,catalogue_entry_anime_presence_not_episode_verified,models/counter-leone-d125b.glb,generic_placeholder_geometry_not_exact
+Dark Cancer CH120SF,Metal,Tetsuya Watarigani,catalogue_entry_anime_presence_not_episode_verified,models/dark-cancer-ch120sf.glb,generic_placeholder_geometry_not_exact
+Dark Capricorne 105RF,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/dark-capricorne-105rf.glb,generic_placeholder_geometry_not_exact
+Escolpio WD145B,Metal,Busujima,catalogue_entry_anime_presence_not_episode_verified,models/escolpio-wd145b.glb,generic_placeholder_geometry_not_exact
+Flame Aquila 100ES,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/flame-aquila-100es.glb,generic_placeholder_geometry_not_exact
+Gemios DF145FS,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/gemios-df145fs.glb,generic_placeholder_geometry_not_exact
+Mad Cancer CH120FS,Metal,Tetsuya Watarigani,catalogue_entry_anime_presence_not_episode_verified,models/mad-cancer-ch120fs.glb,generic_placeholder_geometry_not_exact
+Rock Orso D125B,Metal,Kumasuke Kumade,catalogue_entry_anime_presence_not_episode_verified,models/rock-orso-d125b.glb,generic_placeholder_geometry_not_exact
+Storm Capricorn M145Q,Metal,Tobio Oike,catalogue_entry_anime_presence_not_episode_verified,models/storm-capricorn-m145q.glb,generic_placeholder_geometry_not_exact
+Storm Pegasis 100RF,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/storm-pegasis-100rf.glb,generic_placeholder_geometry_not_exact
+Storm Ω Pegasis Ω 105RF,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/storm-pegasis-105rf.glb,generic_placeholder_geometry_not_exact
+Wind Aquario 100HF/S,Metal,Hikaru Hasama,catalogue_entry_anime_presence_not_episode_verified,models/wind-aquario-100hf-s.glb,generic_placeholder_geometry_not_exact
+Aries 145D,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/aries-145d.glb,generic_placeholder_geometry_not_exact
+Bakushin Susanow 105F,Metal,Takeru,catalogue_entry_anime_presence_not_episode_verified,models/bakushin-susanow-105f.glb,generic_placeholder_geometry_not_exact
+Burn Cancer 90WD,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/burn-cancer-90wd.glb,generic_placeholder_geometry_not_exact
+Burn Pisces ED145WF,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/burn-pisces-ed145wf.glb,generic_placeholder_geometry_not_exact
+Cyclone Herculeo 105F,Metal,Ian Garcia,catalogue_entry_anime_presence_not_episode_verified,models/cyclone-herculeo-105f.glb,generic_placeholder_geometry_not_exact
+Dark Gasher CH120FS,Metal,Tetsuya Watarigani,catalogue_entry_anime_presence_not_episode_verified,models/dark-gasher-ch120fs.glb,generic_placeholder_geometry_not_exact
+Divine Chimera TR145FB,Metal,Kakeru Tategami,catalogue_entry_anime_presence_not_episode_verified,models/divine-chimera-tr145fb.glb,generic_placeholder_geometry_not_exact
+Earth Wolf 105WD,Metal,—,catalogue_entry_anime_presence_not_episode_verified,models/earth-wolf-105wd.glb,generic_placeholder_geometry_not_exact
+Amaterios Aero Assault,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/amaterios-aero-assault.glb,generic_placeholder_geometry_not_exact
+Deathscyther Armed Blow,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/deathscyther-armed-blow.glb,generic_placeholder_geometry_not_exact
+Deathscyther Spread Massive,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/deathscyther-spread-massive.glb,generic_placeholder_geometry_not_exact
+Deathscyther Wing Fusion,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/deathscyther-wing-fusion.glb,generic_placeholder_geometry_not_exact
+Evil-eye Wing Needle,Burst,Allan Renoir,catalogue_entry_anime_presence_not_episode_verified,models/evil-eye-wing-needle.glb,generic_placeholder_geometry_not_exact
+Kerbeus Heavy Survive,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/kerbeus-heavy-survive.glb,generic_placeholder_geometry_not_exact
+Kerbeus Spread Accel,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/kerbeus-spread-accel.glb,generic_placeholder_geometry_not_exact
+Kerbeus Wing Fusion,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/kerbeus-wing-fusion.glb,generic_placeholder_geometry_not_exact
+Minoboros Oval Quake,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/minoboros-oval-quake.glb,generic_placeholder_geometry_not_exact
+Odin Armed Claw,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/odin-armed-claw.glb,generic_placeholder_geometry_not_exact
+Odin Central Blow,Burst,Orochi Ginba,catalogue_entry_anime_presence_not_episode_verified,models/odin-central-blow.glb,generic_placeholder_geometry_not_exact
+Odin Oval Fusion,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/odin-oval-fusion.glb,generic_placeholder_geometry_not_exact
+Ragnaruk Central Accel,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/ragnaruk-central-accel.glb,generic_placeholder_geometry_not_exact
+Ragnaruk Central Massive,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/ragnaruk-central-massive.glb,generic_placeholder_geometry_not_exact
+Ragnaruk Spread Claw,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/ragnaruk-spread-claw.glb,generic_placeholder_geometry_not_exact
+Ragnaruk Wing Defense,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/ragnaruk-wing-defense.glb,generic_placeholder_geometry_not_exact
+Spriggan Central Accel,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/spriggan-central-accel.glb,generic_placeholder_geometry_not_exact
+Spriggan Heavy Defense,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/spriggan-heavy-defense.glb,generic_placeholder_geometry_not_exact
+Spriggan Spread Blow,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/spriggan-spread-blow.glb,generic_placeholder_geometry_not_exact
+Spriggan Wing Claw,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/spriggan-wing-claw.glb,generic_placeholder_geometry_not_exact
+Trident Heavy Claw,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/trident-heavy-claw.glb,generic_placeholder_geometry_not_exact
+Unicorn Ring Defense,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/unicorn-ring-defense.glb,generic_placeholder_geometry_not_exact
+Valkyrie Central Fusion,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/valkyrie-central-fusion.glb,generic_placeholder_geometry_not_exact
+Valkyrie Oval Needle,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/valkyrie-oval-needle.glb,generic_placeholder_geometry_not_exact
+Valkyrie Spread Survive,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/valkyrie-spread-survive.glb,generic_placeholder_geometry_not_exact
+Wyvern Central Needle,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/wyvern-central-needle.glb,generic_placeholder_geometry_not_exact
+Wyvern Heavy Accel,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/wyvern-heavy-accel.glb,generic_placeholder_geometry_not_exact
+Wyvern Heavy Survive,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/wyvern-heavy-survive.glb,generic_placeholder_geometry_not_exact
+Baldur Bumper Bite,Burst,Night Baron,catalogue_entry_anime_presence_not_episode_verified,models/baldur-bumper-bite.glb,generic_placeholder_geometry_not_exact
+Beast Behemoth Heavy Hold,Burst,Ben Azuki,catalogue_entry_anime_presence_not_episode_verified,models/beast-behemoth-heavy-hold.glb,generic_placeholder_geometry_not_exact
+Chaos Oval Gyro,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/chaos-oval-gyro.glb,generic_placeholder_geometry_not_exact
+Dark Deathscyther Jerk Orbit,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/dark-deathscyther-jerk-orbit.glb,generic_placeholder_geometry_not_exact
+Dark Deathscyther Vertical Gyro,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/dark-deathscyther-vertical-gyro.glb,generic_placeholder_geometry_not_exact
+Draciel Shield Central Press,Burst,Max Tate,catalogue_entry_anime_presence_not_episode_verified,models/draciel-shield-central-press.glb,generic_placeholder_geometry_not_exact
+Dragoon Storm Wing Xtreme,Burst,Tyson Granger,catalogue_entry_anime_presence_not_episode_verified,models/dragoon-storm-wing-xtreme.glb,generic_placeholder_geometry_not_exact
+Dranzer Spiral Spread Trans,Burst,Kai Hiwatari,catalogue_entry_anime_presence_not_episode_verified,models/dranzer-spiral-spread-trans.glb,generic_placeholder_geometry_not_exact
+Driger Slash Heavy Fusion,Burst,Ray Kon,catalogue_entry_anime_presence_not_episode_verified,models/driger-slash-heavy-fusion.glb,generic_placeholder_geometry_not_exact
+Fang Fenrir Boost Jaggy,Burst,Heinrich,catalogue_entry_anime_presence_not_episode_verified,models/fang-fenrir-boost-jaggy.glb,generic_placeholder_geometry_not_exact
+Gigant Gaia Quarter Fusion,Burst,Gabe Brunai,catalogue_entry_anime_presence_not_episode_verified,models/gigant-gaia-quarter-fusion.glb,generic_placeholder_geometry_not_exact
+Holy Horusood Triple Orbit,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/holy-horusood-triple-orbit.glb,generic_placeholder_geometry_not_exact
+Holy Horusood Upper Claw,Burst,Hoji Konda,catalogue_entry_anime_presence_not_episode_verified,models/holy-horusood-upper-claw.glb,generic_placeholder_geometry_not_exact
+Holy Horusood Vertical Jaggy,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/holy-horusood-vertical-jaggy.glb,generic_placeholder_geometry_not_exact
+Hyper Horusood H2 Upper Claw,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/hyper-horusood-h2-upper-claw.glb,generic_placeholder_geometry_not_exact
+Inferno Ifrit Magnum Liner,Burst,Django Del Toro,catalogue_entry_anime_presence_not_episode_verified,models/inferno-ifrit-magnum-liner.glb,generic_placeholder_geometry_not_exact
+Kaiser Kerbeus Down Orbit,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/kaiser-kerbeus-down-orbit.glb,generic_placeholder_geometry_not_exact
+Kaiser Kerbeus Gravity Variable,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/kaiser-kerbeus-gravity-variable.glb,generic_placeholder_geometry_not_exact
+Kaiser Kerbeus Knuckle Revolve,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/kaiser-kerbeus-knuckle-revolve.glb,generic_placeholder_geometry_not_exact
+Kerbeus Central Defense Hasbro,Burst,—,catalogue_entry_anime_presence_not_episode_verified,models/kerbeus-central-defense-hasbro.glb,generic_placeholder_geometry_not_exact
+CobaltDrake 4-60F,X,Khrome Ryugu,catalogue_entry_anime_presence_not_episode_verified,models/cobaltdrake-4-60f.glb,generic_placeholder_geometry_not_exact
+DranDagger 4-60R,X,Jaxon Cross,catalogue_entry_anime_presence_not_episode_verified,models/drandagger-4-60r.glb,generic_placeholder_geometry_not_exact
+DranSword 3-60F,X,Jaxon Cross,catalogue_entry_anime_presence_not_episode_verified,models/dransword-3-60f.glb,generic_placeholder_geometry_not_exact
+DranSword 3-80B,X,—,catalogue_entry_anime_presence_not_episode_verified,models/dransword-3-80b.glb,generic_placeholder_geometry_not_exact
+DranzerSpiral 3-80T,X,—,catalogue_entry_anime_presence_not_episode_verified,models/dranzerspiral-3-80t.glb,generic_placeholder_geometry_not_exact
+HellsChain 5-60HT,X,Robin Kazami,catalogue_entry_anime_presence_not_episode_verified,models/hellschain-5-60ht.glb,generic_placeholder_geometry_not_exact
+HellsScythe 3-80B,X,—,catalogue_entry_anime_presence_not_episode_verified,models/hellsscythe-3-80b.glb,generic_placeholder_geometry_not_exact
+HellsScythe 4-60T,X,Robin Kazami,catalogue_entry_anime_presence_not_episode_verified,models/hellsscythe-4-60t.glb,generic_placeholder_geometry_not_exact
+KnightLance 3-60LF,X,—,catalogue_entry_anime_presence_not_episode_verified,models/knightlance-3-60lf.glb,generic_placeholder_geometry_not_exact
+KnightLance 4-80HN,X,Multi Nana-iro,catalogue_entry_anime_presence_not_episode_verified,models/knightlance-4-80hn.glb,generic_placeholder_geometry_not_exact
+KnightShield 3-80N,X,Multi Nana-iro,catalogue_entry_anime_presence_not_episode_verified,models/knightshield-3-80n.glb,generic_placeholder_geometry_not_exact
+KnightShield 4-80T,X,—,catalogue_entry_anime_presence_not_episode_verified,models/knightshield-4-80t.glb,generic_placeholder_geometry_not_exact
+KnightShield 5-80T,X,—,catalogue_entry_anime_presence_not_episode_verified,models/knightshield-5-80t.glb,generic_placeholder_geometry_not_exact
+LeonClaw 3-80HN,X,—,catalogue_entry_anime_presence_not_episode_verified,models/leonclaw-3-80hn.glb,generic_placeholder_geometry_not_exact
+LeonClaw 5-60P,X,Titus Manju,catalogue_entry_anime_presence_not_episode_verified,models/leonclaw-5-60p.glb,generic_placeholder_geometry_not_exact
+PhoenixFeather 3-60F,X,Blaze Fujiwara,catalogue_entry_anime_presence_not_episode_verified,models/phoenixfeather-3-60f.glb,generic_placeholder_geometry_not_exact
+PhoenixWing 9-60GF,X,Blaze Fujiwara,catalogue_entry_anime_presence_not_episode_verified,models/phoenixwing-9-60gf.glb,generic_placeholder_geometry_not_exact
+RhinoHorn 3-80S,X,Jian Strong,catalogue_entry_anime_presence_not_episode_verified,models/rhinohorn-3-80s.glb,generic_placeholder_geometry_not_exact
+SharkEdge 3-60LF,X,Meiko Myoden,catalogue_entry_anime_presence_not_episode_verified,models/sharkedge-3-60lf.glb,generic_placeholder_geometry_not_exact
+SharkEdge 4-80N,X,—,catalogue_entry_anime_presence_not_episode_verified,models/sharkedge-4-80n.glb,generic_placeholder_geometry_not_exact
+ViperTail 3-80HN,X,—,catalogue_entry_anime_presence_not_episode_verified,models/vipertail-3-80hn.glb,generic_placeholder_geometry_not_exact
+ViperTail 4-60F,X,—,catalogue_entry_anime_presence_not_episode_verified,models/vipertail-4-60f.glb,generic_placeholder_geometry_not_exact
+ViperTail 5-80O,X,Toguro Okunaga,catalogue_entry_anime_presence_not_episode_verified,models/vipertail-5-80o.glb,generic_placeholder_geometry_not_exact
+WizardArrow 3-60T,X,—,catalogue_entry_anime_presence_not_episode_verified,models/wizardarrow-3-60t.glb,generic_placeholder_geometry_not_exact
+WizardArrow 4-60N,X,—,catalogue_entry_anime_presence_not_episode_verified,models/wizardarrow-4-60n.glb,generic_placeholder_geometry_not_exact
+WizardArrow 4-80B,X,Multi Nana-iro,catalogue_entry_anime_presence_not_episode_verified,models/wizardarrow-4-80b.glb,generic_placeholder_geometry_not_exact
+WyvernGale 3-60T,X,—,catalogue_entry_anime_presence_not_episode_verified,models/wyverngale-3-60t.glb,generic_placeholder_geometry_not_exact
+WyvernGale 5-80GB,X,Warden,catalogue_entry_anime_presence_not_episode_verified,models/wyverngale-5-80gb.glb,generic_placeholder_geometry_not_exact
+AeroPegasus 3-70A,X,Omega Shiroboshi,catalogue_entry_anime_presence_not_episode_verified,models/aeropegasus-3-70a.glb,generic_placeholder_geometry_not_exact
+BearScratch 5-60F,X,Black Suit Shadow Pro,catalogue_entry_anime_presence_not_episode_verified,models/bearscratch-5-60f.glb,generic_placeholder_geometry_not_exact
+Bite Croc 3-60LF,X,—,catalogue_entry_anime_presence_not_episode_verified,models/bite-croc-3-60lf.glb,generic_placeholder_geometry_not_exact
+BlackShell 4-60D,X,Ciel Kaminari,catalogue_entry_anime_presence_not_episode_verified,models/blackshell-4-60d.glb,generic_placeholder_geometry_not_exact
+CobaltDragoon 2-60C,X,Khrome Ryugu,catalogue_entry_anime_presence_not_episode_verified,models/cobaltdragoon-2-60c.glb,generic_placeholder_geometry_not_exact
+CrimsonGaruda 4-70TP,X,Karla Konjiki,catalogue_entry_anime_presence_not_episode_verified,models/crimsongaruda-4-70tp.glb,generic_placeholder_geometry_not_exact
+DracielShield 7-60D,X,—,catalogue_entry_anime_presence_not_episode_verified,models/dracielshield-7-60d.glb,generic_placeholder_geometry_not_exact
+DranBuster 1-60A,X,Jaxon Cross,catalogue_entry_anime_presence_not_episode_verified,models/dranbuster-1-60a.glb,generic_placeholder_geometry_not_exact
+DranDagger 2-80GP,X,—,catalogue_entry_anime_presence_not_episode_verified,models/drandagger-2-80gp.glb,generic_placeholder_geometry_not_exact
+DranDagger 4-70P,X,—,catalogue_entry_anime_presence_not_episode_verified,models/drandagger-4-70p.glb,generic_placeholder_geometry_not_exact
+DranSword 4-80DB,X,—,catalogue_entry_anime_presence_not_episode_verified,models/dransword-4-80db.glb,generic_placeholder_geometry_not_exact
+DrigerSlash 4-80P,X,—,catalogue_entry_anime_presence_not_episode_verified,models/drigerslash-4-80p.glb,generic_placeholder_geometry_not_exact
+GhostCircle 0-80GB,X,Reiyu Kuwabara,catalogue_entry_anime_presence_not_episode_verified,models/ghostcircle-0-80gb.glb,generic_placeholder_geometry_not_exact
+HellsHammer 3-70H,X,Robin Kazami,catalogue_entry_anime_presence_not_episode_verified,models/hellshammer-3-70h.glb,generic_placeholder_geometry_not_exact
+ImpactDrake 9-60LR,X,Khrome Ryugu,catalogue_entry_anime_presence_not_episode_verified,models/impactdrake-9-60lr.glb,generic_placeholder_geometry_not_exact
+Knife Shinobi 4-80HN,X,Quinn Manju,catalogue_entry_anime_presence_not_episode_verified,models/knife-shinobi-4-80hn.glb,generic_placeholder_geometry_not_exact
+KnightMail 3-85BS,X,Multi Nana-iro,catalogue_entry_anime_presence_not_episode_verified,models/knightmail-3-85bs.glb,generic_placeholder_geometry_not_exact
+LeonCrest 7-60GN,X,Titus Manju,catalogue_entry_anime_presence_not_episode_verified,models/leoncrest-7-60gn.glb,generic_placeholder_geometry_not_exact
