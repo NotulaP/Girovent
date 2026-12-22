@@ -5,7 +5,7 @@
    Matières : 0 métal, 1 plastique, 2 pastille centrale, 3 creux. */
 const V3D = { f: new Map(), dir: 'modeles_x/', H: .86 }; // H : toupies un peu tassées pour rester à la hauteur des autres
 {
-  const x3 = t => t && !t.crea && X3D.t[t.nom0 || t.nom] || null;
+  const x3 = t => t && t.rar !== 'UR' && X3D.t[t.nom0 || t.nom] || null;
   for (const t of TOPS) { const m = x3(t); if (!m) continue; t.x3 = m; t.dir = m[5] ? -1 : 1; if (t.cat) t.cat = { ...t.cat, col: [m[6], m[6]] }; if (t.forme) t.forme = { ...t.forme, col: m[6] }; }
 
   /* ---------- Chargement ---------- */
@@ -14,7 +14,7 @@ const V3D = { f: new Map(), dir: 'modeles_x/', H: .86 }; // H : toupies un peu t
   // Pièces de la toupie : null si une pièce personnalisée n'a pas de vrai modèle (toupie sculptée par le moteur).
   const recette = t => { const c = t.c || {}; let l = t.x3, a = t.x3, b = t.x3; if (!l && c.roue == null) return null;
     for (const k of ['roue', 'anneau', 'boulon', 'cadre', 'pointe']) { const v = c[k]; if (v == null || v === 'FR-none') continue; const o = typeof v === 'number' ? TOPS[v] : null; if (!o || !o.x3) return null; if (k === 'roue') l = o.x3; else if (k === 'anneau') a = o.x3; else if (k === 'pointe') b = o.x3; }
-    return l && a && b ? { l, a, b, ax: c.axe ?? 1, cm: c.cm != null ? METAUX[c.cm] : null, ca: c.ca != null ? (typeof c.ca === 'string' ? c.ca : TEINTES[c.ca]) : a !== l ? a[6] : null, cb: c.cb != null ? TEINTES[c.cb] : null } : null; };
+    return l && a && b ? { l, a, b, ax: c.axe ?? 1, cm: c.cm != null ? METAUX[c.cm] : l[7] || null, ca: c.ca != null ? (typeof c.ca === 'string' ? c.ca : TEINTES[c.ca]) : a !== l ? a[6] : l[8] || null, cb: c.cb != null ? TEINTES[c.cb] : null } : null; };
   const fichiers = r => [r.l[0], r.l[1] && 'r-' + r.l[1], 'b-' + r.b[2]].filter(Boolean);
   const dispo = t => { const r = recette(t); if (!r) return null; r.d = fichiers(r).map(f => charge(f).d); return r.d.every(Boolean) ? r : null; };
   V3D.prepare = t => { if (t) dispo(t); };
@@ -31,6 +31,8 @@ const V3D = { f: new Map(), dir: 'modeles_x/', H: .86 }; // H : toupies un peu t
   const FAM = [[/Dran(?!z)|Drag|Drake|Bahamut|L-Drago|Luster|Wyvern/, 'dragon'], [/Dranzer|Phoenix|Garuda/, 'phénix'], [/Leon|Leone/, 'lion'], [/Shark|Gill/, 'requin'], [/Viper|Orochi/, 'cobra'], [/Hells|Reaper/, 'bouc'], [/Knight|Helm|Emperor|Fortress/, 'griffon'], [/Wizard|Wand/, 'hibou'], [/Samurai|Warrior|Shinobi|Knife/, 'panthère'], [/Unicorn/, 'licorne'], [/Pegas/, 'cheval ailé'], [/Valkyrie|Perseus|Victory/, 'faucon'], [/Rhino|Tricer|Ridge|Brace/, 'rhinocéros'], [/Croc/, 'crocodile'], [/Tyranno|Brachio|Enlil|Titan/, 'salamandre'], [/Weiss|Driger/, 'tigre'], [/Wolf|Fang/, 'loup'], [/Fox/, 'renard'], [/Cerberus/, 'cerbère'], [/Bear/, 'ours'], [/Shell|Draciel/, 'tortue'], [/Whale/, 'narval'], [/Mammoth/, 'mammouth'], [/Goat/, 'bélier'], [/Bison|Golem/, 'taureau'], [/Bucks/, 'cerf'], [/Hornet/, 'mante'], [/Kraken/, 'kraken'], [/Crab/, 'crabe'], [/Bat|Ghost|Vanish/, 'chauve-souris'], [/Scorpio/, 'scorpion'], [/Medusa|Mirage/, 'basilic'], [/Jaguar/, 'lynx'], [/Kong/, 'gorille'], [/Ptera|Spriggan/, 'corbeau'], [/Horus|Sphinx|Sol|Superion/, 'aigle'], [/Mummy/, 'scarabée'], [/Ragna|Cyclops|Xcalibur|Viking/, 'minotaure'], [/Heaven|Ring|Aegis/, 'phalène']];
   const CR = {}; for (const id in CREA) CR[CREA[id].a] = CREA[id];
   const embl = (t, r) => { const nom = Object.keys(X3D.t).find(n => X3D.t[n] === r.l) || t.nom, f = FAM.find(([e]) => e.test(nom)), q = CR[f ? f[1] : 'aigle']; if (!q) return null; const a = r.cb || r.l[6], h = '#' + rgb(a).map(v => Math.round(Math.min(1, v ** .667 * .6 + .4) * 255).toString(16).padStart(2, '0')).join(''); return { ...q, pal: [a, h, q.pal[2], q.pal[3], q.pal[4]] }; };
+  // UR : éditions spéciales et dorées. L'esprit de l'ulti est la créature de l'emblème.
+  TOPS.filter(t => t.rar === 'UR').forEach((t, i) => { const m = X3D.t[X3D.u[i]]; if (!m) return; t.nom0 = t.nom0 || t.nom; t.nom = X3D.u[i]; t.x3 = m; t.dir = m[5] ? -1 : 1; if (t.cat) t.cat = { ...t.cat, col: [m[6], m[6]] }; t.crea = embl(t, { l: m }); });
   const topMesh0 = topMesh;
   topMesh = (t, ex = 0, only = '') => {
     const r = only === 'cadre' ? null : dispo(t); if (!r) return topMesh0(t, ex, only);
@@ -68,6 +70,7 @@ const V3D = { f: new Map(), dir: 'modeles_x/', H: .86 }; // H : toupies un peu t
   // un fichier est arrivé : on redessine les vignettes qui l'attendaient
   let prevu = false;
   function pret() { if (prevu) return; prevu = true; requestAnimationFrame(() => { prevu = false; const l = [...attente]; attente.clear(); for (const e of l) { if (!e.isConnected || e.width < 2) continue; const ct = e.dataset.ct, id = ct ?? e.dataset.t, p = e.dataset.p, k = p ? p + id : e.dataset.m && TOPS[id] ? built(+id).key ?? id : id; delete thumbs[k]; if (ct) e.dataset.t = ct; const v = thumb(e); if (ct) delete e.dataset.t; e.width = e.height = 200; e.getContext('2d').drawImage(v, 0, 0); } }); }
+  if (typeof SCEL !== 'undefined') setTimeout(() => { for (const k of ['R', 'SSR', 'UR']) V3D.prepare(SCEL[k]); }, 1500); // toupies de l'invocation
   const fighter0 = fighter; fighter = (t, ...a) => { V3D.prepare(t); return fighter0(t, ...a); };
 
   for (const o of meshes.values()) { for (const x of [o.body, o.cap, o.fan]) G.gl.deleteBuffer(x.b); G.gl.deleteTexture(o.tb); G.gl.deleteTexture(o.tf); }

@@ -11,18 +11,17 @@ const TOPS = [];
 REGIONS.forEach((r, ri) => ORDER.forEach(rar => r.tops[rar].forEach(s => {
   const [nom, type, ulti] = s.split('|'); TOPS.push({ id: TOPS.length, nom, type, ulti, rar, ri, dir: (TOPS.length * 7 % 5) < 2 ? -1 : 1 });
 })));
-/* Toupies en jeu : les vraies formes 3D et les UR à créature. Les anciennes, dessinées par le moteur, restent dans TOPS
+/* Toupies en jeu : les vraies formes 3D, UR comprises. Les anciennes, dessinées par le moteur, restent dans TOPS
    pour ne pas décaler les numéros des sauvegardes, mais n'apparaissent plus nulle part. Pour tout remettre : JEU = TOPS. */
 const JEU = TOPS.filter(t => X3D.t[t.nom] || t.rar === 'UR'), enJeu = new Set(JEU.map(t => t.id)), DEPART = TOPS.find(t => t.nom === 'Dran Sword 3-60F');
 const actif = t => { if (!t || enJeu.has(t.id)) return t; const l = JEU.filter(x => x.rar === t.rar); return l[TOPS.filter(x => x.rar === t.rar && !enJeu.has(x.id)).indexOf(t) * 7 % l.length]; };
-const memeStyle = (a, b) => !X3D.t[a.nom0 || a.nom] === !X3D.t[b.nom0 || b.nom] && (a.rar === 'UR') === (b.rar === 'UR');
 // Sauvegarde d'avant le retrait : chaque ancienne toupie devient une vraie de même rareté, au même niveau. L'original est gardé dans S.anc.
 function migre(S) {
   const vieux = Object.keys(S.own).filter(i => !enJeu.has(+i)).sort((a, b) => S.own[b].lv - S.own[a].lv);
   for (const i of vieux) { const o = S.own[i], v = TOPS[i], libre = v && JEU.filter(t => t.rar === v.rar && !S.own[t.id]), n = +i === 0 && !S.own[DEPART.id] ? DEPART : libre && libre.length ? libre.includes(actif(v)) ? actif(v) : libre[+i % libre.length] : null;
     (S.anc = S.anc || {})[i] = o; delete S.own[i]; if (n) S.own[n.id] = { lv: o.lv, xp: o.xp || 0 }; else if (v) S.gems += RAR[v.rar].dup; if (+S.eq === +i) S.eq = n ? n.id : -1; }
   if (!Object.keys(S.own).length) S.own[DEPART.id] = { lv: 1, xp: 0 }; if (!S.own[S.eq]) S.eq = +Object.keys(S.own)[0];
-  for (const i in S.own) { const c = S.own[i].c; if (c) for (const k of ['boulon', 'anneau', 'roue', 'cadre', 'pointe']) if (c[k] != null && !(typeof c[k] === 'number' && enJeu.has(c[k]) && memeStyle(TOPS[i], TOPS[c[k]]))) delete c[k]; }
+  for (const i in S.own) { const c = S.own[i].c; if (c) for (const k of ['boulon', 'anneau', 'roue', 'cadre', 'pointe']) if (c[k] != null && !(typeof c[k] === 'number' && enJeu.has(c[k]))) delete c[k]; }
   for (const i of Object.keys(S.bat || {})) if (!enJeu.has(+i)) { delete S.bat[i]; const t = actif(TOPS[i]); if (t) S.bat[t.id] = 1; }
 }
 // Pièces du Labo : LABP[id] = { k: pièce concernée, type, ...données du pack }
@@ -344,20 +343,20 @@ function scene3(b, dt) {
 const pick = a => a[Math.floor(Math.random() * a.length)];
 function roll(min = 0) { let x = Math.random() * 100, r = 'R'; for (const k of ['UR', 'SSR', 'SR']) { if (x < RAR[k].taux) { r = k; break; } x -= RAR[k].taux; } if (ORDER.indexOf(r) < min) r = min === 2 && Math.random() < .005 ? 'UR' : ORDER[min]; return pick(JEU.filter(t => t.rar === r)); }
 // Toupie lancée pendant l'animation : toujours la même par rareté, pour ne pas dévoiler ce qu'on a tiré.
-// La meilleure rareté tirée décide : R ou SR, la toupie de bois ; SSR et UR, celles-ci.
-const SCEL = { get SSR() { return byName('Inferno Ifrit Magnum Liner'); }, get UR() { return this.u = this.u || { ...byName('Legend Spryzen 7Merge Unite'), crea: null, key: 'lancer-ur' }; } };
+// La meilleure rareté tirée décide : R ou SR, la marron ; SSR, la rouge ; UR, la dorée.
+const SCEL = { get R() { return byName('Mummy Curse') || DEPART; }, get SSR() { return byName('HellsScythe 3-80B') || DEPART; }, get UR() { return this.u = this.u || { ...byName('Dran Buster Gold Plated'), crea: null, key: 'lancer-ur' }; } };
 function summon(n) {
   const cost = n * 100; if (S.gems < cost) return dialog(`<h2>Il manque ${cost - S.gems} gemmes</h2><p>Un duel d’histoire gagné rapporte au moins 100 gemmes.</p><button class="hot" data-x>Compris</button>`);
   S.gems -= cost; const got = []; for (let i = 0; i < n; i++) got.push(roll()); if (n === 10) { if (!got.some(t => t.rar !== 'R')) got[9] = roll(1); S.multi++; if (S.multi % 3 === 0) got.push(roll(2)); }
   const res = got.map(t => { if (S.own[t.id]) { S.gems += RAR[t.rar].dup; return { t, dup: RAR[t.rar].dup }; } S.own[t.id] = { lv: 1, xp: 0 }; return { t }; }); mission('pull', got.length);
   const best = got.reduce((a, b) => ORDER.indexOf(b.rar) > ORDER.indexOf(a.rar) ? b : a), ur = best.rar === 'UR', big = ur || best.rar === 'SSR';
-  const front = ur ? SCEL.UR : big ? SCEL.SSR : BASIC;
+  const front = ur ? SCEL.UR : big ? SCEL.SSR : SCEL.R;
   open(); for (const i of [...HUD, 'band']) $('#' + i).hidden = true; $('#skip').hidden = false; msg('Tire vers toi');
   /* La toupie tombe dans une arène où une rivale tourne déjà, fait le tour, puis la charge :
      R et SR la battent simplement, une SSR l'éjecte, une UR la fait exploser. */
   let T = -1, done = false, touche = false, pose = false, th2 = 0, boum = 0; const calme = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const ri = poseArene(hasardA()), riv = pick(JEU.filter(t => t.rar === (big ? 'SR' : 'R'))), couleur = { R: '#a9cbc8', SR: '#4cc3ff', SSR: '#ffc93c', UR: '#ff4f9a' };
-  const me = fighter(big ? front : { ...BASIC, rar: best.rar }, 1, 0, 215), foe = fighter({ ...riv, rar: 'R' }, 1, 0, 0), b = B = { ptr: {}, t: [me, foe], time: 0, parts: [], nums: [], debris: [], shake: 0, region: ri, drop: 1, on: false, yaw: -Math.PI / 2 }; if (glInit()) b.mesh = arenaMesh(ri); me.spin = 80; foe.spin = 55; me.air = 1.6;
+  const me = fighter(big ? front : { ...front, rar: best.rar }, 1, 0, 215), foe = fighter({ ...riv, rar: 'R' }, 1, 0, 0), b = B = { ptr: {}, t: [me, foe], time: 0, parts: [], nums: [], debris: [], shake: 0, region: ri, drop: 1, on: false, yaw: -Math.PI / 2 }; if (glInit()) b.mesh = arenaMesh(ri); me.spin = 80; foe.spin = 55; me.air = 1.6;
   const finish = () => { if (done) return; done = true; close(); msg(); show(res); }; $('#skip').onclick = finish;
   puller(me.t, () => { T = 0; msg(); snd('vent'); });
   const TL = .75, TOUR = ur ? 3 : big ? 1.9 : 1.6, TH = TL + TOUR + .3, FIN = TH + (ur ? 2.5 : 1.7), SENS = -1, A0 = Math.PI / 2;
@@ -436,7 +435,7 @@ function editor(id) {
   (function f() { if (ED !== me || !h.isConnected) return; requestAnimationFrame(f); n += .016; me.sh += (me.ex - me.sh) * .14; if (Math.abs(me.ex - me.sh) < .02) me.sh = me.ex; c.setTransform(d, 0, 0, d, 0, 0); c.clearRect(0, 0, w, H); const t = built(id); if (glInit()) top3(c, t, w / 2, H * (.5 + me.sh * .06), H * (.43 - me.sh * .15), n * .8, 0, .42, Math.round(me.sh * 10) / 10); else drawTop(c, t, w / 2, H / 2, H * .4, n * .8, 0); })();
 }
 function edDraw() {
-  const c = S.own[ED.id].c, k = ED.tab, own = JEU.filter(t => S.own[t.id] && t.id !== ED.id && memeStyle(t, TOPS[ED.id])), sw = (key, l, n) => `<p><b>${n}</b></p><div class="sw"><button data-do="pick" data-k="${key}" data-v="" aria-pressed="${c[key] == null}">Origine</button>${l.map((h, i) => `<button data-do="pick" data-k="${key}" data-v="${i}" aria-pressed="${c[key] === i}" aria-label="${n} ${i + 1}" style="background:${h}"></button>`).join('')}</div>`;
+  const c = S.own[ED.id].c, k = ED.tab, own = JEU.filter(t => S.own[t.id] && t.id !== ED.id), sw = (key, l, n) => `<p><b>${n}</b></p><div class="sw"><button data-do="pick" data-k="${key}" data-v="" aria-pressed="${c[key] == null}">Origine</button>${l.map((h, i) => `<button data-do="pick" data-k="${key}" data-v="${i}" aria-pressed="${c[key] === i}" aria-label="${n} ${i + 1}" style="background:${h}"></button>`).join('')}</div>`;
   const opt = (v, id, nom, on, rar) => `<button class="card" data-do="pick" data-k="${k}" data-v="${v}" aria-pressed="${on}" style="--c:var(--${rar})"><canvas data-t="${id}" data-p="${k}"></canvas>${nom}</button>`;
   const hex = typeof c.ca === 'string' ? c.ca : '#7d5cff';
   $('#edo').innerHTML = k === 'coul' ? sw('cm', METAUX, 'Métal') + sw('ca', TEINTES, 'Anneau') + `<label class="line">Couleur libre de l’anneau<input type="color" id="edc" value="${hex}" style="width:64px;padding:4px"></label>` + sw('cb', TEINTES, 'Boulon')
@@ -449,7 +448,7 @@ function act(a, b) {
   if (a === 'edit') return editor(+b.dataset.n);
   if (a === 'tab') { ED.tab = b.dataset.k; return edDraw(); }
   if (a === 'ex') { ED.ex = ED.ex ? 0 : 1; b.textContent = ED.ex ? 'Remonter' : 'Démonter'; return; }
-  if (a === 'rnd') { const c = S.own[ED.id].c = {}, l = JEU.filter(t => S.own[t.id] && memeStyle(t, TOPS[ED.id])); for (const k of ['anneau', 'roue', 'pointe']) { const t = pick(l); if (t.id !== ED.id) c[k] = t.id; } c.axe = pick([0, 1, 2]); c.ca = pick(TEINTES.map((_, i) => i)); c.cb = pick(TEINTES.map((_, i) => i)); if (c.axe === 1) delete c.axe; save(); return edDraw(); }
+  if (a === 'rnd') { const c = S.own[ED.id].c = {}, l = JEU.filter(t => S.own[t.id]); for (const k of ['anneau', 'roue', 'pointe']) { const t = pick(l); if (t.id !== ED.id) c[k] = t.id; } c.axe = pick([0, 1, 2]); c.ca = pick(TEINTES.map((_, i) => i)); c.cb = pick(TEINTES.map((_, i) => i)); if (c.axe === 1) delete c.axe; save(); return edDraw(); }
   if (a === 'raz') { S.own[ED.id].c = {}; save(); return edDraw(); }
   if (a === 'pick') { const c = S.own[ED.id].c, k = b.dataset.k, x = $('.opts') ? $('.opts').scrollLeft : 0; if (b.dataset.v === '' || k === 'axe' && b.dataset.v === '1') delete c[k]; else c[k] = LABP[b.dataset.v] ? b.dataset.v : +b.dataset.v; save(); snd('clic'); edDraw(); if ($('.opts')) $('.opts').scrollLeft = x; return; }
   if (a === 'next') storyDuel(S.prog < nDuels ? S.prog : 0); else if (a === 'duel') storyDuel(+b.dataset.n);

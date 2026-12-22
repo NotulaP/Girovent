@@ -2,7 +2,7 @@
 // Géométrie : outsmartchad/beyblade-x-open-3d (321GoShoot Open 3D Initiative), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 // Modifications : faces cachées retirées, maillages allégés, couleurs adaptées au moteur du jeu. Projet non affilié à TAKARA TOMY / Hasbro.
 const X3D = {
-  // nom : [lame, ratchet, bit, [bas, haut, décalage x, décalage z] en mm, rayon en mm, 1 = tourne à gauche, couleur principale]
+  // nom : [lame, ratchet, bit, [bas, haut, décalage x, décalage z] en mm, rayon en mm, 1 = tourne à gauche, couleur principale, métal doré éventuel, plastique doré éventuel]
   t: {
     "Dran Sword 3-60F": ["bx01-dran-sword","3-60","f",[-4.42,4.42,0.0,-0.06],26.04,0,"#1d5fbb"],
     "Dran Dagger 4-60R": ["bx-20-01-drandagger","4-60","r",[-4.44,4.44,0,0],25.66,0,"#3381be"],
@@ -161,10 +161,58 @@ const X3D = {
     "Ridge Triceratops": ["hasbro-g3392-ridge-triceratops","9-80","gn",[-5.19,5.19,0.26,0.4],25.52,0,"#7d8d81"],
     "Glare Cyclops": ["hasbro-g4569-glare-cyclops","7-55","fb",[-5.19,5.19,0.01,-0.45],25.54,0,"#cb3562"],
     "Seize Jaguar": ["hasbro-g4570-seize-jaguar","","hn",[-7.96,7.96,0.11,0.1],25.55,0,"#fffb33"],
-    "Ring Aether": ["hasbro-g4571-ring-aether","0-80","ds",[-5.08,5.08,-0.09,0.25],25.51,0,"#daf450"]
+    "Ring Aether": ["hasbro-g4571-ring-aether","0-80","ds",[-5.08,5.08,-0.09,0.25],25.51,0,"#daf450"],
+    "Aero Pegasus Gold": ["bxh-10-aeropegasus","0-60","t",[-4.49,4.49,-0.15,-0.05],26.6,0,"#7db9e7","#f0b93a"],
+    "Bahamut Blitz BK Special Ver.": ["cx-16-cx-16-bahamutblitzbk-special-ver","2-60","f",[-4.18,4.18,-0.0,0.0],25.78,0,"#19417b"],
+    "Cobalt Dragoon Gold": ["bxg-53-cobaltdragoon","4-55","gn",[-4.48,4.48,-0.19,-0.05],25.34,1,"#2557c6","#f0b93a"],
+    "Dran Brave S Metallic Coat": ["bxg-51-dranbrave-s-metallic-coat","5-80","gb",[-4.43,4.43,-0.16,0.06],27.95,0,"#a18154"],
+    "Phoenix Wing Gold": ["bxg-35-phoenixwing","8-70","a",[-4.33,4.33,0.0,-0.09],25.94,0,"#9d303d","#f0b93a"],
+    "Dran Brave S Special Ver.": ["cx-04-01-cx-04-01-dranbraves-special-ver","0-80","tp",[-4.44,4.44,-0.1,0.01],28.03,0,"#e57456"],
+    "Lightning L-Drago Gold": ["bxg-07-01-lightning-l-drago","2-80","b",[-4.48,4.48,0.0,0.0],25.93,1,"#e17b83","#f0b93a"],
+    "Dran Buster Bronze Plated": ["bxh-00-03-dranbusterbronzeplated","4-70","t",[-4.49,4.49,-0.6,-0.61],25.36,0,"#f1ac69"],
+    "Dragoon Storm Gold": ["bxg-22-dragoonstorm","6-70","p",[-4.5,4.5,-0.1,-0.05],25.99,1,"#eb677a","#f0b93a"],
+    "Dran Buster Gold Plated": ["bxh-00-01-dranbustergoldplated","9-65","a",[-4.48,4.48,-0.35,-0.15],25.56,0,"#f0b93a","#f0b93a","#f0b93a"],
+    "Dranzer Spiral Gold": ["bxg-15-dranzerspiral","1-60","u",[-4.47,4.47,0.04,-0.1],25.34,0,"#924d57","#f0b93a"],
+    "Dran Buster Silver Plated": ["bxh-00-02-dranbustersilverplated","3-70","fb",[-4.53,4.53,-0.9,-0.9],25.43,0,"#989268"],
+    "Storm Pegasis Gold": ["bxg-47-stormpegasis","5-50","n",[-4.44,4.44,-0.04,-0.01],25.48,0,"#0082af","#f0b93a"],
+    "Dran Buster Special Ver.": ["ux-04-01-ux-04-01-dranbuster-special-ver","7-55","gf",[-4.44,4.44,0.15,-0.05],25.41,0,"#285ebc"],
+    "Shark Edge Gold": ["bxg-55-sharkedge","9-80","t",[-4.25,4.25,-0.15,0.0],25.75,0,"#bf642f","#f0b93a"],
+    "Golem Rock Metallic Coat": ["cx-11-02-cx-11-02-golemrock-metallic-coat","1-80","gb",[-4.42,4.42,0.05,-0.2],25.95,0,"#497160"],
+    "Leon Claw Gold": ["bxg-05-leonclaw","3-85","mn",[-4.5,4.5,-0.0,-0.01],26.26,0,"#d0b550","#f0b93a"],
+    "Hells Hammer Metallic Coat": ["ux-10-04-ux-10-04-hellshammer-metallic-coa","5-70","r",[-4.42,4.42,0.01,0.05],26.54,0,"#3088c3"],
+    "Knight Mail Gold": ["bxg-42-knightmail","7-80","gp",[-4.41,4.41,-0.08,-0.11],25.56,0,"#c5cd80","#f0b93a"],
+    "Pegasus Blast A Metallic Coat": ["cx-07-cx-07-pegasusblasta-metallic-coat-gr","0-70","o",[-4.51,4.51,0.0,-0.05],27.11,0,"#dbef58"],
+    "Crimson Garuda Gold": ["bx-38-01-crimsongaruda","2-70","gn",[-4.49,4.49,-0.03,-0.15],25.66,0,"#cf8e92","#f0b93a"],
+    "Perseus Dark B Special Ver.": ["cx-04-02-cx-04-02-perseusdarkb-special-ver","4-60","f",[-4.53,4.53,0.05,-0.05],25.8,0,"#2176fb"],
+    "Ghost Circle Gold": ["bx-50-04-ghostcircle","6-60","p",[-4.59,4.59,0,0],25.55,0,"#fb4433","#f0b93a"],
+    "Phoenix Flare Z Metallic Coat": ["cx-12-cx-12-phoenixflarez-metallic-coat-re","9-60","h",[-4.42,4.42,0,0],26.06,0,"#a3616a"],
+    "Sphinx Cowl Gold": ["bx-27-02-sphinxcowl","1-50","b",[-4.52,4.52,-0.1,-0.14],26.3,0,"#2f394e","#f0b93a"],
+    "Phoenix Rudder Metallic Coat": ["ux-07-01-ux-07-01-phoenixrudder-metallic-c","3-60","hn",[-4.4,4.4,0.02,0.0],25.74,0,"#fa6ed4"],
+    "Shinobi Shadow Gold": ["ux-05-02-ux-05-02-shinobishadow","4-80","db",[-4.5,4.5,-0.15,-0.0],26.47,0,"#54697c","#f0b93a"],
+    "Tyranno Beat Metallic Coat": ["ux-10-02-ux-10-02-tyrannobeat-metallic-coa","6-80","bs",[-4.31,4.31,0.0,0.05],25.65,0,"#b52130"],
+    "Weiss Tiger Gold": ["ux-18-06-ux-18-06-weisstiger","9-70","gf",[-4.53,4.53,0.01,-0.0],25.8,0,"#923a35","#f0b93a"],
+    "Valkyrie Volt S Gunmetal": ["bxg-65-valkyrievoltsgunmetalver","1-70","p",[-4.47,4.47,-0.05,0.0],26.52,0,"#c1062a"],
+    "Whale Wave Gold": ["bxg-56-whalewave","3-80","b",[-4.46,4.46,0.05,0.03],26.99,0,"#bb760d","#f0b93a"],
+    "Wizard Rod Special Ver.": ["ux-04-02-ux-04-02-wizardrod-special-ver","5-60","hn",[-4.49,4.49,-0.15,0.01],25.59,0,"#bca16a"],
+    "Wyvern Gale Gold": ["ux-12-06-ux-12-06-wyverngale","7-60","r",[-4.5,4.5,0,0],25.44,0,"#9f2528","#f0b93a"],
+    "Dran Sword Version 2.0": ["bxg-49-dranswordversion2-0","0-60","tp",[-4.48,4.48,-0.09,0.05],25.98,0,"#0a5695"],
+    "Unicorn Sting Gold": ["bx-35-03-unicornsting","2-60","lo",[-4.46,4.46,-0.05,-0.06],25.66,0,"#d66476","#f0b93a"],
+    "Hells Scythe Special Ver.": ["bxc-02-specialcrossbeyhellsscythe","4-55","d",[-4.5,4.5,-0.14,0.05],25.57,0,"#396891"],
+    "Black Shell Gold": ["bx-35-02-blackshell","5-80","f",[-4.47,4.47,0,-0.15],25.29,0,"#d8b956","#f0b93a"],
+    "Wizard Arrow Version 2.0": ["bx-53-02-arrowwizardversion2-0","8-70","h",[-4.45,4.45,-0.0,0.05],25.3,0,"#a49c3a"],
+    "Scorpio Spear Gold": ["bxg-61-scorpiospear","0-80","db",[-4.42,4.42,-0.04,0.0],26.57,0,"#19827f","#f0b93a"],
+    "Knight Shield Version 2.0": ["bx-53-03-helmknightversion2-0","2-80","bs",[-4.46,4.46,-0.09,-0.0],25.59,0,"#33a949"],
+    "Mammoth Tusk Gold": ["bxg-32-mammothtusk","4-70","lf",[-4.42,4.42,0.0,-0.05],25.49,0,"#de4ab1","#f0b93a"],
+    "Hells Scythe Version 2.0": ["cx-20-04-scytheincendioversion2-0","6-70","ht",[-4.51,4.51,0,0],25.32,0,"#c61928"],
+    "Hells Chain Gold": ["bxg-08-hellschain","9-65","b",[-4.41,4.41,-0.04,-0.2],26.04,0,"#4f6769","#f0b93a"],
+    "Cerberus Reaper Gold": ["bx-50-06-cerberusreaperb","1-60","hn",[-4.49,4.49,0.01,0],26.27,0,"#e6971f","#f0b93a"],
+    "Emperor Might Gold": ["cx-11-01r-emperormighth","3-70","a",[-4.48,4.48,0.0,-0.02],25.47,0,"#997d2a","#f0b93a"],
+    "Viper Tail Gold": ["bx-35-06-vipertail","5-50","lf",[-4.51,4.51,-0.06,-0.01],25.74,0,"#a64f99","#f0b93a"]
   },
   r: {"0-60":[-4.49,4.49,0,0],"0-70":[-4.99,4.99,0,0],"0-80":[-5.49,5.49,0,0],"1-50":[-3.99,3.99,-0.08,2.97],"1-60":[-4.49,4.49,-0.08,2.97],"1-70":[-4.99,4.99,-0.08,2.97],"1-80":[-5.49,5.49,-0.08,2.97],"2-60":[-4.49,4.49,0,0],"2-70":[-4.99,4.99,0,0],"2-80":[-5.49,5.49,0,0],"3-60":[-4.49,4.49,0.21,-1.77],"3-70":[-4.99,4.99,0.21,-1.77],"3-80":[-5.49,5.49,0.21,-1.77],"3-85":[-5.74,5.74,0.21,-1.87],"4-55":[-4.24,4.24,0,0],"4-60":[-4.49,4.49,0,0],"4-70":[-4.99,4.99,0,0],"4-80":[-5.49,5.49,0,0],"5-50":[-3.99,3.99,-0.08,-1.17],"5-60":[-4.49,4.49,-0.08,-1.17],"5-70":[-4.99,4.99,-0.08,-1.17],"5-80":[-5.49,5.49,-0.08,-1.17],"6-60":[-4.49,4.49,0,0],"6-70":[-4.99,4.99,0,0],"6-80":[-5.49,5.49,0,0],"7-55":[-4.24,4.24,0.02,-0.3],"7-60":[-4.49,4.49,0.02,-0.3],"7-80":[-5.49,5.49,0.02,-0.3],"8-70":[-4.99,4.99,0,0],"9-60":[-4.49,4.49,0,-0.31],"9-65":[-4.74,4.74,0,-0.31],"9-70":[-4.99,4.99,0,-0.31],"9-80":[-5.49,5.49,0,-0.31],"m-65":[-4.67,4.67,0.17,-1.05],"m-85":[-5.67,5.67,0.17,-1.05]},
   b: {"a":[-13.1,13.1,0,0,1.08],"b":[-13.1,13.1,0,0,1.08],"bs":[-13.1,13.1,0,0,1.08],"c":[-13.1,13.1,0,0,1.08],"d":[-13.23,13.23,0,0,1.22],"db":[-13.1,13.1,0,0,1.0],"ds":[-13.1,13.1,0,0,1.0],"e":[-13.1,13.1,0,0,-2.14],"f":[-13.1,13.1,0,0,1.08],"fb":[-13.1,13.1,0,0,1.08],"g":[-13.1,13.1,0,0,1.08],"gb":[-13.1,13.1,0,0,1.08],"gf":[-13.1,13.1,0,0,1.08],"gn":[-13.1,13.1,0,0,1.08],"gp":[-13.1,13.1,0,0,1.08],"gr":[-13.1,13.1,0,0,1.08],"gu":[-13.1,13.1,0,0,1.08],"h":[-13.1,13.1,0,0,1.08],"hn":[-13.9,13.9,0,0,1.88],"ht":[-13.9,13.9,0,0,1.88],"i":[-13.1,13.1,0.36,0,1.0],"k":[-13.1,13.1,0.36,0,1.0],"l":[-13.15,13.15,0,0,1.13],"lf":[-12.5,12.5,0,0,0.48],"lo":[-12.5,12.5,0,0,0.48],"lr":[-12.5,12.5,0.36,0,0.4],"m":[-13.1,13.1,0,0,1.08],"mn":[-13.1,13.1,0,0,1.08],"mt":[-13.1,13.1,0,0,1.08],"n":[-13.1,13.1,0,0,1.08],"nr":[-12.5,12.5,0,0,0.48],"o":[-13.1,13.1,0,0,1.08],"p":[-13.1,13.1,0,0,1.08],"q":[-13.09,13.09,0,0,1.07],"r":[-13.1,13.1,0,0,1.08],"s":[-13.1,13.1,0,0,1.08],"t":[-13.1,13.1,0,0,1.08],"tk":[-13.1,13.1,0.36,0,1.0],"tp":[-13.1,13.1,0.36,0,1.0],"u":[-13.1,13.1,0,0,1.08],"un":[-12.1,12.1,0,0,0.08],"v":[-13.1,13.1,0,0,1.08],"w":[-13.1,13.1,0,0,1.08],"wb":[-13.1,13.1,0,0,1.08],"y":[-13.15,13.15,0.65,0,1.05],"z":[-13.1,13.1,0,0,1.08]}, // le dernier nombre : hauteur de l'épaulement
+  // les UR, dans l'ordre des UR du jeu
+  u: ["Aero Pegasus Gold","Bahamut Blitz BK Special Ver.","Cobalt Dragoon Gold","Dran Brave S Metallic Coat","Phoenix Wing Gold","Dran Brave S Special Ver.","Lightning L-Drago Gold","Dran Buster Bronze Plated","Dragoon Storm Gold","Dran Buster Gold Plated","Dranzer Spiral Gold","Dran Buster Silver Plated","Storm Pegasis Gold","Dran Buster Special Ver.","Shark Edge Gold","Golem Rock Metallic Coat","Leon Claw Gold","Hells Hammer Metallic Coat","Knight Mail Gold","Pegasus Blast A Metallic Coat","Crimson Garuda Gold","Perseus Dark B Special Ver.","Ghost Circle Gold","Phoenix Flare Z Metallic Coat","Sphinx Cowl Gold","Phoenix Rudder Metallic Coat","Shinobi Shadow Gold","Tyranno Beat Metallic Coat","Weiss Tiger Gold","Valkyrie Volt S Gunmetal","Whale Wave Gold","Wizard Rod Special Ver.","Wyvern Gale Gold","Dran Sword Version 2.0","Unicorn Sting Gold","Hells Scythe Special Ver.","Black Shell Gold","Wizard Arrow Version 2.0","Scorpio Spear Gold","Knight Shield Version 2.0","Mammoth Tusk Gold","Hells Scythe Version 2.0","Hells Chain Gold","Cerberus Reaper Gold","Emperor Might Gold","Viper Tail Gold"],
   // nouvelles toupies : [nom, rareté, type, ulti, couleur]. Pour en ajouter : à la fin et en UR, pour ne pas décaler les sauvegardes.
   n: [
     ["Sphinx Cowl","R","D","Rempart d’acier","#8d723f"],

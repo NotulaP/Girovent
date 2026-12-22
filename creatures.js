@@ -139,8 +139,8 @@ function reliefCrea(q, g, y0, R) {
 /* Esprit : la créature surgit au-dessus de la toupie au début de l'ulti. */
 const ESPRIT = {};
 function imageCrea(q) {
-  if (ESPRIT[q.a]) return ESPRIT[q.a]; const e = mk(360), c = e.getContext('2d'), K = coulCrea(q); c.translate(180, 180); c.scale(138, 138); c.lineJoin = 'round'; const tr = p => { c.beginPath(); for (const v of p) c.lineTo(v[0], v[1]); c.closePath(); };
-  c.shadowColor = q.pal[4]; c.shadowBlur = 26; for (const l of q.couches) { tr(l.p); c.fillStyle = K[l.c]; c.fill(); } c.shadowBlur = 0; for (const l of q.couches) { tr(l.p); c.fillStyle = l.c === 4 ? '#ffffff' : l.c === 2 ? shade(q.pal[2], .05) : K[l.c]; c.fill(); c.lineWidth = .016; c.strokeStyle = l.c === 4 ? q.pal[4] : q.pal[4] + '99'; c.stroke(); } return ESPRIT[q.a] = e;
+  const cle = q.a + q.pal; if (ESPRIT[cle]) return ESPRIT[cle]; const e = mk(360), c = e.getContext('2d'), K = coulCrea(q); c.translate(180, 180); c.scale(138, 138); c.lineJoin = 'round'; const tr = p => { c.beginPath(); for (const v of p) c.lineTo(v[0], v[1]); c.closePath(); };
+  c.shadowColor = q.pal[4]; c.shadowBlur = 26; for (const l of q.couches) { tr(l.p); c.fillStyle = K[l.c]; c.fill(); } c.shadowBlur = 0; for (const l of q.couches) { tr(l.p); c.fillStyle = l.c === 4 ? '#ffffff' : l.c === 2 ? shade(q.pal[2], .05) : K[l.c]; c.fill(); c.lineWidth = .016; c.strokeStyle = l.c === 4 ? q.pal[4] : q.pal[4] + '99'; c.stroke(); } return ESPRIT[cle] = e;
 }
 function dessinEsprit(c, a, pj, k) {
   const q = a.t.crea, t = a.fx0 - a.fx; if (!q || t > 1.25) return; const im = imageCrea(q), u = clamp(t / .28, 0, 1), f = clamp((1.25 - t) / .45, 0, 1), [x, y] = pj(a.x, a.y, 30 + u * 60), R = (150 + 150 * (1 - (1 - u) ** 3) + t * 26) * k; c.save(); c.globalCompositeOperation = 'lighter'; const g = c.createRadialGradient(x, y - R * .4, 0, x, y - R * .4, R * 1.2); g.addColorStop(0, q.pal[4] + '88'); g.addColorStop(1, q.pal[4] + '00'); c.globalAlpha = f * u * .7; c.fillStyle = g; c.fillRect(x - R * 1.3, y - R * 1.7, R * 2.6, R * 2.6);

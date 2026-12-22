@@ -19,7 +19,7 @@ En local, ouvre simplement `index.html` : pas de serveur ni d'installation. Inte
 | `lab.js` | Pièces du pack 3D Lab |
 | `game.js` | Combat, invocations, atelier, écrans |
 | `gl3.js` | Moteur 3D (WebGL, sans bibliothèque) |
-| `x3d.js` | 158 toupies Beyblade X : lame, ratchet, bit, et les 88 nouvelles |
+| `x3d.js` | 204 toupies Beyblade X : lame, ratchet, bit, les 88 nouvelles et les 46 UR |
 | `vraies3d.js` | Chargement et assemblage des vrais modèles 3D |
 | `modeles_x/` | Modèles allégés (`.bin`) et vignettes (`v/`) |
 
