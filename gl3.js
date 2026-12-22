@@ -1,7 +1,7 @@
 'use strict';
 /* Petit moteur WebGL de Girovent : modèles de toupies, arène, rendu vers le canvas 2D.
    Sommet = position 3, normale 3, couleur 3, métal 1. Une toupie a un rayon de 1, la pointe en y = 0. */
-let G = null, glDead = 0;
+let G = null, glDead = 0, FIN = 216; // FIN : finesse des toupies (facettes par tour)
 const meshes = new Map();
 const M4 = {
   mul(a, b) { const o = new Float32Array(16); for (let c = 0; c < 4; c++) for (let r = 0; r < 4; r++) o[c * 4 + r] = a[r] * b[c * 4] + a[4 + r] * b[c * 4 + 1] + a[8 + r] * b[c * 4 + 2] + a[12 + r] * b[c * 4 + 3]; return o; },
@@ -11,15 +11,16 @@ const M4 = {
   put(p, up, ang, s) { const y = V3.n(up), x0 = V3.n(V3.x(y, [0, 0, 1])), z0 = V3.x(x0, y), c = Math.cos(ang), n = Math.sin(ang), x = [0, 1, 2].map(i => x0[i] * c + z0[i] * n), z = [0, 1, 2].map(i => z0[i] * c - x0[i] * n); return new Float32Array([x[0] * s, x[1] * s, x[2] * s, 0, y[0] * s, y[1] * s, y[2] * s, 0, z[0] * s, z[1] * s, z[2] * s, 0, p[0], p[1], p[2], 1]); }
 };
 const V3 = { x: (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], d: (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], n: a => { const l = Math.hypot(...a) || 1; return [a[0] / l, a[1] / l, a[2] / l]; } };
-const VS = `attribute vec3 p,n,c;attribute float m;uniform mat4 vp,mo;uniform float uvk;varying vec3 P,N,C;varying float K;varying vec2 U;
-void main(){vec4 w=mo*vec4(p,1.);P=w.xyz;N=mat3(mo)*n;C=c;K=m;U=p.xz*uvk+.5;gl_Position=vp*w;}`;
-const FS = `precision highp float;varying vec3 P,N,C;varying float K;varying vec2 U;uniform vec3 eye;uniform sampler2D tx;uniform float tex,al,glow;
+const VS = `attribute vec3 p,n,c;attribute float m;uniform mat4 vp,mo;uniform float uvk;varying vec3 P,N,C,O;varying float K;varying vec2 U;
+void main(){O=p;vec4 w=mo*vec4(p,1.);P=w.xyz;N=mat3(mo)*n;C=c;K=m;U=p.xz*uvk+.5;gl_Position=vp*w;}`;
+const FS = `precision highp float;varying vec3 P,N,C,O;varying float K;varying vec2 U;uniform vec3 eye;uniform sampler2D tx;uniform float tex,al,glow;
 vec3 env(vec3 d){float h=d.y*.5+.5;vec3 c=mix(vec3(.03,.07,.09),vec3(.62,.78,.8),smoothstep(.35,1.,h));
 c+=vec3(1.3,1.22,1.05)*smoothstep(.72,.8,dot(d,normalize(vec3(-.45,.75,.35))));c+=vec3(.5,.6,.65)*smoothstep(.1,.02,abs(d.x-.35))*step(0.,d.y);c+=vec3(.9,.35,.2)*smoothstep(.8,1.,dot(d,normalize(vec3(.8,.15,-.5))));return c;}
 void main(){vec4 t=tex>.5?texture2D(tx,U):vec4(1.);if(tex>1.5){float a=t.a*al;gl_FragColor=vec4(t.rgb*al,a);return;}
-vec3 V=normalize(eye-P),n=normalize(N);if(dot(n,V)<0.)n=-n;vec3 b=C*t.rgb,L=normalize(vec3(-.45,.8,.4));
+vec3 V=normalize(eye-P),n=normalize(N);if(dot(n,V)<0.)n=-n;float pr=1.-smoothstep(12.,40.,distance(eye,P));float ra=length(O.xz);if(pr>0.&&tex<.5){vec3 rd=normalize(vec3(O.x,0.,O.z)+1e-4);n=normalize(n+rd*(sin(ra*330.)*.035+sin(ra*121.)*.03)*K*pr*abs(n.y));}
+vec3 b=C*t.rgb,L=normalize(vec3(-.45,.8,.4));
 float d=max(dot(n,L),0.),f=pow(1.-max(dot(n,V),0.),4.);vec3 r=env(reflect(-V,n));
-vec3 met=b*(r*1.15+.16+.25*d),pla=b*(.34+.78*d)+r*(.07+.4*f)+pow(max(dot(n,normalize(L+V)),0.),50.)*.5;
+vec3 met=b*(r*1.15+.14+.25*d)+pow(max(dot(n,normalize(L+V)),0.),140.)*.6,pla=b*(.34+.78*d)+r*(.07+.4*f)+pow(max(dot(n,normalize(L+V)),0.),90.)*.8;
 if(tex>.5)pla=b*(.55+.6*d)+r*.05;vec3 o=mix(pla,met,K)+b*glow;gl_FragColor=vec4(o*al,al);}`;
 function glInit() {
   if (G || glDead > 2) return G;
@@ -41,72 +42,59 @@ function builder() {
   const tri = (a, b, c, col, m) => { const n = V3.n(V3.x([b[0] - a[0], b[1] - a[1], b[2] - a[2]], [c[0] - a[0], c[1] - a[1], c[2] - a[2]])); for (const p of [a, b, c]) v.push(p[0], p[1], p[2], n[0], n[1], n[2], col[0], col[1], col[2], m); };
   const quad = (a, b, c, d, col, m) => { tri(a, b, c, col, m); tri(a, c, d, col, m); };
   // surface tournante dont chaque anneau a son rayon f(angle) et sa hauteur
-  const rings = (N, rs, col, m, ox = 0, oz = 0) => { for (let j = 0; j < rs.length - 1; j++) for (let i = 0; i < N; i++) { const a = i / N * Math.PI * 2, b = (i + 1) / N * Math.PI * 2, P = (r, t) => { const q = typeof r[0] === 'function' ? r[0](t) : r[0]; return [ox + Math.cos(t) * q, r[1], oz + Math.sin(t) * q]; }; quad(P(rs[j], a), P(rs[j + 1], a), P(rs[j + 1], b), P(rs[j], b), rs[j][2] || col, m); } };
+  const rings = (N, rs, col, m, ox = 0, oz = 0) => {
+    const J = rs.length, pt = [], fn = []; for (let j = 0; j < J; j++) { const l = []; for (let i = 0; i < N; i++) { const a = i / N * Math.PI * 2, q = typeof rs[j][0] === 'function' ? rs[j][0](a) : rs[j][0]; l.push([ox + Math.cos(a) * q, rs[j][1], oz + Math.sin(a) * q]); } pt.push(l); }
+    for (let j = 0; j < J - 1; j++) { const l = []; for (let i = 0; i < N; i++) { const k = (i + 1) % N, a = pt[j][i], b = pt[j + 1][k], c = pt[j + 1][i], d = pt[j][k]; l.push(V3.n(V3.x([b[0] - a[0], b[1] - a[1], b[2] - a[2]], [c[0] - d[0], c[1] - d[1], c[2] - d[2]]))); } fn.push(l); }
+    const nor = (j, i, dj, di) => { const f = fn[j][i]; let x = f[0], y = f[1], z = f[2]; for (const [a, b] of [[dj, 0], [0, di], [dj, di]]) { const g = fn[j + a] && fn[j + a][(i + b + N) % N]; if (g && f[0] * g[0] + f[1] * g[1] + f[2] * g[2] > .8) { x += g[0]; y += g[1]; z += g[2]; } } const l = Math.hypot(x, y, z) || 1; return [x / l, y / l, z / l]; };
+    for (let j = 0; j < J - 1; j++) { const C = rs[j][2] || col, M = rs[j][3] ?? m; for (let i = 0; i < N; i++) { const k = (i + 1) % N, q = [[pt[j][i], nor(j, i, -1, -1)], [pt[j + 1][i], nor(j, i, 1, -1)], [pt[j + 1][k], nor(j, i, 1, 1)], [pt[j][k], nor(j, i, -1, 1)]]; for (const w of [0, 1, 2, 0, 2, 3]) { const [p, n] = q[w]; v.push(p[0], p[1], p[2], n[0], n[1], n[2], C[0], C[1], C[2], M); } } } };
   return { v, tri, quad, rings };
 }
 function upload(v) { const gl = G.gl, b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(v), gl.STATIC_DRAW); return { b, n: v.length / 10 }; }
 function texture(c) { const gl = G.gl, t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, c); for (const [k, x] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, x); return t; }
 // ex : écartement des pièces (0 = montée, 1 = démontée) ; only : une seule pièce, pour les vignettes.
 function topMesh(t, ex = 0, only = '') {
-  const key = (t.key ?? t.id) + '|' + ex + '|' + only;
+  const key = (t.key ?? t.id) + '|' + ex + '|' + only + '|' + FIN;
   if (meshes.has(key)) { const m = meshes.get(key); meshes.delete(key); meshes.set(key, m); return m; }
   if (meshes.size > 9) { const [k, o] = meshes.entries().next().value; for (const x of [o.body, o.cap, o.fan]) G.gl.deleteBuffer(x.b); G.gl.deleteTexture(o.tb); G.gl.deleteTexture(o.tf); meshes.delete(k); }
-  const s = sprite(t), ro = part(t, 'roue'), an = part(t, 'anneau'), bo = part(t, 'boulon'), po = part(t, 'pointe'), h = [-.07, 0, .12][(t.c && t.c.axe) ?? 1], TA = Math.PI * 2, g = builder(), N = 120;
+  const s = sprite(t), ro = part(t, 'roue'), an = part(t, 'anneau'), bo = part(t, 'boulon'), po = part(t, 'pointe'), h = [-.07, 0, .12][(t.c && t.c.axe) ?? 1], TA = Math.PI * 2, g = builder(), N = FIN;
   const put1 = (n, dy, fn) => { if (only && only !== n) return; const i0 = g.v.length; fn(); for (let i = i0; i < g.v.length; i += 10) g.v[i + 1] += dy; };
-  const steel = l => l === 3 ? '#ffd873' : l === 2 ? '#e8eef2' : l ? '#c3ced6' : '#a3adb4', metal = rgb(ro.metal || (ro.wood ? '#a87643' : steel(ro.lvl))), dark = rgb(ro.wood ? '#6b4526' : '#4a555c'), mm = ro.wood ? 0 : 1;
+  const steel = l => l === 3 ? '#ffd873' : l === 2 ? '#e8eef2' : l ? '#c3ced6' : '#a3adb4', mh = ro.metal || (ro.wood ? '#a87643' : steel(ro.lvl)), metal = rgb(mh), creux = rgb(shade(mh, -.62)), dark = rgb(ro.wood ? '#6b4526' : '#4a555c'), noir = rgb('#12181e'), mm = ro.wood ? 0 : 1;
   const w1 = k => a => k * ro.f1(a / TA * ro.n1), w2 = k => a => k * an.f2((a - .5) / TA * an.n2 * (an.lvl > 1 ? 2 : 1)), w3 = k => a => k * an.f3((a - 1.1) / TA * an.n1);
-  put1('pointe', -.62 * ex, () => { g.rings(24, { A: [[0, 0], [.17, 0], [.2, .1], [.13, .2]], D: [[0, 0], [.09, .02], [.15, .09], [.15, .16], [.1, .22]], E: [[0, 0], [.03, .03], [.13, .2]], Q: [[0, 0], [.05, 0], [.11, .1], [.21, .12], [.13, .2]] }[po.type], rgb(po.C), 0); g.rings(24, [[.13, .2], [0, .21]], rgb(po.C), 0); });
-  put1('axe', -.34 * ex, () => g.rings(24, [[0, .2], [.13, .2], [.17, .22], [.17, .3 + h], [.26, .32 + h], [.26, .42 + h], [0, .42 + h]], dark, mm));
-  put1('roue', h, () => g.rings(N, [[.26, .42], [w1(.8), .4], [w1(.97), .47], [w1(1), .52], [w1(1), .62], [w1(.93), .7], [w1(.84), .72], [w1(.8), .67], [w1(.7), .67], [.5, .7], [.26, .7], [.26, .42]], metal, mm));
-  const fr = labOf(t, 'cadre'); if (fr && fr.kind !== 'none') { const q = OUT[fam(fr.id) % 7], n = 4 + fam(fr.id) % 5, w = k => a => k * (fr.scale || 1) * (.9 + .1 * q(a / TA * n)); put1('cadre', h + .2 * ex, () => g.rings(N, [[.78, .5], [w(1.02), .48], [w(1.06), .52], [w(1.06), .59], [w(1.02), .63], [.78, .64], [.78, .5]], rgb(fr.color || '#e2a84a'), .85)); }
-  put1('anneau', h + .42 * ex, () => {
-    g.rings(N, [[.36, .68], [w2(.8), .68], [w2(.81), .8], [w2(.75), .86], [w2(.6), .88], [w2(.56), .83], [.36, .83], [.36, .68]], rgb(shade(an.A, .08)), an.wood ? 0 : an.lvl > 1 ? .45 : .12);
-    if (an.lvl) g.rings(N, [[w3(.6), .82], [w3(.6), .9], [w3(.54), .95], [.36, .95]], rgb(shade(an.C, .1)), an.lvl > 2 ? .7 : .25);
-    if (an.lab) for (let k = 0; k < an.n2; k++) { // ailerons coniques du pack
-      const a = (k + .375) / an.n2 * TA + .5, c = Math.cos(a), d = Math.sin(a), P = (r, y, o) => [c * r - d * o, y, d * r + c * o], tipP = P(1.02, .84, 0), col = rgb(an.C); for (let j = 0; j < 5; j++) { const u = j / 5 * TA, v = (j + 1) / 5 * TA; g.tri(P(.66, .87 + Math.sin(u) * .09, Math.cos(u) * .1), P(.66, .87 + Math.sin(v) * .09, Math.cos(v) * .1), tipP, col, .55); } }
-    for (let k = 0; k < (an.lab ? 0 : an.n2 * 2); k++) { const a = k / (an.n2 * 2) * TA + .3, q = an.lvl ? .69 : .62; g.rings(6, [[.055 + an.lvl * .008, .8], [.055 + an.lvl * .008, .89], [.03, .94], [0, .945]], rgb(an.lvl > 1 ? shade(an.C, .4) : '#d5dde0'), an.lvl > 1 ? .3 : an.wood ? 0 : 1, Math.cos(a) * q, Math.sin(a) * q); }
-    if (an.lvl > 1) for (let k = 0; k < an.n1; k++) { const a = (k + .8) / an.n1 * TA, c = Math.cos(a), d = Math.sin(a), p = (r, y, o) => [c * r - d * o, y, d * r + c * o], col = rgb(an.lvl > 2 ? '#fff0c0' : an.C); // ailettes des SSR et UR
-      g.tri(p(.62, .84, -.07), p(.94, .72, 0), p(.66, 1.0, 0), col, .85); g.tri(p(.62, .84, .07), p(.66, 1.0, 0), p(.94, .72, 0), col, .85); g.tri(p(.62, .84, -.07), p(.66, 1.0, 0), p(.62, .84, .07), col, .85); } });
-  put1('boulon', h + .85 * ex, () => g.rings(bo.lvl > 2 ? 48 : 6, [[0, .8], [.42, .8], [.42, 1], [.38, 1.05], [.33, 1.05], [.32, 1.02]], bo.wood ? rgb('#6b4526') : rgb(bo.lvl === 3 ? '#ffd873' : '#dfe6ea'), bo.wood ? 0 : 1));
-  const cap = builder(), cy = h + .85 * ex; if (!only || only === 'boulon') cap.rings(36, [[.325, 1.025 + cy], [0, 1.045 + cy]], [1, 1, 1], 0); const fan = builder(); if (!only && !ex) fan.rings(40, [[1, .74 + h], [.42, .9 + h]], [1, 1, 1], 0);
-  const m = { body: upload(g.v), cap: upload(cap.v), fan: upload(fan.v), tb: texture(s.base), tf: texture(s.blur) }; meshes.set(key, m); return m;
+  // petite pièce ronde bombée, et ailette effilée balayée vers l'arrière
+  const rivet = (r, y, a, q, col, m) => g.rings(14, [[q, y], [q, y + q * .45], [q * .72, y + q * .8], [0, y + q * .95]], col, m, Math.cos(a) * r, Math.sin(a) * r);
+  const ailette = (a, r0, r1, bal, y0, y1, ht, larg, col, m) => { let pr = null; for (let i = 0; i <= 9; i++) { const u = i / 9, r = r0 + (r1 - r0) * u, q = a + bal * u * u, e = larg * (1 - u) ** .7 + .002, y = y0 + (y1 - y0) * u, c = Math.cos(q), d = Math.sin(q), P = (o, z) => [c * r - d * o, z, d * r + c * o], s3 = [P(-e, y), P(-e * .25, y + ht * (1 - u * .85)), P(e * .25, y + ht * (1 - u * .85)), P(e, y)]; if (pr) for (let k = 0; k < 3; k++) g.quad(pr[k], s3[k], s3[k + 1], pr[k + 1], col, m); pr = s3; } };
+  put1('pointe', -.62 * ex, () => { const c2 = rgb(shade(po.C, -.35)); g.rings(48, { A: [[0, 0], [.13, 0], [.155, .012], [.165, .05], [.15, .075], [.13, .08, c2], [.13, .1, c2], [.145, .105], [.125, .2]], D: [[0, 0], [.05, .008], [.095, .035], [.115, .075], [.115, .1], [.1, .115, c2], [.1, .135, c2], [.12, .145], [.1, .21]], E: [[0, 0], [.016, .012], [.032, .05], [.06, .085], [.07, .09, c2], [.07, .11, c2], [.095, .125], [.12, .2]], Q: [[0, 0], [.035, 0], [.05, .014], [.075, .07], [.15, .085], [.16, .1], [.145, .115, c2], [.12, .125, c2], [.12, .2]] }[po.type], rgb(po.C), .1); g.rings(24, [[.13, .2], [0, .21]], c2, 0); });
+  put1('axe', -.34 * ex, () => { g.rings(48, [[0, .2], [.12, .2], [.135, .212], [.135, .235, noir], [.125, .24, noir], [.125, .255, noir], [.15, .262], [.155, .29 + h], [.215, .32 + h], [.225, .335 + h], [.225, .36 + h, noir], [.21, .365 + h, noir], [.21, .38 + h, noir], [.24, .387 + h], [.24, .43 + h], [0, .43 + h]], dark, mm); });
+  put1('roue', h, () => { g.rings(N, [[.26, .45], [w1(.6), .44], [w1(.8), .445], [w1(.94), .475], [w1(.985), .498], [w1(1), .525], [w1(1), .56], [w1(.985), .582], [w1(.95), .598, creux], [w1(.94), .588, creux], [w1(.925), .588, creux], [w1(.915), .604], [w1(.87), .614], [w1(.845), .612, creux], [w1(.838), .598, creux], [w1(.815), .598, creux], [w1(.808), .616], [w1(.7), .63], [.5, .64], [.26, .64], [.26, .45]], metal, mm);
+    for (let k = 0; k < ro.n1 * 2; k++) { const a = (k + .5) / (ro.n1 * 2) * TA; rivet(w1(.892)(a), .604, a, .016, ro.lvl === 3 ? rgb('#fff3cf') : creux, 1); } });
+  const fr = labOf(t, 'cadre'); if (fr && fr.kind !== 'none') { const q = OUT[fam(fr.id) % 7], n = 4 + fam(fr.id) % 5, w = k => a => k * (fr.scale || 1) * (.9 + .1 * q(a / TA * n)), fc = rgb(fr.color || '#e2a84a'); put1('cadre', h + .2 * ex, () => g.rings(N, [[.8, .5], [w(1.01), .49], [w(1.045), .505], [w(1.05), .525], [w(1.05), .55], [w(1.04), .568], [w(1.01), .575, noir], [w(1), .565, noir], [w(.985), .575], [.8, .585], [.8, .5]], fc, .85)); }
+  put1('anneau', h + .42 * ex, () => { const Ac = rgb(shade(an.A, .06)), Af = rgb(shade(an.A, -.5)), Cc = rgb(shade(an.C, .1)), ma = an.wood ? 0 : an.lvl > 1 ? .4 : .14;
+    g.rings(N, [[.36, .635], [w2(.78), .635], [w2(.805), .648], [w2(.815), .672], [w2(.812), .7], [w2(.795), .722], [w2(.765), .735], [w2(.745), .737, Cc, .5], [w2(.728), .737, Cc, .5], [w2(.715), .737, Af], [w2(.708), .728, Af], [w2(.69), .728, Af], [w2(.683), .74], [w2(.6), .762], [w2(.585), .76, Af], [w2(.575), .75, Af], [w2(.55), .75], [.36, .755], [.36, .635]], Ac, ma);
+    if (an.lvl) g.rings(N, [[w3(.6), .745], [w3(.605), .775], [w3(.595), .795], [w3(.57), .806], [w3(.545), .808, Ac], [w3(.535), .8, Ac], [w3(.52), .8, Ac], [w3(.51), .812], [w3(.47), .826], [.36, .83]], Cc, an.lvl > 2 ? .75 : .3);
+    const nb = an.n2 * 2; for (let k = 0; k < nb; k++) { const a = k / nb * TA + .3, r = w2(.645)(a); rivet(r, .742, a, .024, rgb(an.wood ? '#d8c2a0' : '#dfe7ea'), an.wood ? 0 : 1); for (const e of [-.07, .07]) rivet(w2(.645)(a + e), .744, a + e, .011, Cc, .5); }
+    if (an.lab) for (let k = 0; k < an.n2; k++) { const a = (k + .375) / an.n2 * TA + .5; ailette(a, .6, 1.02, .16, .76, .69, .085, .075, Cc, .55); ailette(a + .1, .6, .93, .16, .758, .7, .05, .035, rgb('#f2f6f8'), .9); }
+    if (an.lvl > 1) for (let k = 0; k < an.n1; k++) { const a = (k + .8) / an.n1 * TA; ailette(a, .5, .97, .34, .79, .67, .1, .06, rgb(an.lvl > 2 ? '#fff0c0' : an.C), .85); ailette(a + .13, .52, .86, .34, .785, .7, .06, .03, rgb(shade(an.C, .45)), .85); if (an.lvl > 2) ailette(a - .13, .52, .9, .34, .785, .68, .07, .035, rgb('#ffd873'), 1); } });
+  put1('boulon', h + .85 * ex, () => { const bc = bo.wood ? rgb('#6b4526') : rgb(bo.lvl === 3 ? '#ffd873' : '#dfe6ea'), bs = bo.wood ? rgb('#4a2f19') : rgb(shade(bo.B, -.25)), nb = bo.lvl > 2 ? 96 : bo.lvl > 1 ? 8 : 6, mb = bo.wood ? 0 : 1; g.rings(nb, [[0, .75], [.4, .75], [.41, .765], [.41, .815], [.4, .83], [.385, .835, bs, .2], [.38, .845, bs, .2], [.38, .87, bs, .2], [.372, .878], [.365, .915], [.35, .928], [.325, .93]], bc, mb); g.rings(64, [[.335, .925], [.33, .938], [.315, .938], [.31, .925]], bc, mb); });
+  const cap = builder(), cy = h + .85 * ex; if (!only || only === 'boulon') cap.rings(48, [[.312, .925 + cy], [.2, .938 + cy], [0, .943 + cy]], [1, 1, 1], 0); const fan = builder(); if (!only && !ex) fan.rings(64, [[1, .66 + h], [.42, .8 + h]], [1, 1, 1], 0);
+  const m = { body: upload(g.v), cap: upload(cap.v), fan: upload(fan.v), tb: texture(embleme(bo)), tf: texture(s.blur) }; meshes.set(key, m); return m;
+}
+// Emblème du boulon en haute définition.
+function embleme(bo) {
+  const e = document.createElement('canvas'); e.width = e.height = 256; const c = e.getContext('2d'); c.translate(128, 128); const g = c.createRadialGradient(-36, -44, 6, 0, 0, 128); g.addColorStop(0, shade(bo.B, .35)); g.addColorStop(.55, shade(bo.B, -.05)); g.addColorStop(1, shade(bo.B, -.55)); c.fillStyle = g; c.fillRect(-128, -128, 256, 256);
+  let k = bo.wood ? '#e8c795' : bo.lvl === 3 ? '#ffe9a6' : bo.C; if (!bo.wood && Math.abs(lum(bo.B) - lum(k)) < 60) k = lum(bo.B) > 130 ? '#12262b' : '#ffffff';
+  c.strokeStyle = k; c.globalAlpha = .55; c.lineWidth = 2; for (const r of [112, 104]) { c.beginPath(); c.arc(0, 0, r, 0, TAU); c.stroke(); } for (let i = 0; i < 48; i++) { const a = i / 48 * TAU, q = i % 4 ? 97 : 90; c.beginPath(); c.moveTo(Math.cos(a) * 104, Math.sin(a) * 104); c.lineTo(Math.cos(a) * q, Math.sin(a) * q); c.stroke(); } c.globalAlpha = 1; c.save(); c.scale(1, 1); c.shadowColor = '#0008'; c.shadowBlur = 6; c.shadowOffsetY = 3; glyph(c, bo.glyph, 62); c.restore(); return e;
 }
 /* ---------- Rendu ---------- */
 function begin(w, h, vp, eye) { const { gl, u, cv } = G; if (cv.width < w || cv.height < h) { cv.width = Math.max(w, cv.width); cv.height = Math.max(h, cv.height); } gl.viewport(0, cv.height - h, w, h); gl.scissor(0, cv.height - h, w, h); gl.clearColor(0, 0, 0, 0); gl.depthMask(true); gl.clear(16640); gl.uniformMatrix4fv(u.vp, false, vp); gl.uniform3fv(u.eye, eye); }
 function put(mesh, mo, tex = null, mode = 0, al = 1, uvk = 1, glow = 0) { const { gl, u, a } = G; gl.bindBuffer(gl.ARRAY_BUFFER, mesh.b); [3, 3, 3, 1].forEach((n, i) => gl.vertexAttribPointer(a[i], n, gl.FLOAT, false, 40, [0, 12, 24, 36][i])); if (tex) gl.bindTexture(gl.TEXTURE_2D, tex); gl.uniformMatrix4fv(u.mo, false, mo); gl.uniform1f(u.tex, mode); gl.uniform1f(u.al, al); gl.uniform1f(u.uvk, uvk); gl.uniform1f(u.glow, glow); if (al < 1 || mode > 1) { gl.enable(gl.BLEND); gl.depthMask(false); } else { gl.disable(gl.BLEND); gl.depthMask(true); } gl.drawArrays(gl.TRIANGLES, 0, mesh.n); }
-function putTop(t, mo, spin, glow = 0, ex = 0, only = '') { const m = topMesh(t, ex, only), K = 120 / 256, bl = clamp((spin - 10) / 60, 0, .72); put(m.body, mo, null, 0, 1, 1, glow); if (m.cap.n) put(m.cap, mo, m.tb, 1, 1, K); if (bl && m.fan.n) put(m.fan, mo, m.tf, 2, bl, K); }
+function putTop(t, mo, spin, glow = 0, ex = 0, only = '') { const m = topMesh(t, ex, only), K = 120 / 256, bl = clamp((spin - 10) / 60, 0, .72); put(m.body, mo, null, 0, 1, 1, glow); if (m.cap.n) put(m.cap, mo, m.tb, 1, 1, 1.45); if (bl && m.fan.n) put(m.fan, mo, m.tf, 2, bl, K); }
 // Une toupie seule, dessinée dans un canvas 2D. tilt = sinus de la hauteur de caméra.
 function top3(c, t, x, y, r, ang, spin, tilt, ex = 0, only = '') {
   const k = 1.5 + ex * .6, px = Math.min(1400, Math.ceil(r * 2 * k * Math.min(2, devicePixelRatio || 1))), D = 6.5, e = Math.asin(Math.min(.995, tilt)), eye = [0, .5 + Math.sin(e) * D, Math.cos(e) * D];
-  begin(px, px, M4.mul(M4.persp(2 * Math.atan(k / D), 1, 2, 12), M4.look(eye, [0, .5, 0])), eye); const [yc, z] = only ? { boulon: [.93, 1.9], anneau: [.82, 1.15], roue: [.56, 1], cadre: [.56, 1], axe: [.34, 2.6], pointe: [.11, 3.8] }[only] : [.5, 1]; putTop(t, M4.put([0, .5 - yc * z, 0], [0, 1, 0], ang, z), spin, 0, ex, only);
+  begin(px, px, M4.mul(M4.persp(2 * Math.atan(k / D), 1, 2, 12), M4.look(eye, [0, .5, 0])), eye); const [yc, z] = only ? { boulon: [.85, 1.9], anneau: [.72, 1.15], roue: [.54, 1], cadre: [.54, 1], axe: [.32, 2.8], pointe: [.11, 4.2] }[only] : [.5, 1]; putTop(t, M4.put([0, .5 - yc * z, 0], [0, 1, 0], ang, z), spin, 0, ex, only);
   c.drawImage(G.cv, 0, 0, px, px, x - r * k, y - r * k, r * 2 * k, r * 2 * k);
 }
 const bowl = r => 62 * Math.min(1, r / 302) ** 2;
-// Teinte néon d'une région, tirée de la couleur de son sol.
-const TON = {};
-function neon(ri) {
-  if (TON[ri]) return TON[ri]; const n = parseInt(REGIONS[ri].sol[0].slice(1), 16), r = n >> 16, g = n >> 8 & 255, b = n & 255, M = Math.max(r, g, b), m = Math.min(r, g, b), d = M - m || 1; let h = M === r ? (g - b) / d : M === g ? 2 + (b - r) / d : 4 + (r - g) / d; h = (h * 60 + 360) % 360;
-  const hex = (H, s, l) => { const a = s * Math.min(l, 1 - l), f = k => { k = (k + H / 30) % 12; return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)))).toString(16).padStart(2, '0'); }; return '#' + f(0) + f(8) + f(4); }, h2 = h > 170 && h < 260 ? 318 : 205;
-  return TON[ri] = { a: hex(h, 1, .6), b: hex(h2, 1, .6), sol: hex(h, .55, .15), fond: hex(h, .6, .06), mur: hex(h, .3, .2) };
-}
-function arenaMesh(ri) {
-  const T = neon(ri), g = builder(), fl = builder(), ne = builder(), dk = builder(), N = 180, A = rgb(T.a), B2 = rgb(T.b), mur = rgb(T.mur), noir = rgb('#0b1118'), acier = rgb('#5d6b7c'), hot = rgb('#ff3d6e'), rs = []; for (let i = 0; i <= 12; i++) rs.push([302 * i / 12, bowl(302 * i / 12)]); fl.rings(96, rs, [1, 1, 1], 0);
-  const P = (r, h, t) => [Math.cos(t) * r, h, Math.sin(t) * r], isG = t => GATES.some(q => Math.abs(Math.atan2(Math.sin(t - q), Math.cos(t - q))) < GW);
-  const anneau = (o, i, n, prof, col, m) => { const t = i / n * TAU, u = (i + 1) / n * TAU; for (let j = 0; j < prof.length - 1; j++) { const p = prof[j], q = prof[j + 1]; o.quad(P(p[0], p[1], t), P(q[0], q[1], t), P(q[0], q[1], u), P(p[0], p[1], u), col(j), m); } };
-  // bord : panneaux sombres séparés par des joints, deux lignes de néon
-  for (let i = 0; i < N; i++) { const o = isG((i + .5) / N * TAU), h = o ? 63 : 92, joint = i % 6 === 0;
-    anneau(g, i, N, [[302, 62], [306, h - 8], [314, h], [326, h], [332, h - 3], [352, h - 22], [360, -60]], j => o ? noir : joint ? noir : j === 2 || j === 1 ? acier : j < 1 ? noir : mur, joint ? .2 : .55);
-    if (!o) { anneau(ne, i, N, [[303.5, 70], [304.5, 75]], () => A, 0); if (!joint) anneau(ne, i, N, [[318, h + .8], [322, h + .8]], () => A, 0); if (i % 6 > 1) anneau(ne, i, N, [[341, h - 9], [347, h - 15]], () => B2, 0); } else anneau(ne, i, N, [[300, 63.5], [303, 63.5]], () => hot, 0); }
-  // sorties : montants fins à arête lumineuse
-  for (const q of GATES) for (const s of [-1, 1]) { const t = q + s * GW, e = .013, R0 = 300, R1 = 350, H = 122, a = t - e, z = t + e, bas = [P(R0, 40, a), P(R1, 40, a), P(R1, 40, z), P(R0, 40, z)], ht = [P(R0 + 14, H, a), P(R1, H - 18, a), P(R1, H - 18, z), P(R0 + 14, H, z)]; g.quad(...ht, acier, .7); for (let i = 0; i < 4; i++) g.quad(bas[i], bas[(i + 1) % 4], ht[(i + 1) % 4], ht[i], noir, .6); const f = .005; ne.quad(P(R0 - 1, 62, t - f), P(R0 - 1, 62, t + f), P(R0 + 13, H + 1, t + f), P(R0 + 13, H + 1, t - f), hot, 0); ne.quad(P(R0 + 14, H + 1, t - f), P(R0 + 14, H + 1, t + f), P(R1, H - 17, t + f), P(R1, H - 17, t - f), hot, 0); }
-  // autour : plateforme, lignes au sol et tours aux arêtes de néon
-  const nuit = rgb(T.fond); dk.rings(72, [[360, -60], [1000, -60], [1010, -130], [2300, -130]], nuit, .1); ne.rings(96, [[470, -58], [474, -58]], A, 0); ne.rings(96, [[700, -58], [708, -58]], B2, 0); ne.rings(96, [[992, -58], [1000, -58]], A, 0);
-  for (let i = 0; i < 24; i++) { const t = (i + .5) / 24 * TAU, f = i % 2 ? .0022 : .004; ne.quad(P(480, -58, t - f), P(690, -58, t - f * .7), P(690, -58, t + f * .7), P(480, -58, t + f), i % 2 ? A : B2, 0); }
-  for (let i = 0; i < 26; i++) { const t = i / 26 * TAU + .06, R = 1080 + (i * 7 % 4) * 130, h = 120 + (i * 37 % 6) * 85, w = 46 + (i * 5 % 3) * 16, c = Math.cos(t), n = Math.sin(t), at = (x, y, z) => [c * (R + z) - n * x, y, n * (R + z) + c * x], bs = [at(-w, -130, -w), at(w, -130, -w), at(w, -130, w), at(-w, -130, w)], ht = [at(-w * .8, h, -w * .8), at(w * .8, h - 40, -w * .8), at(w * .8, h - 40, w * .8), at(-w * .8, h, w * .8)]; for (let k = 0; k < 4; k++) dk.quad(bs[k], bs[(k + 1) % 4], ht[(k + 1) % 4], ht[k], mur, .3); dk.quad(...ht, noir, .3);
-    const col = i % 3 ? A : B2; ne.quad(at(-w * .8, h, -w * .82), at(w * .8, h - 40, -w * .82), at(w * .8, h - 46, -w * .82), at(-w * .8, h - 6, -w * .82), col, 0); for (let k = 0; k < 3; k++) { const y = -60 + k * (h + 40) / 3.4; ne.quad(at(-w * .5, y, -w - 1), at(w * (.1 + (i + k) % 3 * .2), y, -w - 1), at(w * (.1 + (i + k) % 3 * .2), y + 6, -w - 1), at(-w * .5, y + 6, -w - 1), col, 0); } }
-  const sh = document.createElement('canvas'); sh.width = sh.height = 64; const c = sh.getContext('2d'), gr = c.createRadialGradient(32, 32, 6, 32, 32, 32); gr.addColorStop(0, 'rgba(0,0,0,.75)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = gr; c.fillRect(0, 0, 64, 64); const sd = builder(); sd.rings(20, [[.5, 0], [0, 0]], [1, 1, 1], 0);
-  return { deco: upload(dk.v), rim: upload(g.v), neon: upload(ne.v), fl: upload(fl.v), tf: texture(floor(ri, 2)), sd: upload(sd.v), ts: texture(sh), G };
-}
 function freeArena(m) { if (m && m.G === G) { const gl = G.gl; for (const k of ['rim', 'fl', 'sd', 'deco', 'neon']) gl.deleteBuffer(m[k].b); gl.deleteTexture(m.tf); gl.deleteTexture(m.ts); } }
 // Rend l'arène et les toupies ; renvoie la projection (x, y, hauteur) -> pixels de l'écran.
 function arena3(c, b, drop) {
@@ -126,10 +114,10 @@ function arena3(c, b, drop) {
     for (const a of b.t) { const r = Math.hypot(a.x, a.y); if (r > 304) continue; const z = TR * (2.9 + up * 2); put(b.mesh.sd, M4.put([a.x + 7 + up * 60, bowl(r) + 2, a.y - 5], [-a.x * .0013, 1, -a.y * .0013], 0, z), b.mesh.ts, 2, .85 * (1 - up * .6), 1); }
     for (const a of b.t) {
       const r = Math.hypot(a.x, a.y), wob = a.spin < 24 ? (24 - a.spin) / 24 : 0, q = a.ang * .3, L = wob * .42 + .03, v = .00042; const y = bowl(r) + (up + Math.max(0, a.air)) * 420;
-      putTop(a.t, M4.put([a.x, y + 1, a.y], [-a.x * .0013 + a.vx * v + Math.cos(q) * L, 1, -a.y * .0013 + a.vy * v + Math.sin(q) * L], a.ang, TR + 6), a.spin, a.fx > 0 ? .35 : a.atkT > 0 ? .15 : 0);
+      putTop(a.t, M4.put([a.x, y + 1, a.y], [-a.x * .0013 + a.vx * v + Math.cos(q) * L, 1, -a.y * .0013 + a.vy * v + Math.sin(q) * L], a.ang, TR + 5), a.spin, a.fx > 0 ? .35 : a.atkT > 0 ? .15 : 0);
     }
   }
-  for (const d of b.debris || []) putTop(d.t, M4.put([d.x, d.z, d.y], d.up, d.ang, TR + 6), 0, .35, 0, d.k);
+  for (const d of b.debris || []) putTop(d.t, M4.put([d.x, d.z, d.y], d.up, d.ang, TR + 5), 0, .35, 0, d.k);
   c.drawImage(G.cv, 0, 0, w, h, 0, 0, W, H);
   // halo des néons : l'image réduite puis étirée, en addition
   const s1 = arena3.s1 = arena3.s1 || document.createElement('canvas'), s2 = arena3.s2 = arena3.s2 || document.createElement('canvas'), a1 = Math.ceil(W / 5), b1 = Math.ceil(H / 5), a2 = Math.ceil(W / 14), b2 = Math.ceil(H / 14); if (s1.width !== a1 || s1.height !== b1) { s1.width = a1; s1.height = b1; s2.width = a2; s2.height = b2; }

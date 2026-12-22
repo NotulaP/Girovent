@@ -74,7 +74,7 @@ function drawPuller(dt, flip) {
 /* ---------- Jauge de timing : 3 touches avant de tirer ---------- */
 let D = null; const ZONE = [.34, .26, .19];
 function dial(t, cb) { D = { t, cb, n: 0, sum: 0, k: Math.random() * 6, pos: 0, z: Math.random() - .5, left: 5, fl: 0 }; }
-function dialTap() { if (!D) return; const e = Math.abs(D.pos - D.z), w = ZONE[D.n], q = e < w * .4 ? 1 : e < w ? .65 : 0; D.sum += q; msg(q === 1 ? 'Parfait' : q ? 'Bien' : 'Raté', q === 1 ? '#ffd35c' : q ? '#eaf6fa' : '#ff6a45'); if (q) snd(q === 1 ? 'parfait' : 'bon'); D.fl = q; D.n++; D.left = 5; D.z = (Math.random() - .5) * 1.3; if (D.n === 3) { const c = D.cb, v = D.sum / 3; D = null; c(v); } }
+function dialTap() { if (!D) return; const e = Math.abs(D.pos - D.z), w = ZONE[D.n], q = e < w * .4 ? 1 : e < w ? .65 : 0; D.sum += q; msg(q === 1 ? 'Parfait' : q ? 'Bien' : 'Raté', q === 1 ? '#ffd35c' : q ? '#eaf6fa' : '#ff6a45'); if (q) snd(q === 1 ? 'parfait' : 'bon'); if (q === 1 && !(B && B.two)) mission('parf'); D.fl = q; D.n++; D.left = 5; D.z = (Math.random() - .5) * 1.3; if (D.n === 3) { const c = D.cb, v = D.sum / 3; D = null; c(v); } }
 function drawDial(dt, flip) {
   if (!D) return; D.left -= dt; if (D.left <= 0) return dialTap(); D.k += dt * (2.5 + D.n * .8); D.pos = Math.sin(D.k); D.fl = Math.max(0, D.fl - dt * 2.5);
   const c = cx, L = Math.min(W * .8, 460) / 2, y = H * (LAND ? .87 : .82), X = v => v / 1.08 * L; c.save(); if (flip) { c.translate(W, H); c.rotate(Math.PI); } c.translate(W / 2, y); c.lineCap = 'butt';
@@ -83,5 +83,5 @@ function drawDial(dt, flip) {
   zone(1, '#6fe9ff', .22, 9); c.shadowColor = '#ffd35c'; c.shadowBlur = 14; zone(.4, '#ffd35c', .95, 9); c.shadowBlur = 0;
   const x = X(D.pos); c.globalAlpha = 1; c.fillStyle = '#fff'; c.shadowColor = '#6fe9ff'; c.shadowBlur = 12; c.fillRect(x - 1, -20, 2, 40); c.beginPath(); c.moveTo(x, -17); c.lineTo(x + 6, -26); c.lineTo(x - 6, -26); c.fill(); c.shadowBlur = 0;
   for (let i = 0; i < 3; i++) { c.save(); c.translate(-L + 8 + i * 20, -30); c.rotate(Math.PI / 4); c.globalAlpha = i < D.n ? 1 : .6; c.strokeStyle = '#9fdcec'; c.lineWidth = 1.2; c.strokeRect(-4, -4, 8, 8); if (i < D.n) { c.fillStyle = '#ffd35c'; c.fillRect(-4, -4, 8, 8); } c.restore(); }
-  c.globalAlpha = .85; c.fillStyle = '#eaf6fa'; c.textAlign = 'center'; c.font = '400 14px "Chakra Petch",sans-serif'; c.fillText('Touche dans la zone dorée', 0, 34, W - 24); c.restore();
+  c.globalAlpha = .85; c.fillStyle = '#eaf6fa'; c.textAlign = 'center'; c.font = '400 14px "Chakra Petch",sans-serif'; c.fillText('Touche dans la zone dorée', 0, 34, W - 24); if (B && !flip) { c.globalAlpha = .75; c.font = '400 13px "Chakra Petch",sans-serif'; if (LAND) { c.textAlign = 'left'; c.fillText(AREN.nom, 28 - W / 2, 16, W / 2 - L - 36); c.fillText(AREN.info, 28 - W / 2, 34, W / 2 - L - 36); } else c.fillText(AREN.nom + ' · ' + AREN.info, 0, 54, W - 24); } c.restore();
 }
