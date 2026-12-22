@@ -38,19 +38,26 @@ const SR = 44100, SONS = {};
   SONS.clic = () => un(.08, .16, o => { mode(o, 0, 620, .4, .012, .001); coup(o, 0, 260, 160, .3, .015); });
 }
 let AC, BUS; const TAMP = {}, dernier = {};
-const prep = k => { if (!TAMP[k]) TAMP[k] = SONS[k]().map(a => { const b = new AudioBuffer({ length: a.length, sampleRate: SR }); b.copyToChannel(a, 0); return b; }); return TAMP[k]; };
-function ac() {
+const BRUT = {}, brut = k => BRUT[k] = BRUT[k] || SONS[k](), prep = k => { const c = TAMP[k]; if (c && c.ac === AC) return c; const l = brut(k).map(a => { const b = AC.createBuffer(1, a.length, SR); b.getChannelData(0).set(a); return b; }); l.ac = AC; return TAMP[k] = l; };
+let SORTIE, essais = 0;
+function ac(e) {
   try {
-    if (!AC) { AC = new (window.AudioContext || webkitAudioContext)(); const c = AC.createDynamicsCompressor(), lp = AC.createBiquadFilter(), rv = AC.createConvolver(), w = AC.createGain(), n = Math.floor(AC.sampleRate * .7), ir = AC.createBuffer(2, n, AC.sampleRate);
-      for (let ch = 0; ch < 2; ch++) { const a = ir.getChannelData(ch); let l = 0; for (let i = 0; i < n; i++) { l += ((Math.random() * 2 - 1) - l) * .35; a[i] = l * Math.exp(-i / n * 6); } } // écho court d'arène
-      rv.buffer = ir; w.gain.value = .22; lp.type = 'lowpass'; lp.frequency.value = 11000; lp.Q.value = .5; c.threshold.value = -16; c.ratio.value = 5; BUS = AC.createGain(); BUS.gain.value = .85; BUS.connect(lp); lp.connect(c); lp.connect(rv).connect(w).connect(c); c.connect(AC.destination); }
-    if (AC.state !== 'running') AC.resume();
-  } catch (e) {}
+    // iPhone : joue même quand le bouton silencieux est activé (comme une appli de musique)
+    try { if (navigator.audioSession && navigator.audioSession.type !== 'playback') navigator.audioSession.type = 'playback'; } catch (x) {}
+    // un contexte fermé, ou qui refuse de repartir après plusieurs gestes, est remplacé
+    if (AC && (AC.state === 'closed' || AC.state !== 'running' && essais > 5)) { if (AC.state !== 'closed') AC.close().catch(() => {}); AC = BUS = null; essais = 0; for (const k in dernier) delete dernier[k]; }
+    if (!AC) {
+      AC = new (window.AudioContext || window.webkitAudioContext)(); const c = SORTIE = AC.createDynamicsCompressor(), lp = AC.createBiquadFilter(); c.threshold.value = -16; c.ratio.value = 5; c.connect(AC.destination); lp.type = 'lowpass'; lp.frequency.value = Math.min(11000, AC.sampleRate * .45); lp.Q.value = .5; lp.connect(c); BUS = AC.createGain(); BUS.gain.value = .85; BUS.connect(lp);
+      try { const rv = AC.createConvolver(), w = AC.createGain(), n = Math.floor(AC.sampleRate * .7), ir = AC.createBuffer(2, n, AC.sampleRate); for (let ch = 0; ch < 2; ch++) { const a = ir.getChannelData(ch); let l = 0; for (let i = 0; i < n; i++) { l += ((Math.random() * 2 - 1) - l) * .35; a[i] = l * Math.exp(-i / n * 6); } } rv.buffer = ir; w.gain.value = .22; lp.connect(rv); rv.connect(w); w.connect(c); } catch (x) {} // écho court d'arène, facultatif
+    }
+    if (AC.state !== 'running') { if (e && e.type !== 'pointerdown') essais++; const p = AC.resume(); if (p && p.catch) p.catch(() => {}); } else essais = 0;
+  } catch (x) { console.warn('Son indisponible', x); }
 }
-addEventListener('pointerdown', ac);
+for (const k of ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown']) addEventListener(k, ac, { capture: true, passive: true });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && AC && AC.state !== 'running') { const p = AC.resume(); if (p && p.catch) p.catch(() => {}); } });
 // Prépare les sons petit à petit après l'affichage, pour ne rien figer pendant un duel.
-setTimeout(function go(l = Object.keys(SONS)) { try { if (l.length) { prep(l.shift()); setTimeout(go, 30, l); } } catch (e) {} }, 600);
+setTimeout(function go(l = Object.keys(SONS)) { try { if (l.length) { brut(l.shift()); setTimeout(go, 30, l); } } catch (e) {} }, 600);
 function snd(k, p = 1) {
   if (!AC || !BUS || !S.son || !SONS[k]) return; const t = AC.currentTime; if (t - (dernier[k] ?? -1) < .06) return; dernier[k] = t;
-  const l = prep(k), s = AC.createBufferSource(), g = AC.createGain(); s.buffer = l[Math.floor(Math.random() * l.length)]; s.playbackRate.value = l.length > 1 ? .95 + Math.random() * .1 : 1; g.gain.value = Math.min(1.3, p); s.connect(g).connect(BUS); s.start(); return () => { try { g.gain.setTargetAtTime(0, AC.currentTime, .03); s.stop(AC.currentTime + .2); } catch (e) {} };
+  const l = prep(k), s = AC.createBufferSource(), g = AC.createGain(); s.buffer = l[Math.floor(Math.random() * l.length)]; s.loop = k === 'meule'; s.playbackRate.value = l.length > 1 ? .95 + Math.random() * .1 : 1; g.gain.value = Math.min(1.3, p); s.connect(g).connect(BUS); s.start(); return () => { try { g.gain.setTargetAtTime(0, AC.currentTime, .03); s.stop(AC.currentTime + .2); } catch (e) {} };
 }

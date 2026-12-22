@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Girovent</title>
-<meta name="claude:search" content="Girovent, jeu mobile de toupies de combat en français. On réussit trois timings et on tire un cordon pour lancer sa toupie, puis on attaque, on esquive, on déclenche son ulti et on gagne des duels de tapotage dans une arène 3D en paysage jusqu'à vider la barre de vie adverse. Invocations avec raretés, 442 toupies en 3D à collectionner et à personnaliser pièce par pièce, histoire en 155 duels, combats libres, tour sans fin, coupes, missions, succès et récompenses, duel à deux sur le même écran ou par code. Style futuriste sombre, traits fins bleu néon et orange, dix arènes néon, lanceur 3D en gros plan.">
+<meta name="claude:search" content="Girovent, jeu mobile de toupies de combat en français. On réussit trois timings et on tire un cordon pour lancer sa toupie, puis on attaque, on esquive, on déclenche son ulti et on gagne des duels de tapotage dans une arène 3D en paysage jusqu'à vider la barre de vie adverse. Invocations avec raretés, 442 toupies en 3D à collectionner et à personnaliser pièce par pièce, histoire en 155 duels, combats libres, tour sans fin, coupes, missions, succès et récompenses, duel à deux sur le même écran ou par code. Style futuriste sombre, traits fins bleu néon et orange, dix arènes néon, dix-sept ultis, lanceur 3D en gros plan.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#050b18;--deep:#040814;--ln:#2a9dff80;--ink:#eaf6fa;--dim:#8fb4d6;--cy:#2fc6ff;--hot:#ff5a2e;--or:#ffd35c;--R:#a9bcc6;--SR:#5cc8ff;--SSR:#ffd35c;--UR:#ff5fa8;--cut:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);--co:linear-gradient(135deg,var(--k,var(--ln)) 8.1px,transparent 8.7px),linear-gradient(-45deg,var(--k,var(--ln)) 8.1px,transparent 8.7px)}
-*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+*{touch-action:manipulation;box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;margin:0;overflow:hidden;background:var(--bg)}
 body{color:var(--ink);font:400 15px/1.5 "Chakra Petch",system-ui,sans-serif;user-select:none;-webkit-user-select:none}
 h1,h2,h3,.t{font-weight:300;line-height:1.12;margin:0}h2,.ti{font-size:27px}h1,h2,.ti,#bar .t{text-shadow:0 0 16px #1f9dffcc,0 0 4px #2fc6ff80}h3,.t2{font-size:19px;font-weight:400}b{font-weight:500}
@@ -61,12 +61,20 @@ summary{display:flex;justify-content:space-between;gap:10px;align-items:center;m
 select{font:400 16px "Chakra Petch",system-ui,sans-serif;width:100%;min-height:46px;color:var(--ink);background:#071a36;border:1px solid var(--ln);border-radius:0;padding:8px}.cp{grid-template-columns:1fr auto}
 .cal{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.cal div{border:1px solid var(--ln);padding:5px 2px;text-align:center;font-size:13px;line-height:1.3;min-height:66px}.cal small{display:block;color:var(--dim)}.cal b{display:block}.cal .fait{opacity:.35}.cal .ok{border-color:var(--hot);background:#ff5a2e2e}.cal .g::before{margin-right:5px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.ret{width:46px;min-height:42px;padding:0;display:grid;place-items:center;flex:none}.ret svg{width:22px;height:22px;fill:none;stroke:var(--cy);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}#bar .ret{margin:-2px 0}#bar .t{margin-right:auto}#dret{position:fixed;left:16px;top:8px;z-index:2}#dlg{padding-top:62px}
+#over,#over *{touch-action:none;-webkit-touch-callout:none}
+#alerte{position:fixed;left:12px;right:12px;top:60px;z-index:9;background:#3a0d12;border-color:#ff5a2e;font-size:14px;text-align:left}
 </style></head><body>
-<div id="app"><header id="bar"><span class="t">Girovent</span><span id="gems">0</span></header><main id="view"></main>
+<div id="app"><header id="bar"><button id="ret" class="ret" aria-label="Retour" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button><span class="t">Girovent</span><span id="gems">0</span></header><main id="view"></main>
 <nav id="nav"><button data-v="home">Accueil</button><button data-v="story">Histoire</button><button data-v="fights">Combats</button><button data-v="summon">Invoquer</button><button data-v="tops">Toupies</button></nav></div>
 <div id="over" hidden><canvas id="cv"></canvas>
 <div class="hud" id="h0"><b></b><u><i></i></u><small></small></div><div class="hud" id="h1"><b></b><u><i></i></u><small></small></div>
 <button class="ult" id="u1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 5 13h6l-1 9 9-12h-6z"/></svg><span>Ulti</span></button><button class="ult atk" id="a1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 17 7M13 4h7v7M4 14l6 6"/></svg><span>Attaque</span></button><button class="ult esq" id="e1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M2 12h12M4 17h9M14 6l6 6-6 6"/></svg><span>Esquive</span></button><button class="ult" id="u0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 5 13h6l-1 9 9-12h-6z"/></svg><span>Ulti</span></button><button class="ult atk" id="a0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 17 7M13 4h7v7M4 14l6 6"/></svg><span>Attaque</span></button><button class="ult esq" id="e0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M2 12h12M4 17h9M14 6l6 6-6 6"/></svg><span>Esquive</span></button><div id="band" class="t" hidden></div><div id="msg" class="t" aria-live="polite"></div><button id="skip">Passer</button></div>
-<div id="dlg" role="dialog" aria-modal="true" hidden><div></div></div>
-<script src="sons.js"></script><script src="data.js"></script><script src="catalogue.js"></script><script src="histoire2.js"></script><script src="lab.js"></script><script src="gl3.js"></script><script src="arenes.js"></script><script src="lanceur.js"></script><script src="game.js"></script><script src="progres.js"></script><script src="catalogue3d.js"></script>
+<div id="dlg" role="dialog" aria-modal="true" hidden><div></div><button id="dret" class="ret" aria-label="Retour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button></div>
+<button id="alerte" hidden onclick="this.hidden=true"></button>
+<script>
+// Prévient à l'écran s'il manque un fichier du jeu ou si une erreur survient, au lieu d'un bouton muet.
+{ const vus = new Set(); addEventListener('error', e => { const f = e.target && e.target.src ? 'Fichier manquant : ' + e.target.src.split('/').pop().split('?')[0] : e.message ? 'Erreur : ' + e.message : ''; if (!f || vus.has(f)) return; vus.add(f); const d = document.getElementById('alerte'); d.hidden = false; d.textContent = [...vus].join(' · ') + '. Touche pour fermer.'; }, true); }
+</script>
+<script src="sons.js"></script><script src="data.js"></script><script src="catalogue.js"></script><script src="histoire2.js"></script><script src="lab.js"></script><script src="gl3.js"></script><script src="arenes.js"></script><script src="lanceur.js"></script><script src="game.js"></script><script src="ultis.js"></script><script src="progres.js"></script><script src="catalogue3d.js"></script>
 </body></html>

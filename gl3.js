@@ -111,9 +111,9 @@ function arena3(c, b, drop) {
   begin(w, h, vp, eye); put(b.mesh.fl, I, b.mesh.tf, 1, 1, 1 / 700); put(b.mesh.rim, I); put(b.mesh.deco, I); put(b.mesh.neon, I, null, 0, 1, 1, .9 + Math.sin(performance.now() / 500) * .12);
   const up = 1 - clamp(drop, 0, 1);
   if (drop) {
-    for (const a of b.t) { const r = Math.hypot(a.x, a.y); if (r > 304) continue; const z = TR * (2.9 + up * 2); put(b.mesh.sd, M4.put([a.x + 7 + up * 60, bowl(r) + 2, a.y - 5], [-a.x * .0013, 1, -a.y * .0013], 0, z), b.mesh.ts, 2, .85 * (1 - up * .6), 1); }
+    for (const a of b.t) { const r = Math.hypot(a.x, a.y); if (r > 304 || a.air > 3) continue; const z = TR * (2.9 + up * 2); put(b.mesh.sd, M4.put([a.x + 7 + up * 60, bowl(r) + 2, a.y - 5], [-a.x * .0013, 1, -a.y * .0013], 0, z), b.mesh.ts, 2, .85 * (1 - up * .6), 1); }
     for (const a of b.t) {
-      const r = Math.hypot(a.x, a.y), wob = a.spin < 24 ? (24 - a.spin) / 24 : 0, q = a.ang * .3, L = wob * .42 + .03, v = .00042; const y = bowl(r) + (up + Math.max(0, a.air)) * 420;
+      if (a.mort || a.air > 3) continue; const r = Math.hypot(a.x, a.y), wob = a.spin < 24 ? (24 - a.spin) / 24 : 0, q = a.ang * .3, L = wob * .42 + .03, v = .00042; const y = bowl(r) + (up + Math.max(0, a.air) + (a.haut || 0)) * 420;
       putTop(a.t, M4.put([a.x, y + 1, a.y], [-a.x * .0013 + a.vx * v + Math.cos(q) * L, 1, -a.y * .0013 + a.vy * v + Math.sin(q) * L], a.ang, TR + 5), a.spin, a.fx > 0 ? .35 : a.atkT > 0 ? .15 : 0);
     }
   }
