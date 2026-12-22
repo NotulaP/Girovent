@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Girovent — Bibliothèque 3D Beyblade X</title>
+<style>
+:root{color-scheme:dark;--bg:#090914;--panel:#151528;--line:#30304d;--gold:#e7bd62;--muted:#a9a9c2}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -20%,#29234b,#090914 55%);color:#f5f2ff;font:15px system-ui,Arial}
+header{padding:22px 18px 12px;max-width:1200px;margin:auto}h1{margin:0;color:var(--gold);font-size:clamp(23px,5vw,36px)}header p{color:var(--muted);margin:7px 0}
+main{max-width:1200px;margin:auto;padding:12px 18px 32px;display:grid;grid-template-columns:minmax(230px,340px) 1fr;gap:16px}
+.panel{background:#121222eF;border:1px solid var(--line);border-radius:16px;padding:14px;min-width:0}
+label{display:block;color:var(--muted);font-size:12px;margin:10px 0 5px}
+input,select{width:100%;padding:11px;border-radius:9px;border:1px solid var(--line);background:#090914;color:white}
+#list{height:min(62vh,650px);overflow:auto;margin-top:10px}
+.item{padding:10px;border-bottom:1px solid #292941;cursor:pointer;border-radius:8px}
+.item:hover,.item.active{background:#282442}.item b{display:block}.item small{color:var(--muted)}
+#viewer{height:min(65vh,680px);min-height:360px;background:radial-gradient(circle,#26243e,#080811);border-radius:12px;overflow:hidden;position:relative}
+#status{color:var(--muted);font-size:13px;margin:10px 0}
+#modelTitle{color:var(--gold);margin:10px 0 4px}
+button{border:1px solid var(--line);background:#272443;color:white;border-radius:9px;padding:9px 12px;cursor:pointer}
+a{color:var(--gold)}.note{font-size:12px;color:var(--muted);line-height:1.5}
+@media(max-width:760px){main{grid-template-columns:1fr}#list{height:260px}#viewer{height:48vh;min-height:300px}}
+</style>
+</head>
+<body>
+<header>
+<h1>GIROVENT — Bibliothèque 3D</h1>
+<p>Catalogue de pièces Beyblade X · modèles GLB chargés à la demande</p>
+</header>
+<main>
+<section class="panel">
+<label for="category">Catégorie</label>
+<select id="category"><option value="">Toutes les catégories</option></select>
+<label for="search">Rechercher un nom, code ou référence</label>
+<input id="search" placeholder="Ex. Dran Sword, 1-60, Wizard Rod">
+<div id="status">Chargement du catalogue…</div>
+<div id="list"></div>
+</section>
+<section class="panel">
+<div id="viewer"></div>
+<h2 id="modelTitle">Sélectionne une pièce</h2>
+<div id="modelInfo" class="note">Le modèle 3D apparaîtra ici. Fais glisser pour le tourner et utilise la molette pour zoomer.</div>
+<p class="note">Les modèles sont récupérés depuis le dépôt source au moment de la sélection : il n'est pas nécessaire de télécharger toute la collection.</p>
+</section>
+</main>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
+import {GLTFLoader} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
+
+const ROOT='https://raw.githubusercontent.com/outsmartchad/beyblade-x-open-3d/main/';
+const $=s=>document.querySelector(s);
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0x10101d);
+const camera=new THREE.PerspectiveCamera(42,1,.01,1000);camera.position.set(0,2.4,5);
+const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputColorSpace=THREE.SRGBColorSpace;
+$('#viewer').appendChild(renderer.domElement);
+const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;
+scene.add(new THREE.HemisphereLight(0xffffff,0x444466,2));
+const key=new THREE.DirectionalLight(0xffffff,2.5);key.position.set(4,7,5);scene.add(key);
+const fill=new THREE.DirectionalLight(0x8c9cff,1.2);fill.position.set(-5,2,-4);scene.add(fill);
+const grid=new THREE.GridHelper(5,20,0x555577,0x292940);grid.position.y=-.9;scene.add(grid);
+let current=null,assets=[];
+function resize(){const w=$('#viewer').clientWidth,h=$('#viewer').clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)}
+new ResizeObserver(resize).observe($('#viewer'));resize();
+function animate(){requestAnimationFrame(animate);controls.update();renderer.render(scene,camera)}animate();
+function clean(s){return String(s??'').toLowerCase()}
+function showList(){
+ const q=clean($('#search').value),cat=$('#category').value;
+ const found=assets.filter(a=>(!cat||a.category===cat)&&[a.name,a.code,a.slug,a.category,...(a.aliases||[])].some(x=>clean(x).includes(q)));
+ $('#list').innerHTML='';
+ for(const a of found){const el=document.createElement('div');el.className='item';el.innerHTML=`<b>${a.name||a.slug}</b><small>${a.code||''} · ${a.category||''} · ${a.slug}</small>`;el.onclick=()=>loadAsset(a,el);$('#list').appendChild(el)}
+ $('#status').textContent=`${found.length} modèle(s) affiché(s) sur ${assets.length}.`;
+}
+async function loadAsset(a,el){
+ document.querySelectorAll('.item').forEach(x=>x.classList.remove('active'));el?.classList.add('active');
+ $('#modelTitle').textContent=a.name||a.slug;$('#modelInfo').textContent='Téléchargement du modèle 3D…';
+ if(current){scene.remove(current);current.traverse(o=>{if(o.geometry)o.geometry.dispose()});current=null}
+ const path=a.glb||a.model||'';
+ if(!path){$('#modelInfo').textContent='Aucun chemin GLB disponible pour cette entrée.';return}
+ try{
+ const gltf=await new GLTFLoader().loadAsync(ROOT+path);
+ current=gltf.scene;scene.add(current);
+ const box=new THREE.Box3().setFromObject(current),size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3());
+ current.position.sub(center);
+ const max=Math.max(size.x,size.y,size.z)||1;camera.position.set(max*1.7,max*1.2,max*2.2);controls.target.set(0,0,0);controls.update();
+ $('#modelInfo').textContent=`Référence : ${a.slug} · Catégorie : ${a.category} · ${a.triangles||'—'} triangles · Fichier GLB chargé depuis GitHub.`;
+ }catch(e){$('#modelInfo').textContent='Impossible de charger ce GLB. Vérifie la connexion puis réessaie.';console.error(e)}
+}
+try{
+ const res=await fetch(ROOT+'manifest.json');if(!res.ok)throw new Error('manifest unavailable');
+ const data=await res.json();assets=data.assets||[];
+ const cats=[...new Set(assets.map(a=>a.category).filter(Boolean))].sort();
+ for(const c of cats){const o=document.createElement('option');o.value=c;o.textContent=c;$('#category').appendChild(o)}
+ $('#search').addEventListener('input',showList);$('#category').addEventListener('change',showList);showList();
+}catch(e){$('#status').textContent='Impossible de charger manifest.json. Ouvre cette page avec une connexion Internet.';console.error(e)}
+</script>
+</body></html>
