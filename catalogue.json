@@ -1,0 +1,4753 @@
+{
+  "title": "Beyblade — catalogue anime multi-générations",
+  "record_count": 366,
+  "scope": [
+    "Original",
+    "Metal Fusion",
+    "Metal Masters",
+    "Metal Fury and Shogun Steel",
+    "Burst",
+    "Burst Evolution and Turbo",
+    "Burst Rise and Surge",
+    "Burst QuadDrive and QuadStrike",
+    "Beyblade X"
+  ],
+  "important": "Catalogue étendu de noms et variantes recensés dans les catalogues de générations et les listes de personnages. Les fiches commerciales peuvent inclure des recolorations, variantes de pièces ou éditions non apparues dans l'anime. Les GLB sont des placeholders géométriques génériques, pas des reproductions exactes.",
+  "records": [
+    {
+      "id": "dragoon-storm",
+      "name": "Dragoon Storm",
+      "generation": "Original",
+      "blader": "Tyson",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dragoon-storm.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "dragoon-s",
+      "name": "Dragoon S",
+      "generation": "Original",
+      "blader": "Tyson",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dragoon-s.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "dragoon-f",
+      "name": "Dragoon F",
+      "generation": "Original",
+      "blader": "Tyson",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dragoon-f.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "dragoon-v",
+      "name": "Dragoon V",
+      "generation": "Original",
+      "blader": "Tyson",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dragoon-v.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "dragoon-v2",
+      "name": "Dragoon V2",
+      "generation": "Original",
+      "blader": "Tyson",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dragoon-v2.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "dragoon-g",
+      "name": "Dragoon G",
+      "generation": "Original",
+      "blader": "Tyson",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dragoon-g.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "dragoon-gt",
+      "name": "Dragoon GT",
+      "generation": "Original",
+      "blader": "Tyson",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dragoon-gt.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "dranzer-s",
+      "name": "Dranzer S",
+      "generation": "Original",
+      "blader": "Kai",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dranzer-s.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "dranzer-f",
+      "name": "Dranzer F",
+      "generation": "Original",
+      "blader": "Kai",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dranzer-f.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "dranzer-v",
+      "name": "Dranzer V",
+      "generation": "Original",
+      "blader": "Kai",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dranzer-v.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "dranzer-v2",
+      "name": "Dranzer V2",
+      "generation": "Original",
+      "blader": "Kai",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dranzer-v2.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "dranzer-g",
+      "name": "Dranzer G",
+      "generation": "Original",
+      "blader": "Kai",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dranzer-g.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "dranzer-gt",
+      "name": "Dranzer GT",
+      "generation": "Original",
+      "blader": "Kai",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dranzer-gt.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "black-dranzer",
+      "name": "Black Dranzer",
+      "generation": "Original",
+      "blader": "Kai",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/black-dranzer.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "draciel-s",
+      "name": "Draciel S",
+      "generation": "Original",
+      "blader": "Max",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/draciel-s.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "draciel-f",
+      "name": "Draciel F",
+      "generation": "Original",
+      "blader": "Max",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/draciel-f.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "draciel-v",
+      "name": "Draciel V",
+      "generation": "Original",
+      "blader": "Max",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/draciel-v.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "draciel-v2",
+      "name": "Draciel V2",
+      "generation": "Original",
+      "blader": "Max",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/draciel-v2.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "draciel-g",
+      "name": "Draciel G",
+      "generation": "Original",
+      "blader": "Max",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/draciel-g.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "draciel-ms",
+      "name": "Draciel MS",
+      "generation": "Original",
+      "blader": "Max",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/draciel-ms.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "driger-s",
+      "name": "Driger S",
+      "generation": "Original",
+      "blader": "Ray",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/driger-s.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "driger-f",
+      "name": "Driger F",
+      "generation": "Original",
+      "blader": "Ray",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/driger-f.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "driger-v",
+      "name": "Driger V",
+      "generation": "Original",
+      "blader": "Ray",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/driger-v.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "driger-v2",
+      "name": "Driger V2",
+      "generation": "Original",
+      "blader": "Ray",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/driger-v2.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "driger-g",
+      "name": "Driger G",
+      "generation": "Original",
+      "blader": "Ray",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/driger-g.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "driger-ms",
+      "name": "Driger MS",
+      "generation": "Original",
+      "blader": "Ray",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/driger-ms.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "galman",
+      "name": "Galman",
+      "generation": "Original",
+      "blader": "Michael",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/galman.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "trygle",
+      "name": "Trygle",
+      "generation": "Original",
+      "blader": "Michael",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/trygle.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "trypio",
+      "name": "Trypio",
+      "generation": "Original",
+      "blader": "Eddy",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/trypio.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "wolborg",
+      "name": "Wolborg",
+      "generation": "Original",
+      "blader": "Tala",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/wolborg.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "wolborg-2",
+      "name": "Wolborg 2",
+      "generation": "Original",
+      "blader": "Tala",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/wolborg-2.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "wolborg-4",
+      "name": "Wolborg 4",
+      "generation": "Original",
+      "blader": "Tala",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/wolborg-4.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "wyvern-dj",
+      "name": "Wyvern DJ",
+      "generation": "Original",
+      "blader": "Goki",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/wyvern-dj.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "seaborg",
+      "name": "Seaborg",
+      "generation": "Original",
+      "blader": "Kane",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/seaborg.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "seaborg-2",
+      "name": "Seaborg 2",
+      "generation": "Original",
+      "blader": "Kane",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/seaborg-2.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "cyber-dragoon",
+      "name": "Cyber Dragoon",
+      "generation": "Original",
+      "blader": "Kane",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/cyber-dragoon.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "gaia-dragoon",
+      "name": "Gaia Dragoon",
+      "generation": "Original",
+      "blader": "Daichi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/gaia-dragoon.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "strata-dragoon",
+      "name": "Strata Dragoon",
+      "generation": "Original",
+      "blader": "Daichi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/strata-dragoon.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "galeon",
+      "name": "Galeon",
+      "generation": "Original",
+      "blader": "Ray",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/galeon.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "galeon-2",
+      "name": "Galeon 2",
+      "generation": "Original",
+      "blader": "Ray",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/galeon-2.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "gargoyle",
+      "name": "Gargoyle",
+      "generation": "Original",
+      "blader": "Miguel",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/gargoyle.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "dark-gargoyle",
+      "name": "Dark Gargoyle",
+      "generation": "Original",
+      "blader": "Miguel",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dark-gargoyle.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "poseidon",
+      "name": "Poseidon",
+      "generation": "Original",
+      "blader": "Mystel",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/poseidon.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "apollon",
+      "name": "Apollon",
+      "generation": "Original",
+      "blader": "Mystel",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/apollon.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "unicolyon",
+      "name": "Unicolyon",
+      "generation": "Original",
+      "blader": "Robert",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/unicolyon.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "griffolyon",
+      "name": "Griffolyon",
+      "generation": "Original",
+      "blader": "Robert",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/griffolyon.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "salamalyon",
+      "name": "Salamalyon",
+      "generation": "Original",
+      "blader": "Johnny",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/salamalyon.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "tryhorn",
+      "name": "Tryhorn",
+      "generation": "Original",
+      "blader": "Steve",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/tryhorn.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "trypio-2",
+      "name": "Trypio 2",
+      "generation": "Original",
+      "blader": "Eddy",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/trypio-2.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "bistool",
+      "name": "Bistool",
+      "generation": "Original",
+      "blader": "Oliver",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/bistool.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "einstein",
+      "name": "Einstein",
+      "generation": "Original",
+      "blader": "Boris",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/einstein.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "draconius",
+      "name": "Draconius",
+      "generation": "Original",
+      "blader": "Brooklyn",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/draconius.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "zeus",
+      "name": "Zeus",
+      "generation": "Original",
+      "blader": "Brooklyn",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/zeus.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "jiraiya",
+      "name": "Jiraiya",
+      "generation": "Original",
+      "blader": "Daichi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/jiraiya.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "flash-leopard",
+      "name": "Flash Leopard",
+      "generation": "Original",
+      "blader": "Ozuma",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/flash-leopard.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "flash-leopard-2",
+      "name": "Flash Leopard 2",
+      "generation": "Original",
+      "blader": "Ozuma",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/flash-leopard-2.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "storm-pegasus-105rf",
+      "name": "Storm Pegasus 105RF",
+      "generation": "Metal Fusion",
+      "blader": "Gingka",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/storm-pegasus-105rf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "rock-leone-145wb",
+      "name": "Rock Leone 145WB",
+      "generation": "Metal Fusion",
+      "blader": "Kyoya",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/rock-leone-145wb.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "flame-sagittario-c145s",
+      "name": "Flame Sagittario C145S",
+      "generation": "Metal Fusion",
+      "blader": "Kenta",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/flame-sagittario-c145s.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "dark-bull-h145sd",
+      "name": "Dark Bull H145SD",
+      "generation": "Metal Fusion",
+      "blader": "Benkei",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dark-bull-h145sd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "earth-eagle-145wd",
+      "name": "Earth Eagle 145WD",
+      "generation": "Metal Fusion",
+      "blader": "Tsubasa",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/earth-eagle-145wd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "flame-libra-t125es",
+      "name": "Flame Libra T125ES",
+      "generation": "Metal Fusion",
+      "blader": "Yu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/flame-libra-t125es.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "lightning-l-drago-100hf",
+      "name": "Lightning L-Drago 100HF",
+      "generation": "Metal Fusion",
+      "blader": "Ryuga",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/lightning-l-drago-100hf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "dark-wolf-df145fs",
+      "name": "Dark Wolf DF145FS",
+      "generation": "Metal Fusion",
+      "blader": "Doji",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dark-wolf-df145fs.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "burn-phoenix-135ms",
+      "name": "Burn Phoenix 135MS",
+      "generation": "Metal Fusion",
+      "blader": "Phoenix",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/burn-phoenix-135ms.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "rock-aries-ed145d",
+      "name": "Rock Aries ED145D",
+      "generation": "Metal Fusion",
+      "blader": "Reiji",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/rock-aries-ed145d.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "poison-serpent-sw145sd",
+      "name": "Poison Serpent SW145SD",
+      "generation": "Metal Fusion",
+      "blader": "Sora",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/poison-serpent-sw145sd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "evil-gemios-df145fs",
+      "name": "Evil Gemios DF145FS",
+      "generation": "Metal Fusion",
+      "blader": "Reiji",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/evil-gemios-df145fs.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "thermal-pisces-t125es",
+      "name": "Thermal Pisces T125ES",
+      "generation": "Metal Fusion",
+      "blader": "Hyoma",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/thermal-pisces-t125es.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "mad-cancer-ch120sf",
+      "name": "Mad Cancer CH120SF",
+      "generation": "Metal Fusion",
+      "blader": "Teru",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/mad-cancer-ch120sf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "aquila-145wd",
+      "name": "Aquila 145WD",
+      "generation": "Metal Fusion",
+      "blader": "Tsubasa",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/aquila-145wd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "cyber-pegasus-100hf",
+      "name": "Cyber Pegasus 100HF",
+      "generation": "Metal Fusion",
+      "blader": "Gingka",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/cyber-pegasus-100hf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "galaxy-pegasus-w105r2f",
+      "name": "Galaxy Pegasus W105R2F",
+      "generation": "Metal Masters",
+      "blader": "Gingka",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/galaxy-pegasus-w105r2f.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "ray-striker-d125cs",
+      "name": "Ray Striker D125CS",
+      "generation": "Metal Masters",
+      "blader": "Masamune",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/ray-striker-d125cs.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "grand-capricorn-145d",
+      "name": "Grand Capricorn 145D",
+      "generation": "Metal Masters",
+      "blader": "Chi-yun",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/grand-capricorn-145d.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "thermal-lacerta-wa130hf",
+      "name": "Thermal Lacerta WA130HF",
+      "generation": "Metal Masters",
+      "blader": "Chao Xin",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/thermal-lacerta-wa130hf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "rock-zurafa-r145wb",
+      "name": "Rock Zurafa R145WB",
+      "generation": "Metal Masters",
+      "blader": "Benkei",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/rock-zurafa-r145wb.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "evil-befall-uw145ewd",
+      "name": "Evil Befall UW145EWD",
+      "generation": "Metal Masters",
+      "blader": "Klaus",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/evil-befall-uw145ewd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "hades-kerbecs-bd145ds",
+      "name": "Hades Kerbecs BD145DS",
+      "generation": "Metal Masters",
+      "blader": "Damian",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/hades-kerbecs-bd145ds.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "meteo-l-drago-lw105lf",
+      "name": "Meteo L-Drago LW105LF",
+      "generation": "Metal Masters",
+      "blader": "Ryuga",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/meteo-l-drago-lw105lf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "basalt-horogium-145wd",
+      "name": "Basalt Horogium 145WD",
+      "generation": "Metal Masters",
+      "blader": "Toby/Faust",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/basalt-horogium-145wd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "gravity-perseus-ad145wd",
+      "name": "Gravity Perseus AD145WD",
+      "generation": "Metal Masters",
+      "blader": "Julian",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/gravity-perseus-ad145wd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "ray-gil-100rsf",
+      "name": "Ray Gil 100RSF",
+      "generation": "Metal Masters",
+      "blader": "Jack",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/ray-gil-100rsf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "cyber-aquario-105rf",
+      "name": "Cyber Aquario 105RF",
+      "generation": "Metal Masters",
+      "blader": "Hikaru",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/cyber-aquario-105rf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "screw-capricorn-90mf",
+      "name": "Screw Capricorn 90MF",
+      "generation": "Metal Masters",
+      "blader": "Julian",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/screw-capricorn-90mf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "killer-beafowl-uw145ewd",
+      "name": "Killer Beafowl UW145EWD",
+      "generation": "Metal Masters",
+      "blader": "Klaus",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/killer-beafowl-uw145ewd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "jade-jupiter-s130rb",
+      "name": "Jade Jupiter S130RB",
+      "generation": "Metal Masters",
+      "blader": "Dynamis",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/jade-jupiter-s130rb.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "variares-d-d",
+      "name": "VariAres D:D",
+      "generation": "Metal Masters",
+      "blader": "Chris",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/variares-d-d.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "cosmic-pegasus-f-d",
+      "name": "Cosmic Pegasus F:D",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Gingka",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/cosmic-pegasus-f-d.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "fang-leone-130w2d",
+      "name": "Fang Leone 130W2D",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Kyoya",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/fang-leone-130w2d.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "flash-sagittario-230wd",
+      "name": "Flash Sagittario 230WD",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Kenta",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/flash-sagittario-230wd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "l-drago-destroy-f-s",
+      "name": "L-Drago Destroy F:S",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Ryuga",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/l-drago-destroy-f-s.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "diablo-nemesis-x-d",
+      "name": "Diablo Nemesis X:D",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Rago",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/diablo-nemesis-x-d.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "death-quetzalcoatl-125rdf",
+      "name": "Death Quetzalcoatl 125RDF",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "King",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/death-quetzalcoatl-125rdf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "duo-uranus-230wd",
+      "name": "Duo Uranus 230WD",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Chris",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/duo-uranus-230wd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "scythe-kronos-t125eds",
+      "name": "Scythe Kronos T125EDS",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Yuki",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/scythe-kronos-t125eds.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "blitz-striker-100rsf",
+      "name": "Blitz Striker 100RSF",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Masamune",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/blitz-striker-100rsf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "phantom-orion-b-d",
+      "name": "Phantom Orion B:D",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Chris",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/phantom-orion-b-d.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "beat-lynx-th170wd",
+      "name": "Beat Lynx TH170WD",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Tsubasa",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/beat-lynx-th170wd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "samurai-pegasis-w105r2f",
+      "name": "Samurai Pegasis W105R2F",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Zyro",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/samurai-pegasis-w105r2f.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "shogun-steel-samurai-ifraid",
+      "name": "Shogun Steel Samurai Ifraid",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Zyro",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/shogun-steel-samurai-ifraid.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "ronin-dragoon-lw160bsf",
+      "name": "Ronin Dragoon LW160BSF",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Sakyo",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/ronin-dragoon-lw160bsf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "pirate-orochi-145d",
+      "name": "Pirate Orochi 145D",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Eight",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/pirate-orochi-145d.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "guardian-leviathan-160sb",
+      "name": "Guardian Leviathan 160SB",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Kite",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/guardian-leviathan-160sb.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "ninja-salamander-sw145sd",
+      "name": "Ninja Salamander SW145SD",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Shinobu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/ninja-salamander-sw145sd.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "dark-knight-dragooon-lw160bsf",
+      "name": "Dark Knight Dragooon LW160BSF",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Sakyo",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dark-knight-dragooon-lw160bsf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "berserker-begirados-wa130",
+      "name": "Berserker Begirados WA130",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Unnamed",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/berserker-begirados-wa130.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "gladiator-bahamoote-sp230gf",
+      "name": "Gladiator Bahamoote SP230GF",
+      "generation": "Metal Fury and Shogun Steel",
+      "blader": "Unnamed",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/gladiator-bahamoote-sp230gf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "valtryek-wing-accel",
+      "name": "Valtryek Wing Accel",
+      "generation": "Burst",
+      "blader": "Valt",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/valtryek-wing-accel.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "victory-valtryek-boost-variable",
+      "name": "Victory Valtryek Boost Variable",
+      "generation": "Burst",
+      "blader": "Valt",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/victory-valtryek-boost-variable.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "genesis-valtryek-6vortex-reboot",
+      "name": "Genesis Valtryek 6Vortex Reboot",
+      "generation": "Burst",
+      "blader": "Valt",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/genesis-valtryek-6vortex-reboot.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "spryzen-spread-fusion",
+      "name": "Spryzen Spread Fusion",
+      "generation": "Burst",
+      "blader": "Shu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/spryzen-spread-fusion.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "storm-spryzen-knuckle-unite",
+      "name": "Storm Spryzen Knuckle Unite",
+      "generation": "Burst",
+      "blader": "Shu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/storm-spryzen-knuckle-unite.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "legend-spryzen-7merge-unite",
+      "name": "Legend Spryzen 7Merge Unite",
+      "generation": "Burst",
+      "blader": "Shu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/legend-spryzen-7merge-unite.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "roktavor-heavy-survive",
+      "name": "Roktavor Heavy Survive",
+      "generation": "Burst",
+      "blader": "Rantaro",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/roktavor-heavy-survive.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "raging-roktavor-gravity-revolve",
+      "name": "Raging Roktavor Gravity Revolve",
+      "generation": "Burst",
+      "blader": "Rantaro",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/raging-roktavor-gravity-revolve.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "doomscizor-oval-accel",
+      "name": "Doomscizor Oval Accel",
+      "generation": "Burst",
+      "blader": "Daigo",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/doomscizor-oval-accel.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "dark-doomscizor-force-jaggy",
+      "name": "Dark Doomscizor Force Jaggy",
+      "generation": "Burst",
+      "blader": "Daigo",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dark-doomscizor-force-jaggy.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "kerbeus-central-defense",
+      "name": "Kerbeus Central Defense",
+      "generation": "Burst",
+      "blader": "Ken",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/kerbeus-central-defense.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "kaiser-kerbeus-limited-press",
+      "name": "Kaiser Kerbeus Limited Press",
+      "generation": "Burst",
+      "blader": "Ken",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/kaiser-kerbeus-limited-press.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "xeno-xcalius-magnum-impact",
+      "name": "Xeno Xcalius Magnum Impact",
+      "generation": "Burst",
+      "blader": "Xander",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/xeno-xcalius-magnum-impact.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "xcalibur-force-xtreme",
+      "name": "Xcalibur Force Xtreme",
+      "generation": "Burst",
+      "blader": "Xander",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/xcalibur-force-xtreme.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "lost-luinor-nine-spiral",
+      "name": "Lost Luinor Nine Spiral",
+      "generation": "Burst",
+      "blader": "Lui",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/lost-luinor-nine-spiral.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "nightmare-luinor-destroy",
+      "name": "Nightmare Luinor Destroy",
+      "generation": "Burst",
+      "blader": "Lui",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/nightmare-luinor-destroy.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "drain-fafnir-8-nothing",
+      "name": "Drain Fafnir 8 Nothing",
+      "generation": "Burst",
+      "blader": "Free",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/drain-fafnir-8-nothing.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "geist-fafnir-8-absorb",
+      "name": "Geist Fafnir 8 Absorb",
+      "generation": "Burst",
+      "blader": "Free",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/geist-fafnir-8-absorb.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "kinetic-satomb-2glaive-loop",
+      "name": "Kinetic Satomb 2Glaive Loop",
+      "generation": "Burst",
+      "blader": "Silas",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/kinetic-satomb-2glaive-loop.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "wyvron-armed-massive",
+      "name": "Wyvron Armed Massive",
+      "generation": "Burst",
+      "blader": "Wakiya",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/wyvron-armed-massive.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "wild-wyvron-vertical-orbit",
+      "name": "Wild Wyvron Vertical Orbit",
+      "generation": "Burst",
+      "blader": "Wakiya",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/wild-wyvron-vertical-orbit.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "horusood-spread-edge",
+      "name": "Horusood Spread Edge",
+      "generation": "Burst",
+      "blader": "Hoji",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/horusood-spread-edge.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "unicorn-ring-unite",
+      "name": "Unicorn Ring Unite",
+      "generation": "Burst",
+      "blader": "Ukio",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/unicorn-ring-unite.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "excalibur-force-xtreme",
+      "name": "Excalibur Force Xtreme",
+      "generation": "Burst",
+      "blader": "Xander",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/excalibur-force-xtreme.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "spryzen-requiem-0-zeta",
+      "name": "Spryzen Requiem 0 Zeta",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Shu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/spryzen-requiem-0-zeta.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "god-valkyrie-6vortex-reboot",
+      "name": "God Valkyrie 6Vortex Reboot",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Valt",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/god-valkyrie-6vortex-reboot.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "shelter-regulus-5star-tower",
+      "name": "Shelter Regulus 5Star Tower",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Joshua",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/shelter-regulus-5star-tower.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "twin-nemesis-3hit-ultimate-reboot",
+      "name": "Twin Nemesis 3Hit Ultimate Reboot",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Norman",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/twin-nemesis-3hit-ultimate-reboot.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "sieg-xcalibur-1iron-xtreme",
+      "name": "Sieg Xcalibur 1Iron Xtreme",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Xander",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/sieg-xcalibur-1iron-xtreme.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "nightmare-longinus-destroy",
+      "name": "Nightmare Longinus Destroy",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Lui",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/nightmare-longinus-destroy.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "arc-balkesh-2bump-atomic",
+      "name": "Arc Balkesh 2Bump Atomic",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Boa",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/arc-balkesh-2bump-atomic.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "blast-jinnius-5glaive-guard",
+      "name": "Blast Jinnius 5Glaive Guard",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Ghasem",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/blast-jinnius-5glaive-guard.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "z-achilles-11-xtend",
+      "name": "Z Achilles 11 Xtend",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Aiger",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/z-achilles-11-xtend.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "winning-valkyrie-12-volcanic",
+      "name": "Winning Valkyrie 12 Volcanic",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Valt",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/winning-valkyrie-12-volcanic.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "emperor-forneus-0-yard",
+      "name": "Emperor Forneus 0 Yard",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Fubuki",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/emperor-forneus-0-yard.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "hell-salamander-12-operate",
+      "name": "Hell Salamander 12 Operate",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Suoh",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/hell-salamander-12-operate.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "dead-phoenix-0atomic",
+      "name": "Dead Phoenix 0Atomic",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Phi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dead-phoenix-0atomic.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "revive-phoenix-10-friction",
+      "name": "Revive Phoenix 10 Friction",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Phi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/revive-phoenix-10-friction.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "cho-z-spriggan-0wall-zeta",
+      "name": "Cho-Z Spriggan 0Wall Zeta",
+      "generation": "Burst Evolution and Turbo",
+      "blader": "Shu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/cho-z-spriggan-0wall-zeta.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "ace-dragon-sting-charge",
+      "name": "Ace Dragon Sting Charge",
+      "generation": "Burst Rise and Surge",
+      "blader": "Drum",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/ace-dragon-sting-charge.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "rock-dragon-sting-charge",
+      "name": "Rock Dragon Sting Charge",
+      "generation": "Burst Rise and Surge",
+      "blader": "Drum",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/rock-dragon-sting-charge.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "grand-dragon-ignition",
+      "name": "Grand Dragon Ignition",
+      "generation": "Burst Rise and Surge",
+      "blader": "Drum",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/grand-dragon-ignition.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "slash-valkyrie-blitz-power",
+      "name": "Slash Valkyrie Blitz Power",
+      "generation": "Burst Rise and Surge",
+      "blader": "Valt",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/slash-valkyrie-blitz-power.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "bushin-ashura-hurricane-keep",
+      "name": "Bushin Ashura Hurricane Keep",
+      "generation": "Burst Rise and Surge",
+      "blader": "Amane",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/bushin-ashura-hurricane-keep.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "wizard-fafnir-ratchet-rise-sen",
+      "name": "Wizard Fafnir Ratchet Rise Sen",
+      "generation": "Burst Rise and Surge",
+      "blader": "Fumiya",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/wizard-fafnir-ratchet-rise-sen.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "judgement-joker-00turn-trick",
+      "name": "Judgement Joker 00Turn Trick",
+      "generation": "Burst Rise and Surge",
+      "blader": "Joe",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/judgement-joker-00turn-trick.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "dread-bahamut-7wall-orbit",
+      "name": "Dread Bahamut 7Wall Orbit",
+      "generation": "Burst Rise and Surge",
+      "blader": "Blind",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dread-bahamut-7wall-orbit.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "zwei-longinus-drake-spiral",
+      "name": "Zwei Longinus Drake Spiral",
+      "generation": "Burst Rise and Surge",
+      "blader": "Lui",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/zwei-longinus-drake-spiral.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "venom-diabolos-vanguard-bullet",
+      "name": "Venom Diabolos Vanguard Bullet",
+      "generation": "Burst Rise and Surge",
+      "blader": "Delta",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/venom-diabolos-vanguard-bullet.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "erase-diabolos-sting-evolution",
+      "name": "Erase Diabolos Sting Evolution",
+      "generation": "Burst Rise and Surge",
+      "blader": "Delta",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/erase-diabolos-sting-evolution.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "heaven-pegasus-10proof-low-sen",
+      "name": "Heaven Pegasus 10Proof Low Sen",
+      "generation": "Burst Rise and Surge",
+      "blader": "Arman",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/heaven-pegasus-10proof-low-sen.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "lord-spriggan-blitz-dimension",
+      "name": "Lord Spriggan Blitz Dimension",
+      "generation": "Burst Rise and Surge",
+      "blader": "Shu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/lord-spriggan-blitz-dimension.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "union-achilles-convert-xtend",
+      "name": "Union Achilles Convert Xtend+",
+      "generation": "Burst Rise and Surge",
+      "blader": "Aiger",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/union-achilles-convert-xtend.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "imperial-dragon-ignition",
+      "name": "Imperial Dragon Ignition",
+      "generation": "Burst Rise and Surge",
+      "blader": "Drum",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/imperial-dragon-ignition.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "master-diabolos-generate",
+      "name": "Master Diabolos Generate",
+      "generation": "Burst Rise and Surge",
+      "blader": "Delta",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/master-diabolos-generate.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "super-hyperion-xceed-1a",
+      "name": "Super Hyperion Xceed 1A",
+      "generation": "Burst Rise and Surge",
+      "blader": "Hyuga",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/super-hyperion-xceed-1a.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "king-helios-zone-1b",
+      "name": "King Helios Zone 1B",
+      "generation": "Burst Rise and Surge",
+      "blader": "Hikaru",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/king-helios-zone-1b.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "brave-valkyrie-evolution-2a",
+      "name": "Brave Valkyrie Evolution 2A",
+      "generation": "Burst Rise and Surge",
+      "blader": "Valt",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/brave-valkyrie-evolution-2a.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "rage-longinus-destroy-3a",
+      "name": "Rage Longinus Destroy 3A",
+      "generation": "Burst Rise and Surge",
+      "blader": "Lui",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/rage-longinus-destroy-3a.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "mirage-fafnir-nothing-2s",
+      "name": "Mirage Fafnir Nothing 2S",
+      "generation": "Burst Rise and Surge",
+      "blader": "Free",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/mirage-fafnir-nothing-2s.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "variant-lucifer-mobius-2d",
+      "name": "Variant Lucifer Mobius 2D",
+      "generation": "Burst Rise and Surge",
+      "blader": "Lean",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/variant-lucifer-mobius-2d.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "world-spriggan-unite-2b",
+      "name": "World Spriggan Unite 2B",
+      "generation": "Burst Rise and Surge",
+      "blader": "Shu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/world-spriggan-unite-2b.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "dynamite-belial-nexus-venture-2",
+      "name": "Dynamite Belial Nexus Venture-2",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Bel",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dynamite-belial-nexus-venture-2.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "devil-belial-nexus-evolution-3",
+      "name": "Devil Belial Nexus Evolution-3",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Bel",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/devil-belial-nexus-evolution-3.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "vanish-fafnir-tapered-kick-3",
+      "name": "Vanish Fafnir Tapered Kick-3",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Free",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/vanish-fafnir-tapered-kick-3.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "astral-spriggan-over-quattro-0",
+      "name": "Astral Spriggan Over Quattro-0",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Shu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/astral-spriggan-over-quattro-0.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "guilty-longinus-karma-metal-destroy-2",
+      "name": "Guilty Longinus Karma Metal Destroy-2",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Lui",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/guilty-longinus-karma-metal-destroy-2.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "ultimate-valkyrie-legacy-variable-9",
+      "name": "Ultimate Valkyrie Legacy Variable-9",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Valt",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/ultimate-valkyrie-legacy-variable-9.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "prominence-valkyrie-over-atomic-0",
+      "name": "Prominence Valkyrie Over Atomic-0",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Valt",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/prominence-valkyrie-over-atomic-0.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "roar-bahamut-giga-moment-10",
+      "name": "Roar Bahamut Giga Moment-10",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Basara",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/roar-bahamut-giga-moment-10.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "divine-belial-nexus-adventure-3",
+      "name": "Divine Belial Nexus Adventure-3",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Bel",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/divine-belial-nexus-adventure-3.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "xiphoid-xcalibur-sword-1",
+      "name": "Xiphoid Xcalibur Sword' 1",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Xander",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/xiphoid-xcalibur-sword-1.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "zeal-achilles-giga-high-xtend-3",
+      "name": "Zeal Achilles Giga High Xtend'-3",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Pri",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/zeal-achilles-giga-high-xtend-3.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "wind-knight-7-80-glide",
+      "name": "Wind Knight 7-80 Glide",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Pri",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/wind-knight-7-80-glide.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "burst-spriggan-spread-fusion",
+      "name": "Burst Spriggan Spread' Fusion'",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Shu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/burst-spriggan-spread-fusion.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "lightning-pandora-endless",
+      "name": "Lightning Pandora Endless",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Pri",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/lightning-pandora-endless.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "stone-mont-blanc",
+      "name": "Stone Mont Blanc",
+      "generation": "Burst QuadDrive and QuadStrike",
+      "blader": "Pax",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/stone-mont-blanc.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "dran-sword-3-60f",
+      "name": "Dran Sword 3-60F",
+      "generation": "Beyblade X",
+      "blader": "Bird",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dran-sword-3-60f.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "dran-dagger-4-60r",
+      "name": "Dran Dagger 4-60R",
+      "generation": "Beyblade X",
+      "blader": "Bird",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dran-dagger-4-60r.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "dran-buster-1-60a",
+      "name": "Dran Buster 1-60A",
+      "generation": "Beyblade X",
+      "blader": "Bird",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dran-buster-1-60a.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "dran-brave",
+      "name": "Dran Brave",
+      "generation": "Beyblade X",
+      "blader": "Bird",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/dran-brave.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "wizard-arrow-4-80b",
+      "name": "Wizard Arrow 4-80B",
+      "generation": "Beyblade X",
+      "blader": "Multi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/wizard-arrow-4-80b.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "wizard-rod-5-70db",
+      "name": "Wizard Rod 5-70DB",
+      "generation": "Beyblade X",
+      "blader": "Multi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/wizard-rod-5-70db.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "wizard-arc",
+      "name": "Wizard Arc",
+      "generation": "Beyblade X",
+      "blader": "Multi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/wizard-arc.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "knight-shield-5-80t",
+      "name": "Knight Shield 5-80T",
+      "generation": "Beyblade X",
+      "blader": "Robin",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/knight-shield-5-80t.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "knight-lance-3-60lf",
+      "name": "Knight Lance 3-60LF",
+      "generation": "Beyblade X",
+      "blader": "Robin",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/knight-lance-3-60lf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "helm-knight-3-80n",
+      "name": "Helm Knight 3-80N",
+      "generation": "Beyblade X",
+      "blader": "Robin",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/helm-knight-3-80n.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "hells-scythe-4-60t",
+      "name": "Hells Scythe 4-60T",
+      "generation": "Beyblade X",
+      "blader": "Multi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/hells-scythe-4-60t.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "hells-chain-5-60ht",
+      "name": "Hells Chain 5-60HT",
+      "generation": "Beyblade X",
+      "blader": "Multi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/hells-chain-5-60ht.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "hells-hammer-3-70h",
+      "name": "Hells Hammer 3-70H",
+      "generation": "Beyblade X",
+      "blader": "Multi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/hells-hammer-3-70h.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "shark-edge-3-80f",
+      "name": "Shark Edge 3-80F",
+      "generation": "Beyblade X",
+      "blader": "Kamen X",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/shark-edge-3-80f.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "keel-shark-3-60lf",
+      "name": "Keel Shark 3-60LF",
+      "generation": "Beyblade X",
+      "blader": "Kamen X",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/keel-shark-3-60lf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "leon-claw-5-60p",
+      "name": "Leon Claw 5-60P",
+      "generation": "Beyblade X",
+      "blader": "Titus",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/leon-claw-5-60p.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "leon-crest-7-60gn",
+      "name": "Leon Crest 7-60GN",
+      "generation": "Beyblade X",
+      "blader": "Titus",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/leon-crest-7-60gn.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "phoenix-wing-9-60gf",
+      "name": "Phoenix Wing 9-60GF",
+      "generation": "Beyblade X",
+      "blader": "Bird",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/phoenix-wing-9-60gf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "phoenix-feather-3-80n",
+      "name": "Phoenix Feather 3-80N",
+      "generation": "Beyblade X",
+      "blader": "Burn",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/phoenix-feather-3-80n.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "unicorn-sting-5-60gp",
+      "name": "Unicorn Sting 5-60GP",
+      "generation": "Beyblade X",
+      "blader": "Kamen Y",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/unicorn-sting-5-60gp.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "viper-tail-5",
+      "name": "Viper Tail 5-",
+      "generation": "Beyblade X",
+      "blader": "Multi",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/viper-tail-5.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "rhino-horn-3-80s",
+      "name": "Rhino Horn 3-80S",
+      "generation": "Beyblade X",
+      "blader": "Toguro",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/rhino-horn-3-80s.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "cobalt-drake-4-60f",
+      "name": "Cobalt Drake 4-60F",
+      "generation": "Beyblade X",
+      "blader": "Khrome",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/cobalt-drake-4-60f.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.22,
+        0.24,
+        0.32
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "cobalt-dragoon-2-60c",
+      "name": "Cobalt Dragoon 2-60C",
+      "generation": "Beyblade X",
+      "blader": "Khrome",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/cobalt-dragoon-2-60c.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.9,
+        0.22,
+        0.16
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "samurai-saber-2-70l",
+      "name": "Samurai Saber 2-70L",
+      "generation": "Beyblade X",
+      "blader": "Tenka",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/samurai-saber-2-70l.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.15,
+        0.48,
+        0.92
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "impact-drake-9-60lr",
+      "name": "Impact Drake 9-60LR",
+      "generation": "Beyblade X",
+      "blader": "Jaxon",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/impact-drake-9-60lr.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.16,
+        0.76,
+        0.52
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "silver-wolf-3-80fb",
+      "name": "Silver Wolf 3-80FB",
+      "generation": "Beyblade X",
+      "blader": "Shiguru",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/silver-wolf-3-80fb.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "blade_count_hint": 6
+    },
+    {
+      "id": "black-shell-4-60d",
+      "name": "Black Shell 4-60D",
+      "generation": "Beyblade X",
+      "blader": "Ekusu",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/black-shell-4-60d.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.58,
+        0.32,
+        0.88
+      ],
+      "blade_count_hint": 3
+    },
+    {
+      "id": "scythe-incendio-4-60t",
+      "name": "Scythe Incendio 4-60T",
+      "generation": "Beyblade X",
+      "blader": "Robin",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/scythe-incendio-4-60t.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.86,
+        0.35,
+        0.62
+      ],
+      "blade_count_hint": 4
+    },
+    {
+      "id": "strike-hawk-4-80lf",
+      "name": "Strike Hawk 4-80LF",
+      "generation": "Beyblade X",
+      "blader": "Robin",
+      "anime_status": "anime_associated_candidate",
+      "model_file": "models/strike-hawk-4-80lf.glb",
+      "model_status": "generic_placeholder_not_anime_accurate",
+      "palette_hint": [
+        0.72,
+        0.76,
+        0.82
+      ],
+      "blade_count_hint": 5
+    },
+    {
+      "id": "frostic-dranzer",
+      "name": "Frostic Dranzer",
+      "generation": "Plastics",
+      "blader": "Kai Hiwatari",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/frostic-dranzer.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "spin-dragoon",
+      "name": "Spin Dragoon",
+      "generation": "Plastics",
+      "blader": "Tyson Granger",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/spin-dragoon.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dranzer-auto-change-balancer",
+      "name": "Dranzer Auto Change Balancer",
+      "generation": "Plastics",
+      "blader": "Kai Hiwatari",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dranzer-auto-change-balancer.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "bakushin-ou",
+      "name": "Bakushin-ou",
+      "generation": "Plastics",
+      "blader": "Chucky",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/bakushin-ou.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "bearing-stinger",
+      "name": "Bearing Stinger",
+      "generation": "Plastics",
+      "blader": "Hiro Granger",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/bearing-stinger.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "roller-attacker",
+      "name": "Roller Attacker",
+      "generation": "Plastics",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/roller-attacker.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "roller-defenser",
+      "name": "Roller Defenser",
+      "generation": "Plastics",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/roller-defenser.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dragoon-victory",
+      "name": "Dragoon Victory",
+      "generation": "Plastics",
+      "blader": "Tyson Granger",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dragoon-victory.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "galzzly",
+      "name": "Galzzly",
+      "generation": "Plastics",
+      "blader": "Gary",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/galzzly.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "guardian-driger",
+      "name": "Guardian Driger",
+      "generation": "Plastics",
+      "blader": "Kennosuke Shishi",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/guardian-driger.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "master-dragoon",
+      "name": "Master Dragoon",
+      "generation": "Plastics",
+      "blader": "Kenny",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/master-dragoon.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "master-driger",
+      "name": "Master Driger",
+      "generation": "Plastics",
+      "blader": "Kenny",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/master-driger.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "metal-dranzer",
+      "name": "Metal Dranzer",
+      "generation": "Plastics",
+      "blader": "Jin of the Gale",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/metal-dranzer.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wyborg",
+      "name": "Wyborg",
+      "generation": "Plastics",
+      "blader": "Ian Papov",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wyborg.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "blizzard-orthrus",
+      "name": "Blizzard Orthrus",
+      "generation": "Plastics",
+      "blader": "Gordo",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/blizzard-orthrus.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "burning-cerberus",
+      "name": "Burning Cerberus",
+      "generation": "Plastics",
+      "blader": "Zeo Zagart",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/burning-cerberus.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "vortex-ape",
+      "name": "Vortex Ape",
+      "generation": "Plastics",
+      "blader": "Dunga",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/vortex-ape.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "rock-bison",
+      "name": "Rock Bison",
+      "generation": "Plastics",
+      "blader": "Rick Anderson",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/rock-bison.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wolborg-3",
+      "name": "Wolborg 3",
+      "generation": "Plastics",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wolborg-3.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "aquario-105f",
+      "name": "Aquario 105F",
+      "generation": "Metal",
+      "blader": "Blader 3",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/aquario-105f.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "aries-125d",
+      "name": "Aries 125D",
+      "generation": "Metal",
+      "blader": "Blader 2",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/aries-125d.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "black-pegasis-100hf",
+      "name": "Black Pegasis 100HF",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/black-pegasis-100hf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "bull-125sf",
+      "name": "Bull 125SF",
+      "generation": "Metal",
+      "blader": "Benkei Hanawa",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/bull-125sf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "l-drago-105f",
+      "name": "L-Drago 105F",
+      "generation": "Metal",
+      "blader": "Ryuga",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/l-drago-105f.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "leone-145d",
+      "name": "Leone 145D",
+      "generation": "Metal",
+      "blader": "Kyoya Tategami",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/leone-145d.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "libra-df145bs",
+      "name": "Libra DF145BS",
+      "generation": "Metal",
+      "blader": "Hokuto",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/libra-df145bs.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "pegasis-105f",
+      "name": "Pegasis 105F",
+      "generation": "Metal",
+      "blader": "Gingka Hagane",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/pegasis-105f.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "pegasis-145d",
+      "name": "Pegasis 145D",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/pegasis-145d.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "pisces-d125bs",
+      "name": "Pisces D125BS",
+      "generation": "Metal",
+      "blader": "Ryutaro Fukami",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/pisces-d125bs.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "quetzalcoatl-90wf",
+      "name": "Quetzalcoatl 90WF",
+      "generation": "Metal",
+      "blader": "Catl",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/quetzalcoatl-90wf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "sagittario-145s",
+      "name": "Sagittario 145S",
+      "generation": "Metal",
+      "blader": "Kenta Yumiya",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/sagittario-145s.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "virgo-df145bs",
+      "name": "Virgo DF145BS",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/virgo-df145bs.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wolf-105f",
+      "name": "Wolf 105F",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wolf-105f.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wolf-d125b",
+      "name": "Wolf D125B",
+      "generation": "Metal",
+      "blader": "Doji",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wolf-d125b.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "burn-fireblaze-135ms",
+      "name": "Burn Fireblaze 135MS",
+      "generation": "Metal",
+      "blader": "Phoenix",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/burn-fireblaze-135ms.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "capricorne-100hf",
+      "name": "Capricorne 100HF",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/capricorne-100hf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "clay-aries-ed145b",
+      "name": "Clay Aries ED145B",
+      "generation": "Metal",
+      "blader": "Hyoma",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/clay-aries-ed145b.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "counter-leone-d125b",
+      "name": "Counter Leone D125B",
+      "generation": "Metal",
+      "blader": "Gingka Hagane",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/counter-leone-d125b.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dark-cancer-ch120sf",
+      "name": "Dark Cancer CH120SF",
+      "generation": "Metal",
+      "blader": "Tetsuya Watarigani",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dark-cancer-ch120sf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dark-capricorne-105rf",
+      "name": "Dark Capricorne 105RF",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dark-capricorne-105rf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "escolpio-wd145b",
+      "name": "Escolpio WD145B",
+      "generation": "Metal",
+      "blader": "Busujima",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/escolpio-wd145b.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "flame-aquila-100es",
+      "name": "Flame Aquila 100ES",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/flame-aquila-100es.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "gemios-df145fs",
+      "name": "Gemios DF145FS",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/gemios-df145fs.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "mad-cancer-ch120fs",
+      "name": "Mad Cancer CH120FS",
+      "generation": "Metal",
+      "blader": "Tetsuya Watarigani",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/mad-cancer-ch120fs.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "rock-orso-d125b",
+      "name": "Rock Orso D125B",
+      "generation": "Metal",
+      "blader": "Kumasuke Kumade",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/rock-orso-d125b.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "storm-capricorn-m145q",
+      "name": "Storm Capricorn M145Q",
+      "generation": "Metal",
+      "blader": "Tobio Oike",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/storm-capricorn-m145q.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "storm-pegasis-100rf",
+      "name": "Storm Pegasis 100RF",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/storm-pegasis-100rf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "storm-pegasis-105rf",
+      "name": "Storm Ω Pegasis Ω 105RF",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/storm-pegasis-105rf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wind-aquario-100hf-s",
+      "name": "Wind Aquario 100HF/S",
+      "generation": "Metal",
+      "blader": "Hikaru Hasama",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wind-aquario-100hf-s.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "aries-145d",
+      "name": "Aries 145D",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/aries-145d.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "bakushin-susanow-105f",
+      "name": "Bakushin Susanow 105F",
+      "generation": "Metal",
+      "blader": "Takeru",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/bakushin-susanow-105f.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "burn-cancer-90wd",
+      "name": "Burn Cancer 90WD",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/burn-cancer-90wd.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "burn-pisces-ed145wf",
+      "name": "Burn Pisces ED145WF",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/burn-pisces-ed145wf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "cyclone-herculeo-105f",
+      "name": "Cyclone Herculeo 105F",
+      "generation": "Metal",
+      "blader": "Ian Garcia",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/cyclone-herculeo-105f.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dark-gasher-ch120fs",
+      "name": "Dark Gasher CH120FS",
+      "generation": "Metal",
+      "blader": "Tetsuya Watarigani",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dark-gasher-ch120fs.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "divine-chimera-tr145fb",
+      "name": "Divine Chimera TR145FB",
+      "generation": "Metal",
+      "blader": "Kakeru Tategami",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/divine-chimera-tr145fb.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "earth-wolf-105wd",
+      "name": "Earth Wolf 105WD",
+      "generation": "Metal",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/earth-wolf-105wd.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "amaterios-aero-assault",
+      "name": "Amaterios Aero Assault",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/amaterios-aero-assault.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "deathscyther-armed-blow",
+      "name": "Deathscyther Armed Blow",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/deathscyther-armed-blow.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "deathscyther-spread-massive",
+      "name": "Deathscyther Spread Massive",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/deathscyther-spread-massive.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "deathscyther-wing-fusion",
+      "name": "Deathscyther Wing Fusion",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/deathscyther-wing-fusion.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "evil-eye-wing-needle",
+      "name": "Evil-eye Wing Needle",
+      "generation": "Burst",
+      "blader": "Allan Renoir",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/evil-eye-wing-needle.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "kerbeus-heavy-survive",
+      "name": "Kerbeus Heavy Survive",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/kerbeus-heavy-survive.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "kerbeus-spread-accel",
+      "name": "Kerbeus Spread Accel",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/kerbeus-spread-accel.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "kerbeus-wing-fusion",
+      "name": "Kerbeus Wing Fusion",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/kerbeus-wing-fusion.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "minoboros-oval-quake",
+      "name": "Minoboros Oval Quake",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/minoboros-oval-quake.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "odin-armed-claw",
+      "name": "Odin Armed Claw",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/odin-armed-claw.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "odin-central-blow",
+      "name": "Odin Central Blow",
+      "generation": "Burst",
+      "blader": "Orochi Ginba",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/odin-central-blow.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "odin-oval-fusion",
+      "name": "Odin Oval Fusion",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/odin-oval-fusion.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "ragnaruk-central-accel",
+      "name": "Ragnaruk Central Accel",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/ragnaruk-central-accel.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "ragnaruk-central-massive",
+      "name": "Ragnaruk Central Massive",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/ragnaruk-central-massive.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "ragnaruk-spread-claw",
+      "name": "Ragnaruk Spread Claw",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/ragnaruk-spread-claw.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "ragnaruk-wing-defense",
+      "name": "Ragnaruk Wing Defense",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/ragnaruk-wing-defense.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "spriggan-central-accel",
+      "name": "Spriggan Central Accel",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/spriggan-central-accel.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "spriggan-heavy-defense",
+      "name": "Spriggan Heavy Defense",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/spriggan-heavy-defense.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "spriggan-spread-blow",
+      "name": "Spriggan Spread Blow",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/spriggan-spread-blow.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "spriggan-wing-claw",
+      "name": "Spriggan Wing Claw",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/spriggan-wing-claw.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "trident-heavy-claw",
+      "name": "Trident Heavy Claw",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/trident-heavy-claw.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "unicorn-ring-defense",
+      "name": "Unicorn Ring Defense",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/unicorn-ring-defense.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "valkyrie-central-fusion",
+      "name": "Valkyrie Central Fusion",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/valkyrie-central-fusion.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "valkyrie-oval-needle",
+      "name": "Valkyrie Oval Needle",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/valkyrie-oval-needle.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "valkyrie-spread-survive",
+      "name": "Valkyrie Spread Survive",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/valkyrie-spread-survive.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wyvern-central-needle",
+      "name": "Wyvern Central Needle",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wyvern-central-needle.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wyvern-heavy-accel",
+      "name": "Wyvern Heavy Accel",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wyvern-heavy-accel.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wyvern-heavy-survive",
+      "name": "Wyvern Heavy Survive",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wyvern-heavy-survive.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "baldur-bumper-bite",
+      "name": "Baldur Bumper Bite",
+      "generation": "Burst",
+      "blader": "Night Baron",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/baldur-bumper-bite.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "beast-behemoth-heavy-hold",
+      "name": "Beast Behemoth Heavy Hold",
+      "generation": "Burst",
+      "blader": "Ben Azuki",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/beast-behemoth-heavy-hold.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "chaos-oval-gyro",
+      "name": "Chaos Oval Gyro",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/chaos-oval-gyro.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dark-deathscyther-jerk-orbit",
+      "name": "Dark Deathscyther Jerk Orbit",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dark-deathscyther-jerk-orbit.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dark-deathscyther-vertical-gyro",
+      "name": "Dark Deathscyther Vertical Gyro",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dark-deathscyther-vertical-gyro.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "draciel-shield-central-press",
+      "name": "Draciel Shield Central Press",
+      "generation": "Burst",
+      "blader": "Max Tate",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/draciel-shield-central-press.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dragoon-storm-wing-xtreme",
+      "name": "Dragoon Storm Wing Xtreme",
+      "generation": "Burst",
+      "blader": "Tyson Granger",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dragoon-storm-wing-xtreme.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dranzer-spiral-spread-trans",
+      "name": "Dranzer Spiral Spread Trans",
+      "generation": "Burst",
+      "blader": "Kai Hiwatari",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dranzer-spiral-spread-trans.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "driger-slash-heavy-fusion",
+      "name": "Driger Slash Heavy Fusion",
+      "generation": "Burst",
+      "blader": "Ray Kon",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/driger-slash-heavy-fusion.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "fang-fenrir-boost-jaggy",
+      "name": "Fang Fenrir Boost Jaggy",
+      "generation": "Burst",
+      "blader": "Heinrich",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/fang-fenrir-boost-jaggy.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "gigant-gaia-quarter-fusion",
+      "name": "Gigant Gaia Quarter Fusion",
+      "generation": "Burst",
+      "blader": "Gabe Brunai",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/gigant-gaia-quarter-fusion.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "holy-horusood-triple-orbit",
+      "name": "Holy Horusood Triple Orbit",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/holy-horusood-triple-orbit.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "holy-horusood-upper-claw",
+      "name": "Holy Horusood Upper Claw",
+      "generation": "Burst",
+      "blader": "Hoji Konda",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/holy-horusood-upper-claw.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "holy-horusood-vertical-jaggy",
+      "name": "Holy Horusood Vertical Jaggy",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/holy-horusood-vertical-jaggy.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "hyper-horusood-h2-upper-claw",
+      "name": "Hyper Horusood H2 Upper Claw",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/hyper-horusood-h2-upper-claw.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "inferno-ifrit-magnum-liner",
+      "name": "Inferno Ifrit Magnum Liner",
+      "generation": "Burst",
+      "blader": "Django Del Toro",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/inferno-ifrit-magnum-liner.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "kaiser-kerbeus-down-orbit",
+      "name": "Kaiser Kerbeus Down Orbit",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/kaiser-kerbeus-down-orbit.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "kaiser-kerbeus-gravity-variable",
+      "name": "Kaiser Kerbeus Gravity Variable",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/kaiser-kerbeus-gravity-variable.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "kaiser-kerbeus-knuckle-revolve",
+      "name": "Kaiser Kerbeus Knuckle Revolve",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/kaiser-kerbeus-knuckle-revolve.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "kerbeus-central-defense-hasbro",
+      "name": "Kerbeus Central Defense Hasbro",
+      "generation": "Burst",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/kerbeus-central-defense-hasbro.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "cobaltdrake-4-60f",
+      "name": "CobaltDrake 4-60F",
+      "generation": "X",
+      "blader": "Khrome Ryugu",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/cobaltdrake-4-60f.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "drandagger-4-60r",
+      "name": "DranDagger 4-60R",
+      "generation": "X",
+      "blader": "Jaxon Cross",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/drandagger-4-60r.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dransword-3-60f",
+      "name": "DranSword 3-60F",
+      "generation": "X",
+      "blader": "Jaxon Cross",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dransword-3-60f.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dransword-3-80b",
+      "name": "DranSword 3-80B",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dransword-3-80b.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dranzerspiral-3-80t",
+      "name": "DranzerSpiral 3-80T",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dranzerspiral-3-80t.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "hellschain-5-60ht",
+      "name": "HellsChain 5-60HT",
+      "generation": "X",
+      "blader": "Robin Kazami",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/hellschain-5-60ht.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "hellsscythe-3-80b",
+      "name": "HellsScythe 3-80B",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/hellsscythe-3-80b.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "hellsscythe-4-60t",
+      "name": "HellsScythe 4-60T",
+      "generation": "X",
+      "blader": "Robin Kazami",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/hellsscythe-4-60t.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "knightlance-3-60lf",
+      "name": "KnightLance 3-60LF",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/knightlance-3-60lf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "knightlance-4-80hn",
+      "name": "KnightLance 4-80HN",
+      "generation": "X",
+      "blader": "Multi Nana-iro",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/knightlance-4-80hn.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "knightshield-3-80n",
+      "name": "KnightShield 3-80N",
+      "generation": "X",
+      "blader": "Multi Nana-iro",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/knightshield-3-80n.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "knightshield-4-80t",
+      "name": "KnightShield 4-80T",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/knightshield-4-80t.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "knightshield-5-80t",
+      "name": "KnightShield 5-80T",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/knightshield-5-80t.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "leonclaw-3-80hn",
+      "name": "LeonClaw 3-80HN",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/leonclaw-3-80hn.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "leonclaw-5-60p",
+      "name": "LeonClaw 5-60P",
+      "generation": "X",
+      "blader": "Titus Manju",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/leonclaw-5-60p.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "phoenixfeather-3-60f",
+      "name": "PhoenixFeather 3-60F",
+      "generation": "X",
+      "blader": "Blaze Fujiwara",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/phoenixfeather-3-60f.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "phoenixwing-9-60gf",
+      "name": "PhoenixWing 9-60GF",
+      "generation": "X",
+      "blader": "Blaze Fujiwara",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/phoenixwing-9-60gf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "rhinohorn-3-80s",
+      "name": "RhinoHorn 3-80S",
+      "generation": "X",
+      "blader": "Jian Strong",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/rhinohorn-3-80s.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "sharkedge-3-60lf",
+      "name": "SharkEdge 3-60LF",
+      "generation": "X",
+      "blader": "Meiko Myoden",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/sharkedge-3-60lf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "sharkedge-4-80n",
+      "name": "SharkEdge 4-80N",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/sharkedge-4-80n.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "vipertail-3-80hn",
+      "name": "ViperTail 3-80HN",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/vipertail-3-80hn.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "vipertail-4-60f",
+      "name": "ViperTail 4-60F",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/vipertail-4-60f.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "vipertail-5-80o",
+      "name": "ViperTail 5-80O",
+      "generation": "X",
+      "blader": "Toguro Okunaga",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/vipertail-5-80o.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wizardarrow-3-60t",
+      "name": "WizardArrow 3-60T",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wizardarrow-3-60t.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wizardarrow-4-60n",
+      "name": "WizardArrow 4-60N",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wizardarrow-4-60n.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wizardarrow-4-80b",
+      "name": "WizardArrow 4-80B",
+      "generation": "X",
+      "blader": "Multi Nana-iro",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wizardarrow-4-80b.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wyverngale-3-60t",
+      "name": "WyvernGale 3-60T",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wyverngale-3-60t.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "wyverngale-5-80gb",
+      "name": "WyvernGale 5-80GB",
+      "generation": "X",
+      "blader": "Warden",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/wyverngale-5-80gb.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "aeropegasus-3-70a",
+      "name": "AeroPegasus 3-70A",
+      "generation": "X",
+      "blader": "Omega Shiroboshi",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/aeropegasus-3-70a.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "bearscratch-5-60f",
+      "name": "BearScratch 5-60F",
+      "generation": "X",
+      "blader": "Black Suit Shadow Pro",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/bearscratch-5-60f.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "bite-croc-3-60lf",
+      "name": "Bite Croc 3-60LF",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/bite-croc-3-60lf.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "blackshell-4-60d",
+      "name": "BlackShell 4-60D",
+      "generation": "X",
+      "blader": "Ciel Kaminari",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/blackshell-4-60d.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "cobaltdragoon-2-60c",
+      "name": "CobaltDragoon 2-60C",
+      "generation": "X",
+      "blader": "Khrome Ryugu",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/cobaltdragoon-2-60c.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "crimsongaruda-4-70tp",
+      "name": "CrimsonGaruda 4-70TP",
+      "generation": "X",
+      "blader": "Karla Konjiki",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/crimsongaruda-4-70tp.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dracielshield-7-60d",
+      "name": "DracielShield 7-60D",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dracielshield-7-60d.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dranbuster-1-60a",
+      "name": "DranBuster 1-60A",
+      "generation": "X",
+      "blader": "Jaxon Cross",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dranbuster-1-60a.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "drandagger-2-80gp",
+      "name": "DranDagger 2-80GP",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/drandagger-2-80gp.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "drandagger-4-70p",
+      "name": "DranDagger 4-70P",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/drandagger-4-70p.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "dransword-4-80db",
+      "name": "DranSword 4-80DB",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/dransword-4-80db.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "drigerslash-4-80p",
+      "name": "DrigerSlash 4-80P",
+      "generation": "X",
+      "blader": "—",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/drigerslash-4-80p.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "ghostcircle-0-80gb",
+      "name": "GhostCircle 0-80GB",
+      "generation": "X",
+      "blader": "Reiyu Kuwabara",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/ghostcircle-0-80gb.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "hellshammer-3-70h",
+      "name": "HellsHammer 3-70H",
+      "generation": "X",
+      "blader": "Robin Kazami",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/hellshammer-3-70h.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "impactdrake-9-60lr",
+      "name": "ImpactDrake 9-60LR",
+      "generation": "X",
+      "blader": "Khrome Ryugu",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/impactdrake-9-60lr.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "knife-shinobi-4-80hn",
+      "name": "Knife Shinobi 4-80HN",
+      "generation": "X",
+      "blader": "Quinn Manju",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/knife-shinobi-4-80hn.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "knightmail-3-85bs",
+      "name": "KnightMail 3-85BS",
+      "generation": "X",
+      "blader": "Multi Nana-iro",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/knightmail-3-85bs.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    },
+    {
+      "id": "leoncrest-7-60gn",
+      "name": "LeonCrest 7-60GN",
+      "generation": "X",
+      "blader": "Titus Manju",
+      "anime_status": "catalogue_entry_anime_presence_not_episode_verified",
+      "model_file": "models/leoncrest-7-60gn.glb",
+      "model_status": "generic_placeholder_geometry_not_exact",
+      "source_note": "Name observed in generation toy catalogue; verify anime appearance before treating as anime canon."
+    }
+  ]
+}
