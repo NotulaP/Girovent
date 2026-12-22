@@ -116,7 +116,7 @@ let LAND = false, ROT = false;
 const loc = e => ROT ? { x: e.clientY, y: innerWidth - e.clientX } : { x: e.clientX, y: e.clientY };
 function size() { const d = Math.min(2, devicePixelRatio || 1), o = $('#over'); ROT = LAND && innerHeight > innerWidth; W = ROT ? innerHeight : innerWidth; H = ROT ? innerWidth : innerHeight; o.classList.toggle('land', LAND); o.style.cssText = ROT ? `inset:0 auto auto 0;width:${W}px;height:${H}px;transform-origin:0 0;transform:translateX(${H}px) rotate(90deg)` : ''; cv.width = W * d; cv.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0); if (B) B.floor = null; }
 let B = null; addEventListener('resize', () => { if (!$('#over').hidden) size(); });
-function run(f) { loop = f; last = performance.now(); requestAnimationFrame(function go(n) { if (loop !== f) return; const dt = Math.min(.033, (n - last) / 1000); last = n; f(dt); if (loop === f) requestAnimationFrame(go); }); }
+function run(f) { loop = f; last = performance.now(); requestAnimationFrame(function go(n) { if (loop !== f) return; const dt = clamp((n - last) / 1000, .001, .033); last = n; f(dt); if (loop === f) requestAnimationFrame(go); }); }
 const open = land => { LX.out = null; LX.vu = 0; LX.pull = 0; LAND = !!land; $('#over').hidden = false; size(); }, close = () => { loop = null; if (B && B.duel && B.duel.son) B.duel.son(); D = null; if (B) freeArena(B.mesh); B = null; P = null; $('#over').hidden = true; };
 const msg = (s = '', c = '#eaf6fa') => { $('#msg').textContent = s; $('#msg').style.color = c; };
 

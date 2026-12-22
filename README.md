@@ -19,6 +19,9 @@ En local, ouvre simplement `index.html` : pas de serveur ni d'installation. Inte
 | `lab.js` | Pièces du pack 3D Lab |
 | `game.js` | Combat, invocations, atelier, écrans |
 | `gl3.js` | Moteur 3D (WebGL, sans bibliothèque) |
+| `x3d.js` | 158 toupies Beyblade X : lame, ratchet, bit, et les 88 nouvelles |
+| `vraies3d.js` | Chargement et assemblage des vrais modèles 3D |
+| `modeles_x/` | Modèles allégés (`.bin`) et vignettes (`v/`) |
 
 ## Réglages courants
 
@@ -27,3 +30,7 @@ En local, ouvre simplement `index.html` : pas de serveur ni d'installation. Inte
 - Ajouter une toupie : une ligne `Nom|type|ulti` dans `data.js`, à la fin de la dernière région. Ailleurs, les numéros des toupies se décalent et les sauvegardes se mélangent.
 
 La sauvegarde reste dans le navigateur, séparément pour chaque adresse.
+
+## Crédits
+
+Formes 3D Beyblade X : outsmartchad/beyblade-x-open-3d (321GoShoot Open 3D Initiative), sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modifications : faces cachées retirées, maillages allégés, couleurs adaptées, emblèmes du jeu ajoutés. Projet indépendant, non affilié à TAKARA TOMY / Hasbro.
