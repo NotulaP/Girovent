@@ -21,7 +21,7 @@ for (const p of LAB.presets) { const t = TOPS.find(t => t.nom === p.name); if (t
 // Pièce du Labo montée à cet emplacement, s'il y en a une.
 const labOf = (t, k) => { const v = t.c && t.c[k]; if (typeof v === 'string') return LABP[v]; const o = v != null ? TOPS[v] : t; return o.lab && LABP[o.lab[k]]; };
 const BASIC = { id: -1, nom: 'Toupie de bois', rar: 'R', type: 'Q', ri: 0, dir: 1 };
-const byName = n => TOPS.find(t => t.nom === n);
+const byName = n => TOPS.find(t => t.nom === n || t.nom0 === n);
 /* Pièces : t.c = { boulon, anneau, roue, pointe : id de la toupie d'où vient la pièce ; axe : 0 bas, 1 moyen, 2 haut ; cm, ca, cb : couleurs }.
    Sans t.c, la toupie est d'origine. Le type et l'ulti restent ceux de la toupie. */
 const PIECES = [['boulon', 'Boulon'], ['anneau', 'Anneau'], ['roue', 'Roue'], ['cadre', 'Cadre'], ['axe', 'Axe'], ['pointe', 'Pointe']], AXES = ['Bas', 'Moyen', 'Haut'];
@@ -330,7 +330,7 @@ const pick = a => a[Math.floor(Math.random() * a.length)];
 function roll(min = 0) { let x = Math.random() * 100, r = 'R'; for (const k of ['UR', 'SSR', 'SR']) { if (x < RAR[k].taux) { r = k; break; } x -= RAR[k].taux; } if (ORDER.indexOf(r) < min) r = min === 2 && Math.random() < .005 ? 'UR' : ORDER[min]; return pick(TOPS.filter(t => t.rar === r)); }
 // Toupie lancée pendant l'animation : toujours la même par rareté, pour ne pas dévoiler ce qu'on a tiré.
 // La meilleure rareté tirée décide : R ou SR, la toupie de bois ; SSR et UR, celles-ci.
-const SCEL = { get SSR() { return byName('Inferno Ifrit Magnum Liner'); }, get UR() { return byName('Legend Spryzen 7Merge Unite'); } };
+const SCEL = { get SSR() { return byName('Inferno Ifrit Magnum Liner'); }, get UR() { return this.u = this.u || { ...byName('Legend Spryzen 7Merge Unite'), crea: null, key: 'lancer-ur' }; } };
 function summon(n) {
   const cost = n * 100; if (S.gems < cost) return dialog(`<h2>Il manque ${cost - S.gems} gemmes</h2><p>Un duel d’histoire gagné rapporte au moins 100 gemmes.</p><button class="hot" data-x>Compris</button>`);
   S.gems -= cost; const got = []; for (let i = 0; i < n; i++) got.push(roll()); if (n === 10) { if (!got.some(t => t.rar !== 'R')) got[9] = roll(1); S.multi++; if (S.multi % 3 === 0) got.push(roll(2)); }
@@ -402,7 +402,7 @@ function hero(tok) {
 }
 function sheet(t) {
   const o = S.own[t.id], lv = o ? o.lv : 1, st = stats(built(t.id), lv);
-  dialog(`<canvas class="big" data-t="${t.id}" data-m="1"></canvas><h2>${t.nom}</h2><p><b style="color:var(--${t.rar})">${t.rar}</b> · ${TYPES[t.type][0]} · tourne à ${t.dir > 0 ? 'droite' : 'gauche'}${o ? ` · niv. ${lv}` : ''}</p>${['Attaque', 'Défense', 'Endurance', 'Vitesse'].map((n, i) => `<div class="stat"><span>${n}</span><i style="--w:${Math.min(100, st[i] / 1.7)}%"></i><b>${st[i]}</b></div>`).join('')}<p><b>${t.ulti}</b><br><span class="dim">${ULTIS[t.uk].nom} : ${ULTIS[t.uk].desc}</span></p>${o && t.id !== +S.eq ? `<button class="hot" data-do="eq" data-n="${t.id}">Équiper</button>` : ''}${o ? `<button data-do="edit" data-n="${t.id}">Personnaliser</button>` : ''}${o ? '' : '<p class="dim">À obtenir par invocation.</p>'}<button data-x>Fermer</button>`);
+  dialog(`<canvas class="big" data-t="${t.id}" data-m="1"></canvas><h2>${t.nom}</h2><p><b style="color:var(--${t.rar})">${t.rar}</b> · ${TYPES[t.type][0]} · tourne à ${t.dir > 0 ? 'droite' : 'gauche'}${o ? ` · niv. ${lv}` : ''}</p>${t.crea ? `<p style="color:var(--UR)">Esprit : ${t.crea.a}</p>` : ''}${['Attaque', 'Défense', 'Endurance', 'Vitesse'].map((n, i) => `<div class="stat"><span>${n}</span><i style="--w:${Math.min(100, st[i] / 1.7)}%"></i><b>${st[i]}</b></div>`).join('')}<p><b>${t.ulti}</b><br><span class="dim">${ULTIS[t.uk].nom} : ${ULTIS[t.uk].desc}</span></p>${o && t.id !== +S.eq ? `<button class="hot" data-do="eq" data-n="${t.id}">Équiper</button>` : ''}${o ? `<button data-do="edit" data-n="${t.id}">Personnaliser</button>` : ''}${o ? '' : '<p class="dim">À obtenir par invocation.</p>'}<button data-x>Fermer</button>`);
 }
 function reward(win, gems, after) {
   const o = S.own[S.eq]; let up = 0; o.xp += win ? 60 : 25; while (o.lv < 20 && o.xp >= 30 + o.lv * 15) { o.xp -= 30 + o.lv * 15; o.lv++; up = 1; } S.gems += gems; save();
