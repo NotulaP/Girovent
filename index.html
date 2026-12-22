@@ -63,6 +63,7 @@ select{font:400 16px "Chakra Petch",system-ui,sans-serif;width:100%;min-height:4
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .ret{width:46px;min-height:42px;padding:0;display:grid;place-items:center;flex:none}.ret svg{width:22px;height:22px;fill:none;stroke:var(--cy);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}#bar .ret{margin:-2px 0}#bar .t{margin-right:auto}#dret{position:fixed;left:16px;top:8px;z-index:2}#dlg{padding-top:62px}
 #over,#over *{touch-action:none;-webkit-touch-callout:none}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:13px;color:var(--dim)}.tri select{margin-top:3px;font-size:16px;padding:8px 6px;min-height:44px}.tabs button[data-do=frar]{padding:2px 0}
 #alerte{position:fixed;left:12px;right:12px;top:60px;z-index:9;background:#3a0d12;border-color:#ff5a2e;font-size:14px;text-align:left}
 </style></head><body>
 <div id="app"><header id="bar"><button id="ret" class="ret" aria-label="Retour" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button><span class="t">Girovent</span><span id="gems">0</span></header><main id="view"></main>

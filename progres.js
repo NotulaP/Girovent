@@ -123,3 +123,23 @@ act = (f => (a, b) => {
   return f(a, b);
 })(act);
 function calend() { const pris = S.cal.j === today(), n = S.cal.n % 28, deb = pris && n === 0 ? 28 : n; dialog(`<h2>Calendrier</h2><p class="dim">Un cadeau par jour de jeu. Manquer un jour ne fait rien perdre.</p><div class="cal">${CAL.map((r, i) => `<div class="${i < deb ? 'fait' : i === deb && !pris ? 'ok' : ''}"><small>${i + 1}</small>${r.g ? `<span class="g">${r.g}</span>` : ''}${r.t ? '<b>Single</b>' : ''}${r.m ? '<b>Multi</b>' : ''}${r.s ? '<b style="color:var(--SSR)">SSR</b>' : ''}</div>`).join('')}</div>${pris ? '<p>Reviens demain pour le prochain.</p>' : '<button class="hot" data-do="calp">Prendre le cadeau du jour</button>'}<button data-x>Fermer</button>`); }
+
+/* ---------- Collection : tri, filtres et recherche ---------- */
+if (!S.tri || typeof S.tri !== 'object') S.tri = { par: 'rarete', rar: '', type: '', eu: '' };
+let cherche = ''; const TRIS = [['rarete', 'Rareté'], ['region', 'Région'], ['type', 'Type'], ['niveau', 'Niveau'], ['force', 'Puissance'], ['nom', 'Nom']], simple = s => s.normalize('NFD').replace(/[\u0300-\u036f’' -]/g, '').toLowerCase();
+const force = t => somme(stats(S.own[t.id] ? built(t.id) : t, S.own[t.id] ? S.own[t.id].lv : 1)), nivT = t => S.own[t.id] ? S.own[t.id].lv : 0, rangR = t => ORDER.indexOf(t.rar);
+function listeTops() {
+  const f = S.tri, q = simple(cherche), l = TOPS.filter(t => (!f.rar || t.rar === f.rar) && (!f.type || t.type === f.type) && (!f.eu || (f.eu === 'oui') === !!S.own[t.id]) && (!q || simple(t.nom).includes(q))), nom = (a, b) => a.nom.localeCompare(b.nom, 'fr'), eu = (a, b) => !!S.own[b.id] - !!S.own[a.id];
+  const G = { rarete: [ORDER.slice().reverse(), t => t.rar, r => `<span style="color:var(--${r})">${r}</span>`], region: [REGIONS.map((_, i) => i), t => t.ri, i => REGIONS[i].nom], type: [Object.keys(TYPES), t => t.type, k => TYPES[k][0]] }[f.par];
+  const carte = t => card(t, f.par === 'force' ? `<br><span class="dim">${force(t)}</span>` : S.own[t.id] ? `<br><span class="dim">niv. ${S.own[t.id].lv}</span>` : '', S.own[t.id] ? (t.id === +S.eq ? 'on' : '') : 'no'), grille = l => `<div class="grid">${l.map(carte).join('')}</div>`;
+  if (!l.length) return '<p class="dim" style="margin-top:20px">Aucune toupie ne correspond. Change les filtres ou la recherche.</p>';
+  if (G) return G[0].map(k => { const m = l.filter(t => G[1](t) === k); if (!m.length) return ''; if (f.par !== 'region') m.sort((a, b) => eu(a, b) || rangR(b) - rangR(a) || nivT(b) - nivT(a) || nom(a, b)); return `<h3 class="t2 line" style="margin-top:24px"><span>${G[2](k)}</span><small class="dim">${m.filter(t => S.own[t.id]).length}/${m.length}</small></h3>${grille(m)}`; }).join('');
+  if (f.par === 'force') { const v = new Map(l.map(t => [t, force(t)])); l.sort((a, b) => v.get(b) - v.get(a) || nom(a, b)); } else l.sort(f.par === 'niveau' ? (a, b) => nivT(b) - nivT(a) || rangR(b) - rangR(a) || nom(a, b) : nom); return grille(l);
+}
+V.tops = () => { const f = S.tri, op = (id, l) => `<select id="${id}" class="tr" data-f="${id.slice(2)}">${l.map(o => `<option value="${o[0]}"${f[id.slice(2)] === o[0] ? ' selected' : ''}>${o[1]}</option>`).join('')}</select>`; return `<h2 class="ti">Toupies ${nTops()}/${TOPS.length}</h2><div class="stack"><input id="ch" type="search" placeholder="Chercher une toupie" aria-label="Chercher une toupie" autocomplete="off" value="${esc(cherche)}">
+  <div class="tabs" style="grid-template-columns:repeat(5,1fr)">${['', ...ORDER].map(r => `<button data-do="frar" data-k="${r}" aria-pressed="${f.rar === r}"${r ? ` style="color:var(--${r})"` : ''}>${r || 'Toutes'}</button>`).join('')}</div>
+  <div class="tri"><label>Trier par${op('t_par', TRIS)}</label><label>Type${op('t_type', [['', 'Tous'], ...Object.entries(TYPES).map(([k, v]) => [k, v[0]])])}</label><label>Afficher${op('t_eu', [['', 'Toutes'], ['oui', 'Possédées'], ['non', 'Manquantes']])}</label></div></div><div id="lst">${listeTops()}</div>`; };
+const majTops = () => { save(); $('#lst').innerHTML = listeTops(); paint($('#lst')); };
+$('#view').addEventListener('change', e => { if (e.target.classList.contains('tr')) { S.tri[e.target.dataset.f] = e.target.value; majTops(); } });
+{ let tm; $('#view').addEventListener('input', e => { if (e.target.id === 'ch') { cherche = e.target.value; clearTimeout(tm); tm = setTimeout(() => $('#lst') && majTops(), 180); } }); }
+act = (f => (a, b) => { if (a !== 'frar') return f(a, b); S.tri.rar = b.dataset.k; b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); majTops(); })(act);

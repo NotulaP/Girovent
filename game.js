@@ -328,34 +328,31 @@ function scene3(b, dt) {
 /* ---------- Invocations ---------- */
 const pick = a => a[Math.floor(Math.random() * a.length)];
 function roll(min = 0) { let x = Math.random() * 100, r = 'R'; for (const k of ['UR', 'SSR', 'SR']) { if (x < RAR[k].taux) { r = k; break; } x -= RAR[k].taux; } if (ORDER.indexOf(r) < min) r = min === 2 && Math.random() < .005 ? 'UR' : ORDER[min]; return pick(TOPS.filter(t => t.rar === r)); }
-// Toupies scellées : toujours les mêmes pendant l'animation, pour ne pas dévoiler ce qu'on a tiré.
-// R et SR : la toupie de bois ; SSR : la dorée ; UR : la dorée, qui se change en rose et noire.
-const SCEL = { get SSR() { return this.a = this.a || { ...withC(TOPS[0], { anneau: 'LY-05-1', roue: 'DS-11-3', boulon: byName('Mistral Tranchant').id, ca: '#fff3d0', cm: 1, cb: 1 }), rar: 'SSR', nom: 'SSR' }; }, get UR() { return this.b = this.b || { ...withC(TOPS[0], { anneau: byName('Rift Dragon').id, roue: 'DS-12-1', cadre: 'FR-04-2', boulon: byName('Œil Absolu').id, ca: '#ff2f8e', cm: 2, cb: 6 }), rar: 'UR', nom: 'UR' }; } };
+// Toupie lancée pendant l'animation : toujours la même par rareté, pour ne pas dévoiler ce qu'on a tiré.
+// La meilleure rareté tirée décide : R ou SR, la toupie de bois ; SSR et UR, celles-ci.
+const SCEL = { get SSR() { return byName('Inferno Ifrit Magnum Liner'); }, get UR() { return byName('Legend Spryzen 7Merge Unite'); } };
 function summon(n) {
   const cost = n * 100; if (S.gems < cost) return dialog(`<h2>Il manque ${cost - S.gems} gemmes</h2><p>Un duel d’histoire gagné rapporte au moins 100 gemmes.</p><button class="hot" data-x>Compris</button>`);
   S.gems -= cost; const got = []; for (let i = 0; i < n; i++) got.push(roll()); if (n === 10) { if (!got.some(t => t.rar !== 'R')) got[9] = roll(1); S.multi++; if (S.multi % 3 === 0) got.push(roll(2)); }
   const res = got.map(t => { if (S.own[t.id]) { S.gems += RAR[t.rar].dup; return { t, dup: RAR[t.rar].dup }; } S.own[t.id] = { lv: 1, xp: 0 }; return { t }; }); mission('pull', got.length);
   const best = got.reduce((a, b) => ORDER.indexOf(b.rar) > ORDER.indexOf(a.rar) ? b : a), ur = best.rar === 'UR', big = ur || best.rar === 'SSR';
-  const front = big ? SCEL.SSR : BASIC;
+  const front = ur ? SCEL.UR : big ? SCEL.SSR : BASIC;
   open(); for (const i of [...HUD, 'band']) $('#' + i).hidden = true; $('#skip').hidden = false; msg('Tire vers toi');
   /* La toupie tombe dans une arène où une rivale tourne déjà, fait le tour, puis la charge :
-     R et SR la battent simplement, une SSR l'éjecte, une UR (d'abord cachée sous une SSR) la fait exploser. */
-  if (got.length > 1) return summonMulti(got, res, best, ur, big);
-  let T = -1, done = false, touche = false, change = false, pose = false, th2 = 0, boum = 0; const calme = matchMedia('(prefers-reduced-motion:reduce)').matches;
+     R et SR la battent simplement, une SSR l'éjecte, une UR la fait exploser. */
+  let T = -1, done = false, touche = false, pose = false, th2 = 0, boum = 0; const calme = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const ri = poseArene(hasardA()), riv = pick(TOPS.filter(t => t.ri < 9 && t.rar === (big ? 'SR' : 'R'))), couleur = { R: '#a9cbc8', SR: '#4cc3ff', SSR: '#ffc93c', UR: '#ff4f9a' };
   const me = fighter(big ? front : { ...BASIC, rar: best.rar }, 1, 0, 215), foe = fighter({ ...riv, rar: 'R' }, 1, 0, 0), b = B = { ptr: {}, t: [me, foe], time: 0, parts: [], nums: [], debris: [], shake: 0, region: ri, drop: 1, on: false, yaw: -Math.PI / 2 }; if (glInit()) b.mesh = arenaMesh(ri); me.spin = 80; foe.spin = 55; me.air = 1.6;
   const finish = () => { if (done) return; done = true; close(); msg(); show(res); }; $('#skip').onclick = finish;
   puller(me.t, () => { T = 0; msg(); snd('vent'); });
-  const bond = Math.random() < .5; const TL = .75, TOUR = ur ? 3 : big ? 1.9 : 1.6, TM = TL + 1.75, TH = TL + TOUR + .3, FIN = TH + (ur ? 2.5 : 1.7), SENS = -1, A0 = Math.PI / 2;
+  const TL = .75, TOUR = ur ? 3 : big ? 1.9 : 1.6, TH = TL + TOUR + .3, FIN = TH + (ur ? 2.5 : 1.7), SENS = -1, A0 = Math.PI / 2;
   run(dt => {
     const c = cx; c.fillStyle = '#050d14'; c.fillRect(0, 0, W, H); if (T < 0) return drawPuller(dt);
-    const lent = ur && touche && T < TH + .55 ? .35 : 1; dt *= lent; T += dt; b.time += dt; const crack = ur && !change && T > TL + .8, ox = me.x, oy = me.y;
+    const lent = ur && touche && T < TH + .55 ? .35 : 1; dt *= lent; T += dt; b.time += dt; const ox = me.x, oy = me.y;
     me.ang += me.t.dir * (4 + me.spin * .34) * dt; foe.ang += foe.t.dir * (4 + foe.spin * .34) * dt; me.air = T < TL ? 1.6 * (1 - (T / TL) ** 2) : 0;
-    if (!pose && T >= TL) { pose = true; b.shake = 14; snd('clash', .9); burst(me.x, me.y, couleur[me.t.rar], 34, 1.1); b.ring = { a: me, l: 1 }; if (big) msg('SSR', couleur.SSR); }
+    if (!pose && T >= TL) { pose = true; b.shake = 14; snd('clash', .9); burst(me.x, me.y, couleur[me.t.rar], 34, 1.1); b.ring = { a: me, l: 1 }; if (big) msg(best.rar, ur ? '#ff8cc0' : couleur.SSR); }
     const u = clamp((T - TL) / TOUR, 0, 1), an = A0 + SENS * TAU * (ur ? 2 : 1) * (u * .55 + u * u * .45), v = clamp((T - TL - TOUR) / .3, 0, 1), r = touche ? 0 : 215 + 26 * Math.max(0, u - .85) / .15 - v * v * (241 - TR * 1.9);
-    if (!touche) { me.x = Math.cos(an) * r; me.y = Math.sin(an) * r; me.vx = (me.x - ox) / dt; me.vy = (me.y - oy) / dt; b.an = an; me.haut = bond ? Math.sin(v * Math.PI) * .5 : 0; } else me.haut = 0;
-    if (crack) { if (Math.random() < .6) burst(me.x, me.y, Math.random() < .5 ? '#ffffff' : '#ff4f9a', 3, .7); b.shake = Math.max(b.shake, 3 + (T - TL - .8) * 5); msg(''); }
-    if (ur && !change && T >= TM) { change = true; me.t = SCEL.UR; me.tr = []; b.shake = 18; b.ring = { a: me, l: 1 }; snd('ulti'); burst(me.x, me.y, '#ff4f9a', 90, 1.6); msg('UR', '#ff8cc0'); }
+    if (!touche) { me.x = Math.cos(an) * r; me.y = Math.sin(an) * r; me.vx = (me.x - ox) / dt; me.vy = (me.y - oy) / dt; b.an = an; }
     if (!touche && T >= TH) { touche = true; const dx = -Math.cos(an), dy = -Math.sin(an); b.dx = dx; b.dy = dy; th2 = T; me.vx = -dx * 150; me.vy = -dy * 150; b.ring = { a: { ...me, x: 0, y: 0 }, l: 1 }; b.shake = big ? 22 : 11; snd(ur ? 'boom' : 'clash', 1); if (big) setTimeout(() => B === b && snd('win'), 350);
       if (ur) { burst(0, 0, '#fff1b0', 60, 2.2); burst(0, 0, '#ff7a2e', 100, 1.6); for (const k of ['roue', 'anneau', 'boulon', 'axe', 'pointe', 'roue', 'anneau']) { const a = Math.random() * TAU, s = 190 + Math.random() * 330; b.debris.push({ t: foe.t, k, x: 0, y: 0, z: 30, vx: Math.cos(a) * s, vy: Math.sin(a) * s, vz: 260 + Math.random() * 420, up: [Math.random() - .5, 1, Math.random() - .5], ang: 0, w: 6 + Math.random() * 12 }); } foe.x = 1e5; }
       else { const s = big ? 640 : 250; foe.vx = dx * s; foe.vy = dy * s; burst(0, 0, '#fff1b0', big ? 60 : 26, big ? 1.6 : 1); if (big) snd('gate'); } }
@@ -364,36 +361,11 @@ function summon(n) {
       else if (!ur) { foe.x += foe.vx * dt; foe.y += foe.vy * dt; const z = Math.exp(-2.6 * dt); foe.vx *= z; foe.vy *= z; foe.spin = Math.max(1, foe.spin - 60 * dt); }
       for (const d of b.debris) { d.x += d.vx * dt; d.y += d.vy * dt; d.z += d.vz * dt; d.vz -= 620 * dt; d.ang += d.w * dt; d.up = [d.up[0] + dt * d.w * .12, d.up[1] - dt * d.w * .1, d.up[2]]; const f = bowl(Math.hypot(d.x, d.y)) + 6; if (d.z < f) { d.z = f; d.vz = Math.abs(d.vz) * .4; d.vx *= .6; d.vy *= .6; d.w *= .5; if (d.vz > 60) snd('frole', .6); } } }
     // caméra derrière la toupie, tournée vers la rivale
-    const prs = crack ? 560 : touche ? (ur ? 720 : 760) : 860; if (!calme) { b.yaw = T < TL ? -Math.PI / 2 : touche ? b.yaw + dt * .25 : b.an + Math.PI; } b.cine = calme ? [0, 0, 1000, 1.1] : touche ? (big && !ur ? [foe.x * .25, foe.y * .25, prs, .62] : [0, 0, prs, .8]) : [me.x * (crack ? .85 : .5), me.y * (crack ? .85 : .5), prs, crack ? .6 : .78]; if (!b.cam) b.cam = b.cine.slice();
+    const prs = touche ? (ur ? 720 : 760) : 860; if (!calme) { b.yaw = T < TL ? -Math.PI / 2 : touche ? b.yaw + dt * .25 : b.an + Math.PI; } b.cine = calme ? [0, 0, 1000, 1.1] : touche ? (big && !ur ? [foe.x * .25, foe.y * .25, prs, .62] : [0, 0, prs, .8]) : [me.x * .5, me.y * .5, prs, .78]; if (!b.cam) b.cam = b.cine.slice();
     scene(b, dt); drawPuller(dt / lent);
     if (ur && touche && b.pj) { const s = T - th2, [x, y] = b.pj(0, 0, 40), R = Math.min(W, H) * (.25 + Math.min(1, s * 2.2) * .75); c.save(); c.globalCompositeOperation = 'lighter'; const g = c.createRadialGradient(x, y, 0, x, y, R); g.addColorStop(0, '#fff6d8'); g.addColorStop(.25, '#ffb545'); g.addColorStop(.55, '#ff4a1e88'); g.addColorStop(1, '#ff2a6000'); c.globalAlpha = clamp(1.15 - s * 1.1, 0, 1); c.fillStyle = g; c.fillRect(x - R, y - R, R * 2, R * 2); c.strokeStyle = '#fff'; for (let i = 0; i < 3; i++) { const w = s * 620 - i * 60; if (w < 1) continue; c.globalAlpha = clamp(.9 - s * .8, 0, 1); c.lineWidth = 3 - i; c.beginPath(); for (let j = 0; j <= 40; j++) c.lineTo(...b.pj(Math.cos(j / 40 * TAU) * w, Math.sin(j / 40 * TAU) * w, 20)); c.stroke(); } c.restore(); }
-    const fl = Math.max(ur ? change ? 1 - (T - TM) / .5 : (T - TM + .25) * 4 : 0, touche && big ? .9 - (T - th2) / .22 : 0, (T - FIN + .3) * 3.3); if (fl > 0) { c.globalAlpha = clamp(fl, 0, 1); c.fillStyle = '#fff'; c.fillRect(0, 0, W, H); c.globalAlpha = 1; }
+    const fl = Math.max(touche && big ? .9 - (T - th2) / .22 : 0, (T - FIN + .3) * 3.3); if (fl > 0) { c.globalAlpha = clamp(fl, 0, 1); c.fillStyle = '#fff'; c.fillRect(0, 0, W, H); c.globalAlpha = 1; }
     if (T > FIN) finish();
-  });
-}
-/* Multi : toutes les toupies tirées entrent dans l'arène. Trois mises en scène au hasard :
-   vortex (elles tournent ensemble puis fusionnent), mêlée (elles s'éjectent, la meilleure reste), pluie (impacts en chaîne). */
-function summonMulti(got, res, best, ur, big) {
-  let T = -1, done = false, final = 0, change = 0; const style = pick(['vortex', 'melee', 'pluie']), calme = matchMedia('(prefers-reduced-motion:reduce)').matches, coul = { R: '#c3d3dc', SR: '#4cc3ff', SSR: '#ffc93c', UR: '#ffc93c' }, faux = SCEL.SSR, N = got.length;
-  const ordre = got.filter(t => t !== best).concat(got.filter(t => t === best).slice(1), [best]).slice(-N), F = ordre.map((t, i) => { const h = i === N - 1, a = fighter(h && big ? faux : { ...BASIC, rar: t.rar === 'UR' ? 'SSR' : t.rar }, 1, 0, 0); a.spin = 80; a.col = coul[t.rar]; a.air = 2; a.i = i; a.h = h; return a; }), VD = F[N - 1];
-  const b = B = { ptr: {}, t: F, multi: true, time: 0, parts: [], nums: [], debris: [], shake: 0, region: poseArene(hasardA()), drop: 1, on: false, yaw: -Math.PI / 2 }; FIN = 108; if (glInit()) b.mesh = arenaMesh(b.region);
-  const finish = () => { if (done) return; done = true; FIN = 216; close(); msg(); show(res); }; $('#skip').onclick = finish; puller(BASIC, () => { T = 0; msg(); snd('vent'); });
-  const pas = style === 'pluie' ? .26 : .11, TF = style === 'pluie' ? .7 + N * pas + .5 : style === 'melee' ? 4.3 : 4, TU = TF + .9, FINT = ur ? TU + 2 : TF + (big ? 1.9 : 1.4);
-  run(dt => {
-    const c = cx; c.fillStyle = '#050d14'; c.fillRect(0, 0, W, H); if (T < 0) return drawPuller(dt); T += dt; b.time += dt;
-    for (const a of F) { if (a.mort) continue; const i = a.i, t0 = .55 + i * pas, ox = a.x, oy = a.y; a.ang += a.t.dir * 30 * dt; let an = i / N * TAU, r = 190;
-      if (T < t0) { a.air = clamp((t0 - T) / .5, 0, 1) ** .8 * 2; if (T < t0 - .5) a.air = 40; }
-      else { a.air = 0; if (!a.pose) { a.pose = 1; burst(ox, oy, a.col, 16, .9); b.shake = Math.max(b.shake, a.h ? 12 : 6); snd(i % 2 ? 'wall' : 'frole', 1.1); if (style === 'pluie') b.ring = { a: { ...a, x: ox, y: oy }, l: 1 }; } }
-      if (style === 'pluie') { an = i * 2.4; r = a.h ? 0 : 90 + i % 4 * 45; const q = clamp((T - TF + .5) / .4, 0, 1); if (!a.h) { r += q * q * 60; } }
-      else if (style === 'vortex') { const q = clamp((T - .6) / (TF - .6), 0, 1); an += T * 1.2 + q * q * 13; r = 215 * (1 - q ** 5 * .97); }
-      else { an += T * (1.1 + i % 3 * .5) * (i % 2 ? 1 : -1) + Math.sin(T * 2 + i) * .4; r = 120 + 85 * Math.sin(T * (1.7 + i * .13) + i * 2); const te = 1.9 + i * (TF - 2.2) / N; if (!a.h && T > te) { if (!a.sort) { a.sort = T; a.ex = a.x; a.ey = a.y; const d = Math.hypot(a.x, a.y) || 1; a.dx = a.x / d; a.dy = a.y / d; snd('hit', .8); snd('esq', .5); burst(a.x, a.y, a.col, 22, 1.2); b.shake = 9; } const s = T - a.sort; a.x = a.ex + a.dx * s * 620; a.y = a.ey + a.dy * s * 620; a.air = s * 1.5; if (s > 1.1) { a.mort = 1; a.x = 1e5; } continue; } if (a.h) { const q = clamp((T - TF + .8) / .8, 0, 1); r *= 1 - q; } }
-      if (T >= t0 - .5 || style !== 'pluie') { a.x = Math.cos(an) * r; a.y = Math.sin(an) * r; } a.vx = clamp((a.x - ox) / dt, -900, 900); a.vy = clamp((a.y - oy) / dt, -900, 900); }
-    if (!final && T >= TF) { final = T; b.shake = 24; snd('boom', big ? 1 : .7); b.ring = { a: { ...VD, x: 0, y: 0 }, l: 1 }; burst(0, 0, coul[best.rar], 90, 1.9); burst(0, 0, '#ffffff', 40, 1.3); if (style === 'vortex') for (const a of F) if (!a.h) { a.mort = 1; a.x = 1e5; } if (big) { snd('win'); msg('SSR', coul.SSR); } }
-    if (ur && !change && T >= TU) { change = T; VD.t = SCEL.UR; VD.col = '#ff4f9a'; VD.tr = []; b.shake = 26; snd('ulti'); snd('boom'); b.ring = { a: { ...VD, x: 0, y: 0 }, l: 1 }; burst(0, 0, '#ff4f9a', 120, 2.1); msg('UR', '#ff8cc0'); }
-    if (final) { if (style !== 'pluie' || !VD.x) { VD.x *= Math.exp(-6 * dt); VD.y *= Math.exp(-6 * dt); } if (style === 'pluie') for (const a of F) if (!a.h) { const s = T - final, d = Math.hypot(a.x, a.y) || 1; a.x += a.x / d * s * 700 * .4; a.y += a.y / d * s * 700 * .4; a.air = s * 1.2; if (s > 1) { a.mort = 1; a.x = 1e5; } } if (ur && !change) { b.shake = Math.max(b.shake, 4 + (T - final) * 9); if (Math.random() < .6) burst(VD.x, VD.y, Math.random() < .5 ? '#fff' : '#ff4f9a', 4, .8); } }
-    const s = final ? T - final : 0, D = final ? 860 - Math.min(1, s * 1.6) * 380 : 1360; if (!calme) b.yaw = -Math.PI / 2 + T * (style === 'vortex' ? .35 : -.2); b.cine = [0, 0, D, final ? .7 : 1.02]; b.cam = b.cam || [0, 0, 1500, 1.2];
-    scene(b, dt); drawPuller(dt); if (final && b.pj && s < 1.2) { const [x, y] = b.pj(0, 0, 30), R = Math.min(W, H) * (.3 + s * .9), k = change ? '#ff4f9a' : coul[best.rar]; c.save(); c.globalCompositeOperation = 'lighter'; const g = c.createRadialGradient(x, y, 0, x, y, R); g.addColorStop(0, '#ffffff'); g.addColorStop(.3, k); g.addColorStop(1, k + '00'); c.globalAlpha = clamp(1 - s, 0, 1); c.fillStyle = g; c.fillRect(x - R, y - R, R * 2, R * 2); c.restore(); }
-    const fl = Math.max(final ? 1 - s / .3 : 0, change ? 1 - (T - change) / .5 : 0, (T - FINT + .3) * 3.3); if (fl > 0) { c.globalAlpha = clamp(fl, 0, 1); c.fillStyle = '#fff'; c.fillRect(0, 0, W, H); c.globalAlpha = 1; } if (T > FINT) finish();
   });
 }
 const card = (t, extra = '', cls = '', tag = 'button') => `<${tag} class="card ${cls}" style="--c:var(--${t.rar})" data-top="${t.id}"><canvas data-t="${t.id}"${tag === 'button' && S.own[t.id] ? ' data-m="1"' : ''}></canvas><b>${t.rar}</b> ${t.nom}${extra}</${tag}>`;
